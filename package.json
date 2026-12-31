@@ -1,0 +1,10 @@
+{
+  "name": "tally-canada",
+  "private": true,
+  "scripts": {
+    "test": "node tests/core.cjs && node tests/portfolio.cjs && node tests/monthly.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

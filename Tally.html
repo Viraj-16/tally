@@ -1,0 +1,587 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-EPBsFtvijFsNGzrRWQaDHcN7JWytj4AluaUFjvCKJEM='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'"><meta name=referrer content=no-referrer><meta name=viewport content="width=device-width, initial-scale=1"><title>Tally · Canadian account planner</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#173530;font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}header{background:white;border-bottom:1px solid #dde2dc}nav,main{max-width:1190px;margin:auto;padding:0 28px}nav,.row,.flex{display:flex;align-items:center;gap:16px}.row{justify-content:space-between}nav{height:76px;gap:28px}.brand{font-size:26px;letter-spacing:-1.4px;font-weight:800;margin-right:4%;display:flex;gap:9px;align-items:center}button,input,select{font:inherit;color:inherit}button,summary{cursor:pointer;font-weight:600}button{border:0;background:none;padding:10px 0}nav button{height:100%;color:#64736f;font-size:14px}nav .active{color:#006951;box-shadow:inset 0 -3px}nav small{margin-left:auto}small,.hint,footer{color:#596e67;font-size:13px}h1,h2,h3,p{margin:0}h1,.big{font:normal clamp(34px,4vw,49px)/1.13 Georgia;letter-spacing:-1.6px}h2{font-size:19px;letter-spacing:-.5px}h3{font-size:16px}main{padding-top:34px;padding-bottom:40px}.intro{margin-bottom:25px}.intro p{color:#596e67;margin-top:7px}.grid{display:grid;grid-template-columns:33% 1fr;gap:24px;align-items:start}.card{border:1px solid #dce2dc;background:white;border-radius:18px;padding:23px;margin-bottom:17px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;margin-top:14px;font-size:13px;font-weight:550}input,select{display:block;width:100%;min-width:0;padding:10px 11px;margin-top:5px;background:#fcfcfa;border:1px solid #cdd7d1;border-radius:8px;font-size:15px;font-weight:450}input:invalid{border-color:#b84b2e}input:focus,select:focus{outline:2px solid #28957e}#amount{font-size:23px;font-weight:600}details{border-top:1px solid #e4e8e3;padding-top:14px;margin-top:17px}summary{font-size:14px}.hero{background:#103e35;color:white;position:relative;overflow:hidden;padding:27px;border:none}.eyebrow{font-size:11px;letter-spacing:1.6px;font-weight:750;text-transform:uppercase;color:#a6e6bc}.big{margin:12px 0 5px}.hero p{max-width:65%;font-size:14px;color:#e0eee6}.hero strong{color:#c0f4a7}.hero svg{position:absolute;right:3%;bottom:20px;width:32%}.btn{background:#14634e;color:white;border-radius:9px;padding:12px 18px;font-size:14px}.btn:hover{background:#0b493b}.soft{background:#e8f4ea;color:#185940}.soft:hover{background:#d6eadb}.link,a{color:#076650;text-decoration:underline;text-underline-offset:3px;font-size:13px}.rank{display:grid;grid-template-columns:26px 1fr auto;gap:12px;align-items:center;padding:16px 0;border-bottom:1px solid #e6ebe6}.num{border-radius:50%;background:#eff2ee;text-align:center;font-size:13px;line-height:26px}.best .num{background:#147359;color:white}.track{background:#eff2ee;height:6px;border-radius:6px;margin:8px 0 3px}.track div{border-radius:6px;height:100%;background:#99b6af}.best .track div{background:#168564}.value{font-size:20px;font-weight:650;letter-spacing:-.5px;text-align:right}.best .value{color:#087152}.right{text-align:right}.pill{padding:4px 9px;border-radius:20px;background:#eaf3eb;color:#20604c;font-size:12px;white-space:nowrap}.actions{margin-top:17px;flex-wrap:wrap}.actions select{flex:1;margin:0;width:auto}.note{padding:13px;background:#f2f5ee;border-radius:9px;margin-top:14px;font-size:14px}.error{color:#983b26}footer{margin-top:12px}dialog{border:1px solid #d3dfd9;border-radius:18px;width:min(94%,640px);padding:25px;color:inherit}dialog::backdrop{background:#082f2a70}dialog p,.card p{margin:10px 0}dialog .btn{margin-top:16px}.log{overflow-wrap:anywhere}pre{white-space:pre-wrap;max-height:230px;overflow:auto;background:#f2f4ef;padding:10px;font-size:12px}button:disabled{opacity:.5;cursor:default}[hidden]{display:none!important}
+@media(max-width:830px){.grid{grid-template-columns:1fr}nav small{display:none}nav,main{padding-left:15px;padding-right:15px}nav{gap:16px;height:63px}.brand{font-size:21px;margin:0}nav button{font-size:12px}.card{padding:17px}.intro{display:block}.hero svg{display:none}.hero p{max-width:none}.rank{gap:7px}.value{font-size:17px}.grid{gap:0}.flex{flex-wrap:wrap}.intro .pill{display:inline-block;margin-top:8px}}
+nav{gap:20px}#status{margin-left:auto;color:#08684d}#autoInfo{font-weight:600}#origin{font-size:14px}#result{min-width:0}.rank small{display:block;max-width:230px}.rank{grid-template-columns:26px 1fr minmax(95px,auto)}.right small{max-width:175px}input[readonly]{background:#e9f4eb;color:#145b47}
+@media(max-width:850px){nav{height:auto;flex-wrap:wrap;gap:0 16px;padding-top:8px}nav button{padding:12px 0}#status{margin:0}.right small{max-width:115px}.row{flex-wrap:wrap}.rank{grid-template-columns:20px 1fr auto}.rank h3{font-size:14px}.actions select{min-width:120px}}
+nav{gap:16px}.brand{margin-right:1%}.position,.costGrid,.metrics{display:grid;grid-template-columns:1.3fr 1.45fr .65fr .65fr 1fr;gap:14px;align-items:center}.position{border-top:1px solid #e3e9e2;padding:14px 0;overflow-wrap:anywhere}.position label{margin:0}.position :disabled{opacity:.45;background:#eee}.position input,.costGrid input{min-width:0}.costGrid{grid-template-columns:repeat(5,1fr);align-items:end;margin-bottom:15px}.metrics{grid-template-columns:repeat(4,1fr)}#locationResult{scroll-margin:16px}#locationResult .hero p{max-width:100%}#locationResult .metrics h2{overflow-wrap:anywhere}.position select{font-size:14px}
+@media(max-width:950px){.position,.costGrid,.metrics{grid-template-columns:1fr 1fr;gap:10px}.position>*{min-width:0}nav{flex-wrap:wrap;gap:4px 12px;height:auto;padding-block:7px}nav button{font-size:12px;height:auto}.brand{font-size:19px}.metrics h2{font-size:16px}}
+#flowReport .hero .progressPlot{display:block;position:static;width:100%;max-width:720px;margin:12px 0 14px}#flowReport .hero p{max-width:100%}#flowReport .metrics h2{font-size:17px;overflow-wrap:anywhere}#flowReport .timeline{font-size:13px}#flowReport .timeline td{overflow-wrap:anywhere}#flowReport .hero .track{height:9px;margin:18px 0;background:#ffffff33}#flowReport .track div{height:100%;border-radius:10px}
+@media(max-width:650px){#flowReport .timeline{table-layout:fixed;font-size:11px}#flowReport .timeline th{overflow-wrap:anywhere}#flowReport .metrics>*{min-width:0}#flowNav .flex{gap:8px}#flowNav .btn{padding:10px;font-size:13px}}
+</style>
+<header><nav><div class=brand><svg width=30 height=32 viewBox="0 0 32 32" fill="#13775d"><path d="M1 8 16 1 31 8 16 15Z"/><path d="M1 12 16 19 31 12V18L16 25 1 18Z" opacity=".7"/><path d="M1 21 16 28 31 21V25L16 32 1 25Z" opacity=".4"/></svg>Tally</div><button id=compare class=active>Compare</button><button id=locationNav>Asset location</button><button id=journal>Decisions</button><button id=accounts>Accounts</button><button id=rules>Tax rules</button><button id=status>Vault · Local only</button></nav></header>
+<main><div id=warning class=error></div><section id=planner>
+<div class="row intro"><div><h1>Where should this money go?</h1><p>Compare what you could keep after tax, then save your decision.</p></div><span class=pill>2027 planning &nbsp; · &nbsp; Canada</span></div>
+<div class=grid><form id=inputs autocomplete=off class=card><div class=row><h2>Your investment</h2><button type=button id=reset class=link>Load example</button></div>
+<label>Cash to invest ($)<input id=amount type=number min=1 max=100000000 step=.01 value=10000 required></label>
+<label>What are you buying?<input id=asset value="Growth ETF" maxlength=70 required></label>
+<label>Dividend source<select id=origin><option value=other>Other / no foreign withholding</option><option value=direct>Direct U.S. stock or U.S.-listed ETF</option><option value=fund>Canadian ETF holding U.S. stocks</option></select></label>
+<div id=usfields hidden><label>Usable share of 15% withholding in taxable account (%)<input id=ftc type=number required min=0 max=100 value=100 step=1></label><p class=hint>Assumes treaty eligibility and ordinary U.S. dividends. Verify fund tax slips and use 0 if no credit is available. Enter total return and yield before withholding.</p></div>
+<div class=pair><label>Years until use<input id=years type=number min=1 max=60 required value=10></label><label>Total return (%)<input id=rate type=number min=-99 max=50 step=.01 required value=6></label></div>
+<label>How is the return earned?<select id=kind><option value=g>Capital growth only</option><option value=i>Interest only</option><option value=d>Dividends only</option><option value=m>Mixed return</option></select></label>
+<div id=mixed class=pair hidden><label>Interest yield (%)<input type=number id=interest min=0 max=50 step=.01 value=0 required></label><label>Dividend yield (%)<input type=number id=dividend min=0 max=50 step=.01 value=2 required></label></div>
+<label id=divlabel hidden>Effective tax on cash dividends (%)<input id=dt type=number min=-30 max=70 step=.01 value=15 required></label>
+<label>Province or territory<select id=province></select></label>
+<label>2027 tax calculation<select id=mode><option value=auto>Calculate from taxable income</option><option value=flat>Enter a flat marginal rate</option></select></label>
+<div id=autoFields><label>Annual taxable income before new deductions ($)<input id=income type=number min=0 max=100000000 step=.01 required value=65000></label>
+<p class=hint>Use estimated taxable income after other deductions, before this RRSP or FHSA deposit. Assumes net income equals taxable income.</p>
+<details><summary>Additional tax credits</summary><p class=hint>Enter tax reductions in dollars after applying credit rates, excluding basic personal amounts. Include employment, CPP and EI credits if applicable.</p><div class=pair><label>Federal ($)<input id=fc type=number required min=0 max=1000000 value=0 step=.01></label><label>Provincial ($)<input id=pc type=number required min=0 max=1000000 value=0 step=.01></label></div></details></div>
+<div class=pair><label>Marginal rate (%)<input id=now type=number min=0 max=70 value=30 step=.01 required></label><label>At exit (%)<input id=exit type=number min=0 max=70 value=30 step=.01 required></label></div>
+<p class=hint>Combined tax on the next dollar. Enter the expected average rate on your withdrawal or taxable gain at exit.</p>
+<label>Tax savings from deductions<select id=refund><option value=c>Keep as cash</option><option value=r>Invest in taxable account after 1 year</option></select></label>
+<details open><summary>Available contribution room</summary><div class=pair><label>TFSA ($)<input id=tf type=number min=0 max=10000000 step=.01 value=12000 required></label><label>RRSP ($)<input id=rr type=number min=0 max=10000000 step=.01 value=15000 required></label></div>
+<label>FHSA status<select id=home><option value=n>Unavailable or unsure</option><option value=q>Eligible · qualifying home withdrawal</option><option value=t>Eligible · taxable withdrawal</option></select></label>
+<label id=fhlabel hidden>FHSA remaining room ($)<input id=fh type=number min=0 max=16000 step=.01 value=8000 required></label>
+<p class=hint>Use verified remaining room deductible this year. Confirm FHSA eligibility and withdrawal deadline in Tax rules. Saving a plan won’t subtract room.</p></details>
+<details><summary>Try your own split</summary><label>Include an additional plan<select id=custom><option value=no>Off</option><option value=yes>Compare my allocation</option></select></label>
+<div id=customFields hidden><div class=pair><label>RRSP ($)<input type=number id=cr min=0 step=.01 value=0 required></label><label>FHSA ($)<input type=number id=ch min=0 step=.01 value=0 required></label></div><label>TFSA ($)<input type=number id=ct min=0 step=.01 value=0 required></label><p class=hint>Any balance goes to non-registered. Stay within each account’s available room.</p></div></details></form><div id=result aria-live=polite></div></div></section>
+<section id=locationPage hidden></section><section id=records hidden></section>
+<footer>Planning estimate only. Sample inputs on first visit. Check your room and tax rates before contributing. Save changes in the vault before closing. Lock manually on shared devices. No live brokerage connection. <button class=link id=risks>Security and privacy</button></footer></main>
+<dialog id=modal><div class=row><h2 id=title></h2><button data-act="close" aria-label=Close>Close ×</button></div><div id=body></div></dialog>
+<script>
+const $=id=>document.getElementById(id), money=n=>n.toLocaleString('en-CA',{style:'currency',currency:'CAD',maximumFractionDigits:0}), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const names=['TFSA','RRSP','FHSA','Non-registered'],keys=['tf','rr','fh'],form=$('inputs')
+$('province').innerHTML='ON BC AB SK MB QC NB NS PE NL NT NU YT'.split(' ').map(x=>'<option>'+x+'</option>').join('')
+let holdings=[],dirty=false
+function read(k,f){return f}
+function write(){dirty=true;$('status').textContent='Unsaved · Save encrypted';return true}
+function openAccounts(){
+popup('Account snapshots',`<p>Import a complete holdings CSV for each account. Reimport to refresh. No live connection, password or trading access.</p><div class=note><b>${money(holdings.reduce((a,h)=>a+h.total,0))} CAD across ${holdings.length} accounts</b><br>Values are as of each snapshot. Room stays manual.</div>
+${holdings.map((h,j)=>`<details><summary>${esc(h.nick)} · ${names[h.type]} · ${money(h.total)} · ${h.date}</summary><p>${h.fx?'USD converted at '+h.fx+' CAD per USD.':''}</p>${h.rows.map((r,k)=>'<div class=row><button class=link data-buy="'+j+','+k+'">'+esc(r.symbol)+'</button><span>'+r.quantity+' units · '+money(r.cad)+'</span></div>').join('')}<small>Choose a symbol to start a comparison. Verify listing, yield, return and room.</small><div class=row><button class=link data-refresh="${j}">Replace snapshot</button><button class=link data-remove="${j}">Remove</button></div></details>`).join('')}
+<button class=btn id=locateBtn>Analyze asset location →</button><form id=upload><label>Account nickname (avoid account numbers)<input required id=nick maxlength=35 placeholder="e.g. Main investing"></label><div class=pair><label>Account type<select id=atype>${names.map((n,k)=>'<option value="'+k+'">'+n+'</option>').join('')}</select></label><label>As of<input required type=date id=asof max="${day()}" value="${day()}"></label></div><label>CAD per USD (required for USD rows)<input id=fx type=number min=.01 max=10 step=any></label>
+<label>Holdings CSV · one account per file<input required id=holdfile type=file accept=".csv"></label><pre>Symbol,Quantity,Market Value,Currency
+ABC,15,2200,CAD
+XYZ,10,1250,USD</pre><small>Optional columns for asset location · IncomeType (growth, interest, ca, us, fund or skip), YieldPct, GrowthPct, ACB_CAD. Use total CAD adjusted cost for all units. A replacement resets manual assumptions. Use the total value in the row’s currency. Long positions only. Combine lots by symbol and currency. Remove personal identifiers before import.</small><br><button class=btn>Preview snapshot</button></form><div id=preview></div>`)
+$('locateBtn').onclick=()=>{$('modal').close();locationPage()}
+if(!$('locationPage').hidden&&!demoMode){$('locationPage').innerHTML='<div class=card>Updating snapshots…</div>'}
+let f=$('upload'),pending=0
+f.oninput=()=>{pending++;$('preview').replaceChildren()}
+for(let b of $('body').querySelectorAll('[data-buy]'))b.onclick=()=>{let [j,k]=b.dataset.buy.split(',');$('asset').value=holdings[j].rows[k].symbol;$('modal').close();switchTo(false);render();$('origin').focus()}
+for(let b of $('body').querySelectorAll('[data-remove]'))b.onclick=()=>{if(confirm('Remove this snapshot from the working copy? Save again to update the vault.')){holdings.splice(+b.dataset.remove,1);write();openAccounts()}}
+for(let b of $('body').querySelectorAll('[data-refresh]'))b.onclick=()=>{let h=holdings[b.dataset.refresh];$('nick').value=h.nick;$('atype').value=h.type;$('holdfile').value='';f.oninput();$('nick').focus()}
+f.onsubmit=async e=>{e.preventDefault();let token=++pending,p=$('preview');p.replaceChildren()
+try{
+let nick=$('nick').value.trim(),type=+$('atype').value,fx=+$('fx').value,date=$('asof').value
+if(!/^[\p{L}][\p{L}\d ._-]{0,34}$/u.test(nick)||/\d{5}/.test(nick))throw Error('Use a short nickname starting with a letter, without account numbers.')
+let prev=holdings.find(h=>h.nick.toLowerCase()===nick.toLowerCase())
+if(prev&&(prev.type!==type||prev.date>date))throw Error('Account type mismatch or older date. Check the nickname and snapshot date.')
+let [h,...data]=await fileRows($('holdfile').files[0]);if(token!==pending||!f.isConnected)return
+let cols=h.map(x=>x.toLowerCase().replace(/[^a-z]/g,'')),index=['symbol|ticker','quantity|qty|shares|units','marketvalue|value|currentvalue|totalvalue','currency|currencycode'].map(a=>{let hits=cols.flatMap((x,k)=>a.split('|').includes(x)?[k]:[]);if(hits.length!==1)throw Error('Missing or ambiguous column · '+a);return hits[0]})
+let optional=['incometype','yieldpct','growthpct','acbcad'].map(x=>cols.indexOf(x))
+if(optional.some(i=>i>=0&&cols.lastIndexOf(cols[i])!==i))throw Error('Duplicate location column.')
+let seen=new Set(),rows=[],bad=[],total=0,usd=false
+let ids=cols.flatMap((x,j)=>['account','accountid','accountnumber','accountno','accounttype'].includes(x)?[j]:[])
+for(let j of ids)if(new Set(data.map(row=>row[j])).size>1)throw Error('Multiple accounts or inconsistent account identifiers. Split the file first.')
+data.forEach((row,k)=>{
+let [symbol,q,v,c]=index.map(j=>(row[j]||'').toUpperCase()),key=symbol+' '+c
+let error=row.length!==h.length?'wrong column count':!/^([A-Z0-9][A-Z0-9.:/_-]{0,21})$/.test(symbol)||['TOTAL','SUBTOTAL'].includes(symbol)?'invalid symbol':!['CAD','USD'].includes(c)?'unsupported currency':c==='USD'&&!fx?'enter USD conversion rate':!/^\d{1,10}(\.\d{1,10})?$/.test(q)||+q<=0?'invalid quantity':!/^\$?(?:\d{1,11}|\d{1,3}(?:,\d{3}){1,3})(\.\d{1,6})?$/.test(v)?'invalid value':seen.has(key)?'duplicate symbol and currency':''
+let [kind,y,g,ac]=optional.map(i=>row[i]||'');kind=kind.toLowerCase()||'skip'
+let valid=(v,min,max)=>!v||(/^-?\d+(?:\.\d{1,2})?$/.test(v)&&+v>=min&&+v<=max)
+if(!Object.hasOwn(buckets,kind)||!valid(y,0,50)||!valid(g,-50,50)||!valid(ac,0,1e12)||kind==='growth'&&+y!==0)error='invalid income type, yield, price growth or CAD cost base'
+let profile={kind,yieldRate:kind==='growth'?0:y===''?null:+y,growth:g===''?null:+g,acb:ac===''?null:+ac}
+if(error){bad.push('Row '+(k+2)+' · '+error);return}
+seen.add(key);let value=Number(v.replace(/[$,]/g,'')),cad=value*(c==='USD'?fx:1);usd||=c==='USD';total+=cad;rows.push({symbol,quantity:+q,value,c,cad,profile})})
+p.innerHTML='<p>Ignored columns · '+esc(h.filter((x,k)=>!index.includes(k)&&!optional.includes(k)).join(', ')||'none')+'</p><b>'+rows.length+' accepted · '+bad.length+' errors · '+money(total)+' CAD</b><pre>'+esc([...bad,...rows.map(r=>r.symbol+' · '+r.quantity+' units · '+r.value+' '+r.c+' → '+money(r.cad)+' · '+buckets[r.profile.kind]+' · yield '+(r.profile.yieldRate??'—')+'% · growth '+(r.profile.growth??'—')+'% · ACB '+(r.profile.acb??'—'))].join('\n'))+'</pre>'+(bad.length?'<p class=error>Fix all rows before replacing a snapshot.</p>':'<p>'+esc(nick)+' · '+names[type]+' · '+date+(prev?' · replaces '+money(prev.total)+' from '+prev.date:' · new account')+'</p><button class=btn id=commit>Confirm '+(prev?'replacement':'import')+'</button>')
+if(!bad.length)$('commit').onclick=()=>{if(token!==pending)return;holdings=holdings.filter(h=>h!==prev);holdings.push({nick,type,date,fx:usd?fx:0,total,rows});write();openAccounts()}
+p.scrollIntoView()
+}catch(error){p.textContent=error.message}}}
+async function fileRows(file){
+if(!file||!/[.]csv$/i.test(file.name)||file.size>1000000)throw Error('Select a UTF-8 .csv file up to 1 MB.')
+let str=new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer())
+if(/[\x00-\x08\x0B\x0C\x0E-\x1F\u202A-\u202E\u2066-\u2069]/.test(str)||str.split(/\n/).length>5002||str.split(',').length>100001)throw Error('Unsupported content or too many rows or fields.')
+let rows=csv(str)
+if(rows.length<2||rows.length>5001||rows.some(r=>r.length>80||r.some(v=>v.length>512)))throw Error('Expected 1–5,000 rows, at most 80 columns and 512 characters per cell.')
+return rows}
+const vaultKey='tally-encrypted-2',enc=new TextEncoder()
+let stamp=null,opened=false
+function b64(buf){let a=new Uint8Array(buf),s='';for(let i=0;i<a.length;i+=8192)s+=String.fromCharCode(...a.subarray(i,i+8192));return btoa(s)}
+const decode=x=>Uint8Array.from(atob(x),c=>c.charCodeAt(0))
+async function key(pass,salt){let material=await crypto.subtle.importKey('raw',enc.encode(pass),'PBKDF2',false,['deriveKey'])
+return crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',iterations:600000,salt},material,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+function vault(){
+let stored
+try{stored=localStorage.getItem(vaultKey)}catch{return popup('Storage unavailable','Browser storage blocked. This session is temporary.')}
+let unlocking=stored&&!opened
+popup('Private workspace',`<p>${unlocking?'Unlock the existing local vault. This replaces temporary edits.':stored?'Save your current workspace again with its existing passphrase.':'Create a local encrypted vault for your inputs, accounts and decisions.'}</p><p>Changes stay in memory until you save here. Use a unique passphrase. No recovery service or cloud backup. Clearing browser data or moving the file may lose access.</p>
+<form id=secure autocomplete=off><label>Vault passphrase<input type=password required minlength=14 maxlength=250 id=pass autocomplete=off></label>${!stored?'<label>Repeat passphrase<input required type=password id=again autocomplete=off></label>':''}<button class=btn>${unlocking?'Unlock':'Save encrypted'}</button><p id=problem class=error></p></form>
+<div class=row><button class=link id=lock>Lock and clear session</button><button class=link id=wipe>Erase local data</button></div><button class=link id=safety>Security risks and safeguards</button>`)
+$('safety').onclick=safety
+$('lock').onclick=()=>{if(!dirty||confirm('Discard unsaved changes and reload?'))location.reload()}
+$('wipe').onclick=()=>{if(confirm('Permanently erase the vault, previous Tally data and unsaved changes in this browser?')){for(let k of [vaultKey,'tally1logs','tally1inputs'])localStorage.removeItem(k);location.reload()}}
+let f=$('secure')
+f.onsubmit=async e=>{e.preventDefault();let btn=f.querySelector('button');btn.disabled=true
+try{let pass=$('pass').value;if(pass.trim().length<14||(!stored&&pass!==$('again').value))throw Error('Use at least 14 characters and make sure the entries match.')
+if(!crypto.subtle)throw Error('Encryption unavailable in this browser.')
+let content
+if(stored){let obj=JSON.parse(stored);try{content=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:decode(obj.iv)},await key(pass,decode(obj.salt)),decode(obj.data))))}catch{throw Error('Cannot unlock. Check the passphrase or stored data.')}}
+if(!f.isConnected||!$('modal').open)return
+if(unlocking){if(dirty&&!confirm('Replace this session with the saved vault?'))return
+locationOpts={...optsDefault,...content.locationOpts};holdings=content.holdings;logs=content.logs;restore(content.inputs);switchTo(false);stamp=stored}
+else{
+if(stored!==stamp)throw Error('Vault changed in another tab. Reload before editing.')
+if(!current||JSON.stringify(collect())!==JSON.stringify(current.s))throw Error('Fix invalid comparison inputs before saving.')
+let salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12))
+let data=await crypto.subtle.encrypt({name:'AES-GCM',iv},await key(pass,salt),enc.encode(JSON.stringify({logs,inputs:current.s,holdings,locationOpts})))
+if(!f.isConnected||!$('modal').open)return
+if(localStorage.getItem(vaultKey)!==stamp)throw Error('Storage changed. Reload before saving.')
+let next=JSON.stringify({salt:b64(salt),iv:b64(iv),data:b64(data)})
+localStorage.setItem(vaultKey,next);stamp=next}
+opened=true;dirty=false;$('status').textContent='Saved · Lock';$('modal').close()
+}catch(error){$('problem').textContent=error.message}finally{btn.disabled=false}}}
+function safety(){popup('Security and limits',`<h3>Device access</h3><p>Working data lives in this tab. Save explicitly with AES-GCM and a passphrase-derived key. Lock before leaving. A compromised device, browser extension, modified HTML, screenshot or unlocked tab can expose data. No automatic timeout. Use a private device, screen lock, updates and disk encryption.</p>
+<h3>Brokerage access</h3><p>No network sync, credentials or trade permissions. Never paste a broker password, SIN or key here. CRA links open externally. A future connection would require read-only scopes, broker-hosted consent, revocation and secure token storage.</p>
+<h3>Imports</h3><p>Files stay local. Size and field limits, text escaping, currency checks, duplicate checks and explicit previews reduce risk. Verify totals, account and dates against your statement. Files may be incomplete or forged. Imported values never set contribution room. Source files and downloads remain outside the vault.</p>
+<h3>Loss and retention</h3><p>Use one tab. Save after edits. Lost passphrases and cleared browser data cannot be recovered. Erasing local data cannot erase device backups or external CSV files. Earlier prototype data may remain unencrypted until erased.</p>`)}
+let logs=read('logs',[]),current,choice
+function collect(){return Object.fromEntries([...form.querySelectorAll('input,select')].map(el=>[el.id,el.type==='number'?+el.value:el.value]))}
+function restore(s){for(let k in s)if($(k))$(k).value=s[k];render()}
+const sample=collect()
+// Thresholds, rates in percent, basic personal amount. CRA T4127 124th edition and RQ.
+const bands={
+CA:[[60044,120088,186157,265203],[14,20.5,26,29,33]],
+AB:[[62424,157344,188813,251750,377625],[8,10,12,13,14,15],23225],
+BC:[[50363,100728,115648,140430,190405,265545],[5.6,7.7,10.5,12.29,14.7,16.8,20.5],13216],
+MB:[[47000,100000],[10.8,12.75,17.4],15780],
+NB:[[53693,107388,198902],[9.4,14,16,19.5],14019],
+NL:[[46152,92303,164792,230710,294734,589469,1178938],[8.7,14.5,15.8,17.8,19.8,20.8,21.3,21.8],15495],
+NS:[[32080,64160,100827,162624],[8.79,14.95,16.67,17.5,21],12350],
+NT:[[54381,108765,176827],[5.9,8.6,12.2,14.05],18672],
+NU:[[57252,114503,186156],[4,7,9,11.5],20170],
+ON:[[55023,110049,150000,220000],[5.05,9.15,11.16,12.16,13.16],13261],
+PE:[[33928,65820,106890,142520,200000],[9.5,13.47,16.6,17.62,19,20],15000],
+QC:[[56055,112105,136410],[14,19,24,25.75],19549],
+SK:[[55950,159856],[10.5,12.5,14.5],21411],
+YT:[[60044,120088,186157,500000],[6.4,9,10.9,12.8,15]]}
+const pos=x=>Math.max(x,0),clamp=(x,m)=>Math.min(pos(x),m)
+function ladder(x,[edges,rates]){
+return rates.reduce((sum,r,j)=>sum+pos(Math.min(x,edges[j]??Infinity)-(edges[j-1]||0))*r/100,0)}
+function bill(s,x){
+let p=s.province,b=bands[p],basic=16879-1665*clamp((x-186157)/79046,1)
+let fed=pos(ladder(x,bands.CA)-basic*.14-s.fc)*(p==='QC'?.835:1)
+let bp=p==='YT'?basic:p==='MB'?15780*clamp((400000-x)/200000,1):b[2]
+let local=pos(ladder(x,b)-bp*b[1][0]/100-s.pc)
+if(p==='BC')local=pos(local-pos(690-pos(x-25570)*.0356))
+if(p==='ON'){
+local+=.2*pos(local-5940)+.36*pos(local-7603)
+local-=clamp(612-local,local)
+local+=clamp(.06*(x-20000),300)+clamp(.06*(x-36000),150)+clamp(.25*(x-48000),150)+clamp(.25*(x-72000),150)+clamp(.25*(x-200000),150)}
+return fed+local}
+function savings(s,a){return s.mode==='auto'?bill(s,s.income)-bill(s,pos(s.income-a)):a*s.now/100}
+function calculate(s,frozen){
+const {amount:A,years:y,rate,now,exit,kind}=s,r=rate/100,t=now/100,w=exit/100,F=(1+r)**y
+const i=kind==='i'?r:kind==='m'?s.interest/100:0,d=kind==='d'?r:kind==='m'?s.dividend/100:0
+let us=d>0&&['direct','fund'].includes(s.origin),wh=us?.15:0,credit=us?Math.min(t,.15*s.ftc/100):0
+function taxable(n){let basis=1,v=1,tax=0,withheld=0,used=0
+for(let j=0;j<n;j++){let drag=v*(i*t+d*(us?t+wh-credit:s.dt/100));withheld+=v*d*wh;used+=v*d*credit;tax+=drag;basis+=v*(i+d)-drag;v=v*(1+r)-drag}
+let sale=pos(v-basis)*.5*w
+return {net:v-sale,tax:tax+sale,withheld,used}}
+const side=taxable(y),extra=s.refund==='r'?taxable(y-1):{net:1,tax:0,withheld:0,used:0}
+const cap=[Math.min(A,s.tf),Math.min(A,s.rr),s.home==='n'?0:Math.min(A,s.fh),A]
+const unit=names.map((_,k)=>{
+if(k===3)return side
+let h=k===1&&s.origin==='direct'?0:d*wh,g=(1+r-h)**y,out=k===1||k===2&&s.home==='t'?g*w:0
+let withheld=h*(Math.abs(r-h)<1e-10?y:(g-1)/(r-h))
+return {net:g-out,tax:out+withheld,withheld,used:0,out,g}})
+function plan(id,parts){
+let ded=0,net=0,tax=0,withheld=0,used=0,out=0,other=0,registered=0
+for(let [k,a] of parts){let u=unit[k];if(k===1||k===2)ded+=a
+net+=a*u.net;tax+=a*u.tax;withheld+=a*u.withheld;used+=a*u.used;out+=a*(u.out||0);registered+=a*(u.g||0);if(k===3)other+=a*u.net}
+let cash=savings(s,ded)
+return {id,name:names[id]||(id===5?'Your split':'Split plan'),a:id>=4?A:cap[id],parts,label:id>=4?parts.map(([k,a])=>money(a)+' in '+names[k]).join(' + '):'',net:net+cash*extra.net,tax:tax+cash*extra.tax,cash,ded,out,registered,extra:cash*extra.net,side:other,withheld:withheld+extra.withheld*cash,used:used+extra.used*cash}}
+let rows=names.map((_,k)=>plan(k,cap[k]<A?[[k,cap[k]],[3,A-cap[k]]]:[[k,A]]))
+let ranked=rows.filter(v=>v.a).sort((a,b)=>b.net-a.net),best=ranked[0]
+if(frozen)best=plan(4,frozen)
+else{
+let [u,v]=unit[1].net>=unit[2].net?[1,2]:[2,1],limit=Math.min(A,cap[1]+cap[2])
+let cuts=[0,limit,cap[u],A-cap[0]]
+if(s.mode==='auto')for(let x of [...bands.CA[0],...bands[s.province][0],0,16879,20000,25000,25570,36000,38500,48000,48600,72000,72600,200000,200600,400000])cuts.push(s.income-x)
+for(let n of cuts){if(n<0||n>limit)continue
+let tf=unit[0].net>=unit[3].net?Math.min(cap[0],A-n):0
+let a=plan(4,[[u,Math.min(n,cap[u])],[v,pos(n-cap[u])],[0,tf],[3,A-n-tf]].filter(([k,m])=>m>.00001))
+if(a.net>best.net+.005)best=a}}
+if(best.id===4){rows.push(best);ranked.unshift(best)}
+if(s.custom==='yes'){
+let parts=[[1,s.cr],[2,s.ch],[0,s.ct],[3,A-s.cr-s.ch-s.ct]].filter(([k,m])=>m>.00001)
+let custom=plan(5,parts)
+let match=ranked.find(v=>v.parts.length===parts.length&&v.parts.every(([k,m])=>parts.some(([i,n])=>k===i&&Math.abs(n-m)<.001)))
+rows[5]=custom
+if(match){match.name+=' · your split';if(match.id!==4)rows[5].duplicate=true}
+else {ranked.push(custom);ranked.sort((a,b)=>b.net-a.net)}}
+return {rows,ranked,gross:A*F,us,d}}
+function taxPanel(s,c){
+let html=''
+if(s.mode==='auto'){
+let before=bill(s,s.income)
+html+='<div class=card><div class=row><h2>2027 deduction savings</h2><span class=pill>'+s.now.toFixed(2)+'% marginal</span></div><p class=hint>'+money(s.income)+' taxable income in '+s.province+' · '+money(before)+' estimated tax before deductions</p>'
+if(s.custom==='yes'){
+let first=savings(s,s.cr),both=savings(s,s.cr+s.ch)
+html+='<div class=note><b>Your split · '+money(both)+' combined savings</b><br>RRSP first '+money(first)+' · FHSA adds '+money(both-first)+'. The order changes the attribution only.</div>'}
+let seen=new Set()
+for(let v of c.ranked){if(!v.ded||seen.has(v.ded))continue;seen.add(v.ded)
+let end=pos(s.income-v.ded),points=[...new Set([s.income,...[...bands.CA[0],...bands[s.province][0]].filter(x=>x>end&&x<s.income),end])].sort((a,b)=>b-a)
+html+='<details><summary>'+money(v.ded)+' deducted → '+money(v.cash)+' saved ('+(100*v.cash/v.ded).toFixed(2)+'%)</summary><p>Income after deduction '+money(end)+' · estimated tax '+money(bill(s,end))+'</p>'
+for(let j=1;j<points.length;j++){let a=points[j-1],b=points[j],save=bill(s,a)-bill(s,b);html+='<div class=row><small>'+money(a)+' → '+money(b)+' · '+(100*save/(a-b)).toFixed(2)+'% average</small><b>'+money(save)+'</b></div>'}
+html+='</details>'}
+html+='<p class=hint>RRSP and FHSA share one deduction per plan. Includes basic credits. See Tax rules for omissions. Savings are a reduction in tax, not a guaranteed refund.</p></div>'}
+if(c.us)html+='<div class=card><h2>U.S. dividend withholding</h2><p>'+money(s.amount*c.d)+' gross dividends in year one. '+(s.origin==='direct'?'Direct RRSP exemption on available room saves '+money(c.rows[1].a*c.d*.15)+' of first-year withholding.':'Withholding occurs inside the fund, including in an RRSP.')+'</p><small>Totals over '+s.years+' year'+(s.years===1?'':'s')+', including taxable overflow and reinvested savings</small>'+c.ranked.map(v=>'<div class="row note"><b>'+v.name+'</b><span>'+money(v.withheld)+' withheld · '+money(v.used)+' credited</span></div>').join('')+'<p class=hint>Gross foreign dividends face ordinary income tax in taxable accounts. Estimated credits are capped at Canadian tax on the dividend. No Canadian dividend credit.</p></div>'
+return html}
+function popup(t,h){$('title').textContent=t;$('body').innerHTML=h;$('modal').showModal()}
+function chart(s,id,parts){let vals=Array.from({length:s.years+1},(_,j)=>j?calculate({...s,years:j},id===4?parts:null).rows[id].net:s.amount),max=Math.max(...vals),min=Math.min(...vals)*.96,pts=vals.map((v,j)=>[6+210*j/s.years,100-87*(v-min)/(max-min)]),line=pts.map(a=>a.join(',')).join(' ')
+return '<svg viewBox="0 0 226 130" role=img aria-label="Projected after-tax value by year"><defs><linearGradient id=fade x2="0" y2="1"><stop stop-color="#b8ef9d" stop-opacity=".35"/><stop offset="1" stop-color="#b8ef9d" stop-opacity="0"/></linearGradient></defs><path d="M6 15H216M6 55H216M6 100H216" stroke="#ffffff30" stroke-dasharray="3 4"/><polygon points="6,104 '+line+' 216,104" fill="url(#fade)"/><polyline points="'+line+'" fill="none" stroke="#b8ef9d" stroke-width="3"/><circle cx="216" cy="'+pts.at(-1)[1]+'" r="5" fill="#b8ef9d"/><g fill="#c2dbcc" font-size="11"><text x="5" y="123">Today</text><text x="216" y="123" text-anchor="end">Year '+s.years+'</text></g></svg>'}
+function render(){
+let s=collect();current=null;$('customFields').hidden=s.custom!=='yes'
+$('autoFields').hidden=s.mode!=='auto';$('now').readOnly=s.mode==='auto'
+if(s.mode==='auto'){$('now').value=((bill(s,s.income+1)-bill(s,s.income))*100).toFixed(2);s.now=+$('now').value}
+$('usfields').hidden=s.origin==='other'
+$('mixed').hidden=s.kind!=='m';$('divlabel').hidden=s.origin!=='other'||!['d','m'].includes(s.kind);$('fhlabel').hidden=s.home==='n'
+for(let el of form.querySelectorAll('input'))el.disabled=!!el.closest('[hidden]')
+let err=!form.checkValidity()||!s.asset.trim()?'Complete the highlighted inputs with valid values.':s.home!=='n'&&s.years>15?'FHSA withdrawals beyond 15 years are outside this model. Select unavailable or shorten the horizon.':s.kind!=='g'&&s.rate<0||s.kind==='m'&&s.interest+s.dividend>s.rate+1e-8?'Use nonnegative yields within the total return. For a loss, choose capital growth only.':''
+if(!err&&s.custom==='yes'&&(s.cr>s.rr||s.ch>(s.home==='n'?0:s.fh)||s.ct>s.tf||s.cr+s.ch+s.ct>s.amount+.00001))err='Your split exceeds available room or your investment budget. Check FHSA status and the allocation amounts.';if(err){$('result').innerHTML='<div class="card error">'+err+'</div>';return}
+let c=calculate(s),[x,z]=c.ranked,gap=z?x.net-z.net:0;current={s,c}
+let reason=['No Canadian tax on TFSA growth or withdrawals.','The deduction offsets some or all of the withdrawal tax.','Your qualifying withdrawal is tax-free and the contribution is deductible.','No contribution room is required.'][x.id]
+if(x.id>=4)reason=x.label+'.';if(x.id===2&&s.home==='t')reason='The deduction helps cover the taxable withdrawal.'
+$('result').innerHTML=`<div class="card hero"><div class=eyebrow>${z&&gap<.5?'Joint lead':z?'Highest among plans tested':'Only available option'} · ${x.name}${x.a<s.amount?' + taxable':''}</div><div class=big>${money(x.net)}</div><p>After tax in ${s.years} year${s.years===1?'':'s'}${z?' · <strong>'+money(gap)+' ahead of '+z.name+(z.a<s.amount?' + taxable':'')+'</strong>':''}</p><p>${reason}</p>${chart(s,x.id,x.parts)}</div>
+<div class=card><div class=row><h2>Account comparison</h2><button class=link data-act="math">Show the math</button></div><p class=hint>Same ${money(s.amount)} budget. Single-account rows put overflow in non-registered.</p>
+${[...c.ranked,...c.rows.filter(v=>!v.a&&!v.duplicate)].map((v,j)=>`<div class="rank ${j?'':'best'}"><span class=num>${v.a?j+1:'–'}</span><div><h3>${v.name}</h3>${v.a?'<div class=track><div style="width:'+100*v.net/x.net+'%"></div></div><small>'+(v.label||money(v.a)+' invested'+(v.a<s.amount?' + '+money(s.amount-v.a)+' taxable':''))+'</small>':'<small>'+(v.id===2&&s.home==='n'?'Eligibility unconfirmed':'No room entered')+'</small>'}</div><div class=right>${v.a?'<div class=value>'+money(v.net)+'</div><small>'+money(v.tax)+' tax · '+money(v.cash)+' saved now</small>':'—'}</div></div>`).join('')}
+<div class="flex actions"><select aria-label="Account to record" id=pick>${c.ranked.map(v=>'<option value="'+v.id+'">'+v.name+(v.a<s.amount?' + taxable':'')+'</option>').join('')}</select><button class=btn data-act="save">Save decision →</button></div></div>
+${taxPanel(s,c)}<div class="card"><h2>What could change the answer?</h2><p id=sensitivity></p><button class=link data-act="rules">View assumptions and CRA sources ↗</button></div>`
+let alt=calculate({...s,refund:s.refund==='r'?'c':'r'}).ranked[0]
+$('sensitivity').textContent=s.rr||s.home!=='n'&&s.fh?(s.refund==='r'?'Keeping the tax savings in cash':'Reinvesting the tax savings after one year')+' puts '+(alt.label||alt.name)+' first at '+money(alt.net)+'. Try changing the exit rate to reflect your future income.':'Available room controls which accounts can compete. Check your latest contributions before relying on the ranking.'
+}
+function math({s,c}){popup('How the estimates work',`<p>${money(s.amount)} × (1 + ${s.rate}%) raised to ${s.years} years = <b>${money(c.gross)}</b> before tax.</p><p>${esc(s.asset)} · ${s.province} · ${s.now}% now · ${s.exit}% at exit · ${({g:'capital growth',i:'interest',d:'dividends',m:'mixed'})[s.kind]}${s.kind==='m'?' ('+s.interest+'% interest, '+s.dividend+'% dividends)':''}${['m','d'].includes(s.kind)?c.us?' · '+(s.origin==='direct'?'direct US':'Canadian fund')+' · '+s.ftc+'% credit use':' · '+s.dt+'% effective dividend tax':''}</p><p>Room entered (TFSA / RRSP / FHSA) · ${money(s.tf)} / ${money(s.rr)} / ${s.home==='n'?'unavailable':money(s.fh)+(s.home==='q'?' qualifying':' taxable')}</p>`+taxPanel(s,c)+c.ranked.map(v=>`<div class=note><b>${v.name} · ${money(v.net)}</b><br>${v.label|| (v.id===3?'Sold at the end after annual distribution taxes.':money(v.registered??v.a*(1+s.rate/100)**s.years)+' at exit − '+money(v.out)+' withdrawal tax + '+money(v.extra)+' from tax savings + '+money(v.side)+' after-tax overflow.')}<br>Tax paid across all holdings ${money(v.tax)}. Initial tax savings ${money(v.cash)}${s.refund==='r'?' reinvested after year one.':' held in cash.'}</div>`).join('')+'<p>Annual tax reduces future growth. Total tax paid can differ from the gap in final wealth. Figures rounded independently.</p><button class=link data-act="rules">Tax formulas and CRA sources ↗</button>')}
+function showRules(){
+const root='https://www.canada.ca/en/revenue-agency/services/',base=root+'tax/individuals/topics/',fh=base+'first-home-savings-account/',rr=base+'rrsps-related-plans/',tax=base+'about-your-tax-return/tax-return/completing-a-tax-return/',link=(u,l)=>'<a target=_blank rel=noopener href="'+u+'">'+l+' ↗</a>'
+popup('2027 planning rules',`<p>${link(root+'tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html','CRA annual limits')} · Enter personal remaining room after all transactions, including those CRA hasn’t processed.</p>
+<h3>TFSA</h3><p>$7,500 new annual limit for eligible residents. No deduction. Growth and withdrawals generally tax-free. ${link(base+'tax-free-savings-account/withdraw.html','Withdrawn room returns next calendar year')}.</p>
+<h3>RRSP</h3><p>New room generally starts at 18% of 2026 earned income up to $35,390, plus unused room and adjustments including pensions. Check both available room and unused contributions. ${link(rr+'contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html','Deduction limit')} · ${link(rr+'making-withdrawals/withdrawing-your-rrsps.html','Ordinary withdrawal')} taxed in full at your assumed exit rate.</p>
+<h3>FHSA</h3><p>Room starts on opening. Generally $8,000 per year plus up to $8,000 carried forward, $40,000 lifetime. ${link(fh+'contributing-your-fhsa.html','Participation room')} · ${link(fh+'withdrawals-transfers-out-your-fhsas.html','Qualifying home withdrawals')} are tax-free. Other cash withdrawals generally taxable. Confirm your ${link(fh+'closing-your-fhsa.html','closing deadline')} including age 71, first qualifying withdrawal and 15-year rules.</p>
+<h3>Taxable investments</h3><p>Each year, subtract ${link(tax+'personal-income/line-12100-interest-other-investment-income.html','interest tax')} at today’s rate and dividend tax at your effective rate after applicable ${link(tax+'deductions-credits-expenses/line-40425-federal-dividend-tax-credit.html','credits')}. Add reinvested net distributions to cost basis. At sale, tax positive gains × 50% × exit rate. ${link(root+'forms-publications/publications/t4037/capital-gains.html','CRA capital gains guide')} · inclusion assumed unchanged. No loss credits.</p>
+<h3>2027 income tax</h3><p>${link(root+'forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html','CRA T4127, tables 8.1 and 8.2')} · ${link('https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/employers-principal-changes-for-2027/','Revenu Québec 2027')}. Federal plus provincial or territorial brackets, basic personal credits, Québec federal abatement, Ontario surtax, reduction and health premium, BC reduction. Other credits require manual entry. No family amounts, other low-income reductions, minimum tax, income-tested benefits or payroll calculation. Marginal rate uses the next dollar. Savings compare tax before and after combined deposits, floored at zero income. No value assigned to deferred deductions.</p>
+<h3>U.S. income</h3><p>For Canadian residents eligible under the ${link('https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html','Canada–U.S. treaty, Articles X and XXI')}, assume 15% on ordinary U.S. dividends, 0% on qualifying direct RRSP holdings. Confirm applicable documentation with your broker. ${link('https://help.wealthsimple.com/hc/en-ca/articles/360056584994-Non-resident-withholding-taxes-and-how-to-minimize-them','Fund-level withholding')} remains for a Canadian ETF holding U.S. shares. No ADRs, partnerships, special REIT distributions, multi-layer funds, U.S. taxpayers, FX fees or currency fluctuations. Use gross yield before withholding. For taxable holdings, model Canadian tax on gross dividends plus withholding less usable ${link(tax+'deductions-credits-expenses/line-40500-federal-foreign-tax-credit.html','foreign tax credit, T2209')}. This is not a credit eligibility calculation.</p>
+<h3>Model limits</h3><p>One Canadian resident, qualified holdings, one deposit, constant annual returns after fees and complete liquidation. Deduct RRSP and FHSA deposits this year. Splits test room and selected tax boundaries. Results may miss an optimum. Savings earn zero or compound in taxable investments from the end of year one. Future annual income uses today’s marginal rate and exits use your flat assumption. Transfers, conversions and home buyer plans are excluded. No inflation or law changes. Confirm personal circumstances separately.</p>`)}
+function day(add=0){let d=new Date();d.setFullYear(d.getFullYear()+add);return new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,10)}
+function savePlan(){choice=+$('pick').value;let v=current.c.rows[choice],other=current.c.ranked.find(x=>x.id!==choice)
+popup('Record your choice',`<p>${v.label||money(v.a)+' in '+v.name}${current.s.amount>v.a?' and '+money(current.s.amount-v.a)+' in non-registered':''}. Expected total <b>${money(v.net)}</b>.${other?' Compare with '+other.name+' at '+money(other.net)+'.':''}</p><form id=save><label>Review date<input type=date id=when min="${day()}" value="${day(current.s.years)}" required></label><label>Why this account? (optional)<input id=why maxlength=300></label><p class=hint>The review appears here when due. No external reminders. This saves a plan, not a contribution.</p><button class=btn>Confirm and save</button></form>`)
+$('save').onsubmit=e=>{e.preventDefault();logs.unshift({...current,choice,other:other?.id,date:day(),when:$('when').value,why:$('why').value,imports:[]});persist()}}
+function persist(){write('logs',logs);$('modal').close();journal()}
+function switchTo(b){$('locationPage').hidden=true;$('locationNav').classList.remove('active');$('planner').hidden=b;$('records').hidden=!b;$('compare').classList.toggle('active',!b);$('journal').classList.toggle('active',b);window.scrollTo(0,0)}
+function journal(){switchTo(true);$('records').innerHTML='<div class="intro row"><h1>Decisions</h1><button class=btn data-act="new">New comparison</button></div>'+(!logs.length?'<div class=card>Save a comparison to start your decision history.</div>':'')+logs.map((l,j)=>{
+let v=l.c.rows[l.choice],o=l.c.rows[l.other],g=l.grade
+return `<div class="card log"><div class=row><h2>${esc(l.s.asset)} · ${money(l.s.amount)}</h2><span class=pill>${g?'Reviewed':l.when<=day()?'Review due':'Review '+l.when}</span></div>
+<p>${l.date} · ${v.label||money(v.a)+' in '+v.name}${v.a<l.s.amount?' + '+money(l.s.amount-v.a)+' taxable':''} → <b>${money(v.net)}</b> expected${o?' vs '+o.name+' at '+money(o.net):''} over ${l.s.years} years.</p><p>${esc(l.why)}</p>
+${g?'<div class=note><b>'+money(g.a)+' after tax'+(o?' · '+money(Math.abs(g.a-g.b))+(g.a>=g.b?' ahead of ':' behind ')+o.name+' ('+money(g.b)+')':'')+'</b><br>Replay on '+g.date+' · '+g.y+' years at '+g.r+'% · '+g.w+'% exit rate. Same investment and original allocation, modelled taxes.</div>':''}
+${l.imports.map(f=>'<details><summary>'+esc(f.label)+' · '+f.rows.length+' imported rows</summary><pre>'+esc(f.rows.join('\n'))+'</pre></details>').join('')}
+<div class="flex actions"><button class=btn data-act="review-${j}">Review outcome</button><button class="soft btn" data-act="import-${j}">Attach CSV</button><button class=link data-act="frozen-${j}">Frozen assumptions</button><button class=link data-act="remove-${j}">Delete</button></div></div>`}).join('')}
+function removePlan(j){if(confirm('Delete this decision and its attached records?')){logs.splice(j,1);persist()}}
+function review(j){let l=logs[j],g=l.grade
+popup('Replay the decision',`<p>Use the investment’s annualized pre-tax total return, including distributions. The original yields and deduction rate stay fixed. Earlier reviews assume sale at that point.</p><form id=replay><label>Whole years held<input id=held type=number required min=1 max=${l.s.home==='n'?60:15} value=${g?.y??l.s.years}></label><label>Realized annual return (%)<input id=real type=number step=.01 min=-99 max=1000 required value="${g?.r??''}"></label><label>Tax rate at withdrawal (%)<input id=end type=number required step=.01 min=0 max=70 value=${g?.w??l.s.exit}></label><div id=feedback class=error></div><button class=btn>Save replay</button></form>`)
+$('replay').onsubmit=e=>{e.preventDefault();let y=+$('held').value,r=+$('real').value,w=+$('end').value,s={...l.s,years:y,rate:r,exit:w}
+if((['d','i'].includes(s.kind)&&r<0)||(s.kind==='m'&&100+r<s.interest+s.dividend))return $('feedback').textContent='Return is inconsistent with the income assumptions.'
+let rows=calculate(s,l.c.rows[4]?.parts).rows;l.grade={y,r,w,date:day(),a:rows[l.choice].net,b:rows[l.other]?.net};persist()}}
+function csv(str){let rows=[],row=[],v='',q=false;for(let i=0;i<str.length;i++){let c=str[i];if(c==='"'){if(!q&&v.length)throw Error('Unexpected quote in CSV.');if(q&&str[i+1]==='"'){v+='"';i++}else q=!q}else if(!q&&c===','){row.push(v.trim());v=''}else if(!q&&/[\r\n]/.test(c)){row.push(v.trim());if(row.some(Boolean))rows.push(row);row=[];v=''}else v+=c}if(q)throw Error('Unclosed quote');row.push(v.trim());if(row.some(Boolean))rows.push(row);return rows}
+function importFile(j){let l=logs[j];popup('Attach brokerage activity',`<p>Choose a single-account CAD activity file. Accepted rows become supporting notes only. They never change room, returns or frozen amounts.</p><label>Account for this file<select id=label>${names.map((n,k)=>'<option '+(k===l.choice?'selected':'')+'>'+n+'</option>').join('')}</select></label><label>Drop or choose a CSV (up to 1 MB)<input id=file type=file accept=".csv"></label><p class=hint>Expected columns and example row</p><pre>Date,Action,Symbol,Amount
+2027-01-05,Buy,XYZ,-10000</pre><div id=preview></div>`)
+$('file').onchange=async()=>{let f=$('file').files[0],p=$('preview');p.replaceChildren();if(!f)return
+try{if(f.size>1e6)throw Error('Please use a file under 1 MB.')
+let [h,...data]=await fileRows(f);if(f!==$('file')?.files[0])return;if(!h||!data.length)throw Error('No activity rows.')
+let cols=h.map(x=>x.toLowerCase().replace(/[^a-z]/g,'')),ix=['date|transactiondate|tradedate','action|type|activitytype|transactiontype','symbol|ticker','amount|netamount|netcash'].map(a=>cols.findIndex(x=>a.split('|').includes(x))),currency=cols.indexOf('currency')
+if(ix.includes(-1)||new Set(cols).size!==cols.length)throw Error('Missing or duplicate headers. Found '+h.join(', ')+'. Use the template above.')
+let good=[],bad=[]
+data.forEach((row,k)=>{let [d,a,s,m]=ix.map(i=>row[i]||''),v=m.replace(/^\$/,'').replaceAll(',',''),date=new Date(d)
+let reason=row.length!==h.length?'column count':currency>=0&&row[currency].toUpperCase()!=='CAD'?'currency':!/^\d{4}-\d\d-\d\d$/.test(d)||isNaN(date)||date.toISOString().slice(0,10)!==d?'date':!/^[a-z][a-z 0-9._/-]{0,45}$/i.test(a)||!/^[a-z0-9][a-z0-9.:/_-]{0,21}$/i.test(s)?'invalid action or symbol':!Number.isFinite(+v)||Math.abs(+v)>1e12?'amount':!/^[-+]?\d+(\.\d+)?$/.test(v)||m.includes(',')&&!/^[-+]?\$?\d{1,3}(,\d{3})+(\.\d+)?$/.test(m)?'amount':''
+if(reason)bad.push('Row '+(k+2)+' · '+reason);else good.push([d,a,s,v].join(' | '))})
+p.innerHTML='<p>Ignored columns · '+esc(h.filter((_,i)=>!ix.includes(i)&&i!==currency).join(', ')||'none')+'</p><b>'+good.length+' accepted · '+bad.length+' skipped</b><pre>'+esc([...good,...bad].join('\n'))+'</pre><small>Check for duplicates and confirm all rows belong to the selected account.</small><br><button class=btn id=attach '+(good.length?'':'disabled')+'>Attach accepted rows</button>'
+$('attach').onclick=()=>{if(l.imports.some(i=>i.label.startsWith($('label').value+' · ')&&JSON.stringify(i.rows)===JSON.stringify(good))){p.textContent='Duplicate activity file.';return}l.imports.push({label:$('label').value+' · '+f.name,rows:good});persist()}
+}catch(e){p.textContent=e.message}}}
+$('compare').onclick=()=>switchTo(false);$('journal').onclick=journal;$('rules').onclick=showRules;$('reset').onclick=()=>{write();restore(sample)};$('accounts').onclick=openAccounts;$('status').onclick=vault;$('risks').onclick=safety
+$('modal').onclose=()=>{if(!$('locationPage').hidden&&$('upload')&&!demoMode)locationPage();$('body').replaceChildren()}
+form.oninput=e=>{if(e.target.id==='origin'&&$('origin').value!=='other'&&['g','i'].includes($('kind').value))$('kind').value='m';write();render()};form.onsubmit=e=>e.preventDefault();restore(sample)
+try{if(localStorage.getItem(vaultKey))$('status').textContent='Unlock vault'
+if(localStorage.getItem('tally1logs')||localStorage.getItem('tally1inputs'))$('warning').textContent='Earlier unencrypted Tally data is still in this browser. Use the previous version to read it before erasing local data.'}catch{}
+document.addEventListener('click',e=>{
+const action=e.target.dataset.act
+if(!action)return
+const [name,n]=action.split('-'),j=Number(n)
+if(name==='close')$('modal').close()
+if(name==='math')math(current)
+if(name==='save')savePlan()
+if(name==='rules')showRules()
+if(name==='new')switchTo(false)
+if(!Number.isInteger(j)||!logs[j])return
+if(name==='review')review(j)
+if(name==='import')importFile(j)
+if(name==='frozen')math(logs[j])
+if(name==='remove')removePlan(j)
+})
+// Location scenarios use matched market orders within each account, never transfers.
+const buckets={skip:'Exclude',growth:'Price growth only',interest:'Interest',ca:'Canadian dividends',us:'Direct U.S. dividends',fund:'Canadian fund · U.S. dividends'}
+const optsDefault={fee:10,friction:0,carry:3,credit:100,divTax:15}
+let locationOpts={...optsDefault},demoMode=false,demoAccounts,exampleOpts
+function demoData(){
+return [['Everyday',0,'USDIV','us',4,2],['Retirement',1,'GROW','growth',0,6],['Brokerage',3,'BOND','interest',5,0,9500],['Savings',0,'INDEX','growth',0,5]].map(([nick,type,symbol,kind,yieldRate,growth,acb])=>({nick,type,date:day(),total:10000,rows:[{symbol,cad:10000,quantity:100,c:'CAD',value:10000,profile:{kind,yieldRate,growth,acb}}]}))}
+function numberField(key,label,v,min,max,step='.01'){
+return '<label>'+label+'<input type=number required min="'+min+'" max="'+max+'" step="'+step+'" data-field="'+key+'" value="'+esc(v??'')+'"></label>'}
+let monthlyMode=false
+const precise=n=>n.toLocaleString('en-CA',{style:'currency',currency:'CAD',maximumFractionDigits:2})
+function monthlyModel(m,s,o,b){
+const cents=n=>Math.round(n*100),budget=cents(b.deposit),months=s.years*12
+const room=[cents(s.tf),cents(s.rr),s.home==='n'?0:cents(s.fh),Infinity]
+const targets=new Map(),dest=new Set()
+for(let a of m.pool){
+if(!targets.has(a.r.symbol))targets.set(a.r.symbol,{symbol:a.r.symbol,asset:a,total:0,goal:[0,0,0,0],value:[0,0,0,0]})
+let t=targets.get(a.r.symbol)
+t.total+=a.r.cad;t.value[a.h.type]+=a.r.cad;t.goal[a.h.type]+=a.r.cad
+dest.add(a.h.type)}
+for(let q of m.chosen)for(let [a,z] of [[q.a,q.b],[q.b,q.a]]){
+let t=targets.get(a.r.symbol);t.goal[a.h.type]-=q.amount;t.goal[z.h.type]+=q.amount}
+let assets=[...targets.values()],base=assets.reduce((n,t)=>n+t.total,0)
+if(!base)return null
+function alignment(){
+let sum=0,matched=0
+for(let t of assets){
+let total=t.value.reduce((a,b)=>a+b,0);sum+=total
+for(let k=0;k<4;k++)matched+=Math.min(t.value[k],total*pos(t.goal[k])/t.total)}
+return Math.min(100,100*matched/sum)}
+let start=alignment(),hit=start+1e-8>=b.target?0:null,peak=start,projection=[],reserve=0,deduction=0,orders=0,spill=0,fee=0,totals=[0,0,0,0]
+let fallback=b.overflow==='taxable'&&dest.has(3)
+for(let month=1;month<=months;month++){
+if(month>1&&(month-1)%12===0){room[0]+=cents(b.newTF);room[1]+=cents(b.newRR)}
+let buys=[],remaining=budget+reserve
+for(let t of assets)for(let k=0;k<4;k++)t.value[k]*=(1+t.asset.units[k].rate)**(1/12)
+let nextValue=assets.reduce((v,t)=>v+t.value.reduce((a,n)=>a+n,0),0)+remaining/100
+let need=assets.map(t=>pos(nextValue*t.total/base-t.value.reduce((a,n)=>a+n,0)))
+let totalNeed=need.reduce((a,n)=>a+n,0),left=remaining
+for(let j=0;j<assets.length;j++){
+let t=assets[j],n=totalNeed>0?Math.min(left,Math.round(need[j]*left/totalNeed)):0
+left-=n;totalNeed-=need[j]
+if(!n)continue
+let amount=n,newTotal=t.value.reduce((v,x)=>v+x,0)+n/100
+let priority=t.goal.map((g,k)=>({k,gap:cents(newTotal*g/t.total-t.value[k])})).filter(x=>x.gap>0).sort((a,b)=>b.gap-a.gap)
+function buy(k,c,overflow){
+if(!c)return
+room[k]-=c;totals[k]+=c;t.value[k]+=c/100;amount-=c;remaining-=c
+if(month<=12&&(k===1||k===2))deduction+=c/100
+if(overflow)spill+=c
+let prev=buys.find(x=>x.symbol===t.symbol&&x.k===k)
+if(prev){prev.c+=c;prev.extra+=overflow?c:0}
+else buys.push({symbol:t.symbol,k,c,extra:overflow?c:0})}
+for(let {k,gap} of priority)buy(k,Math.min(amount,room[k],gap),false)
+if(amount&&fallback)buy(3,amount,true)
+}
+reserve=remaining;orders+=buys.length;fee+=buys.length*o.fee+(buys.reduce((v,x)=>v+x.c,0)/100)*o.friction/100
+let score=alignment()
+if(hit===null&&score+1e-8>=b.target)hit=month
+peak=Math.max(peak,score)
+projection.push({month,score,buys,reserve,room:room.slice(0,3)})}
+// Common new purchases cancel in the comparison. Reprice today's sale after year-one deductions.
+let income=pos(s.income-deduction)
+let avoided=s.mode==='auto'?bill(s,pos(s.income+m.gain*.5-deduction))-bill(s,income):m.tax
+let drag=0,exitDiff=0
+let years=m.path.map(({n,yearSaved,advantage})=>{
+drag+=yearSaved;exitDiff=0
+for(let q of m.chosen){
+let exit=u=>(1+u.rate)**n-u.value(n)
+exitDiff+=q.amount*(exit(q.x)+exit(q.z)-exit(q.a.base)-exit(q.b.base))}
+return {n,drag,exitDiff,delta:avoided-drag+exitDiff,wealth:-advantage+(avoided-m.tax)*(1+o.carry/100)**n}})
+return {start,hit,peak,projection,totals,reserve,orders,fee,spill,avoided,years,end:years.at(-1),fallback,assets}}
+function progressGraphic(plan,target){
+let points=[plan.start,...plan.projection.map(p=>p.score)],y=v=>121-v*1.06,x=i=>8+i*484/(points.length-1)
+let path=points.map((v,i)=>x(i).toFixed(2)+','+y(v).toFixed(2)).join(' ')
+let marker=plan.hit===null?'':'<circle r="4" fill="#fff" cx="'+x(plan.hit)+'" cy="'+y(points[plan.hit])+'"/>'
+return '<svg class="progressPlot" viewBox="0 0 500 149" role=img aria-label="Monthly alignment projection. Dashed line is the target."><path d="M8 15 H492 M8 68 H492 M8 121 H492" stroke="#ffffff24"/><path d="M8 '+y(target)+'H492" stroke="#ffdf95" stroke-dasharray="6 5" stroke-width="1.5"/><polygon fill="#b8ef9d19" points="8,121 '+path+' 492,121"/><polyline fill="none" stroke="#b8ef9d" stroke-width="2.6" points="'+path+'"/>'+marker+'<g fill="#d4e6df" font-size="12"><text x="8" y="143">Start</text><text x="250" y="143" text-anchor="middle" fill="#ffdf95">Dashed line · '+target+'% target</text><text x="492" y="143" text-anchor="end">Year '+plan.projection.length/12+'</text></g></svg>'}
+function monthlyPanel(m,s,o){
+let box=$('flowPanel')
+let settings=o.monthly??={deposit:1000,target:70,newTF:0,newRR:0,overflow:'taxable'}
+let profiles=new Map()
+for(let a of m.pool){let val=[a.p.kind,a.p.yieldRate,a.p.growth].join(':')
+if(profiles.has(a.r.symbol)&&profiles.get(a.r.symbol)!==val){box.innerHTML='<div class=card>Use consistent income types, yields and growth rates for '+esc(a.r.symbol)+' across accounts before planning monthly purchases.</div>';return}
+profiles.set(a.r.symbol,val)}
+if(!m.pool.length){box.innerHTML='<div class=card>Include holdings with complete tax and return assumptions to build a monthly plan.</div>';return}
+box.innerHTML=`<form id=flowInputs class=card><div class=row><h2>Rebalance without selling</h2><span class=pill>Monthly · CAD</span></div><div class=pair>${numberField('deposit','Monthly contribution ($)',settings.deposit,1,10000000)}${numberField('target','Target alignment (%)',settings.target,1,100)}</div>
+<p class=hint>Alignment measures how much of each investment sits in its proposed account types, weighted by market value. 100% can be impossible without selling. The default 70% is an example.</p>
+<div class="metrics note"><div><small>TFSA room</small><h3>${money(s.tf)}</h3></div><div><small>RRSP room</small><h3>${money(s.rr)}</h3></div><div><small>FHSA room</small><h3>${s.home==='n'?'Off':money(s.fh)}</h3></div><button type=button id=flowRoom class=link>Edit room</button></div>
+<div class=pair>${numberField('newTF','New TFSA room each future year ($)',settings.newTF,0,100000)}${numberField('newRR','New RRSP room each future year ($)',settings.newRR,0,100000)}</div>
+<label>When the target account is full<select data-field=overflow><option value=taxable>Use an included non-registered account, otherwise hold cash</option><option value=cash>Hold outside cash until room opens</option></select></label>
+<p class=hint>Starts January 2027. Future room is your estimate, added each January. No new FHSA room assumed. Confirm actual room and eligibility before contributing. The plan uses only account types in the included holdings.</p>
+<button class=btn>Build monthly plan →</button></form><div id=flowReport></div>`
+let f=$('flowInputs')
+f.querySelector('select').value=settings.overflow
+$('flowRoom').onclick=()=>{switchTo(false);$('tf').closest('details').open=true;$('tf').focus()}
+f.oninput=e=>{let u=e.target;if(u.value!==''&&u.validity.valid)settings[u.dataset.field]=u.type==='number'?+u.value:u.value
+if(!demoMode)write()
+$('flowReport').innerHTML='<div class=card>Rebuild the plan to apply changes.</div>'}
+f.onsubmit=e=>{e.preventDefault();show();$('flowReport').scrollIntoView({behavior:'smooth'})}
+function show(){
+let plan=monthlyModel(m,s,o,settings),{start,hit,peak,projection,totals,reserve,orders,fee,spill,avoided,years,end,fallback,assets}=plan
+const dateLabel=n=>new Date(2027,n-1,1).toLocaleString('en-CA',{month:'short',year:'numeric'}),pct=x=>x.toFixed(1)+'%',metric=(l,v)=>'<div><small>'+l+'</small><h2>'+v+'</h2></div>'
+const score=projection.at(-1).score
+let message=hit===0?'Already at target':hit===null?'Target not reached':dateLabel(hit)+' · '+hit+' month'+(hit===1?'':'s')
+let diff=(n,plus,minus)=>Math.abs(n)<.005?'No difference':precise(Math.abs(n))+' '+(n>0?plus:minus)
+function orderCost(p){
+let invested=p.buys.reduce((n,x)=>n+x.c/100,0)
+if(!invested)return '<p class=hint>No orders. Cash will be reconsidered next month.</p>'
+let cost=o.fee*p.buys.length+invested*o.friction/100
+return '<p class="'+(cost>invested*.01?'note':'hint')+'">Trading costs · '+precise(cost)+' extra ('+(100*cost/invested).toFixed(2)+'% of purchases). '+(cost>invested*.01?'Consider batching small orders. The projection assumes monthly purchases.':'')+'</p>'}
+function orderTable(p){
+return '<table class=timeline><thead><tr><th>Account type</th><th>Buy</th><th>Amount</th></tr></thead><tbody>'+p.buys.map(x=>'<tr><td>'+names[x.k]+'</td><td>'+esc(x.symbol)+(x.extra?' *':'')+'</td><td>'+precise(x.c/100)+'</td></tr>').join('')+'</tbody></table>'+(p.buys.some(x=>x.extra)?'<p class=hint>* Includes '+precise(p.buys.reduce((n,x)=>n+x.extra,0)/100)+' of taxable overflow.</p>':'')+'<p>Cash carried forward · '+precise(p.reserve/100)+'</p>'+orderCost(p)+'<small>Room left after this month · TFSA '+money(p.room[0]/100)+' · RRSP '+money(p.room[1]/100)+' · FHSA '+money(p.room[2]/100)+'</small>'}
+$('flowReport').innerHTML=`<div class="card hero"><div class=eyebrow>${settings.target}% location target</div><div class=big>${message}</div><p>Today ${pct(start)} · Highest ${pct(peak)} · Year ${s.years} ${pct(score)}</p>${progressGraphic(plan,settings.target)}<p>${hit===null?'Check room, overflow and the horizon. Existing units stay where they are.':score+1e-8<settings.target?'The target is reached temporarily. Later contributions or returns take it below target.':'The plan continues through the comparison horizon.'}</p></div>
+<div class=card><div class=row><h2>What to buy</h2><select style="width:auto" aria-label="Purchase month" id=flowMonth>${projection.map(p=>'<option value="'+(p.month-1)+'">'+dateLabel(p.month)+'</option>').join('')}</select></div><div id=monthOrders></div><div class=row><button class=link id=flowPrev>← Previous</button><span class=pill id=monthScore></span><button class=link id=flowNext>Next →</button></div><p class=hint>Dollar orders assume fractional units. Choose one eligible account of each type. Costs come from outside funds. Verify cash, FX and order minimums.</p></div>
+<div class=card><h2>Without selling vs. selling now</h2><p>${m.chosen.length?'Both paths make the same future buys. The sell-now path also executes the proposed changes today.':'No profitable change was selected. Both paths keep the existing positions. Purchases follow the existing mix.'}</p><div class="metrics note">${metric('Sale tax deferred',precise(avoided))}${metric('Initial fees avoided',precise(m.fees))}${metric('Total tax through exit',diff(end.delta,'less','more'))}${metric('After-tax wealth at exit',diff(end.wealth,'ahead','behind'))}</div>
+<p>Distribution tax over ${s.years} years · ${diff(-end.drag,'less','more')}. Exit tax · ${diff(end.exitDiff,'less','more')}.</p>
+<p class=hint>Tax totals include current sale tax, annual income taxes and a hypothetical liquidation of both paths. Wealth also includes compounding and fees. The sale tax estimate accounts for first-year deductible deposits. The initial set of moves comes from Sell now.</p>
+<details><summary>Annual comparison</summary><table class=timeline><tr><th>Year</th><th>Aligned</th><th>Tax saved through exit</th><th>Wealth advantage</th></tr>${years.map(y=>'<tr><td>'+y.n+'</td><td>'+pct(projection[y.n*12-1].score)+'</td><td>'+precise(y.delta)+'</td><td>'+precise(y.wealth)+'</td></tr>').join('')}</table><p class=hint>Negative numbers favour selling now. Each row assumes liquidation in that year.</p></details></div>
+<div class=card><h2>Where the contributions go</h2><div class="metrics note">${totals.map((n,k)=>metric(names[k],precise(n/100))).join('')}</div>
+<p>${precise(reserve/100)} left in outside cash · ${precise(spill/100)} routed to taxable overflow · ${orders} orders costing ${precise(fee)} on each path.</p>
+${!fallback&&settings.overflow==='taxable'?'<p class=hint>No included taxable account. Overflow stays in outside cash.</p>':''}
+<details><summary>Target locations and starting weights</summary>${assets.map(a=>'<p><b>'+esc(a.symbol)+'</b> · '+pct(100*a.total/assets.reduce((n,x)=>n+x.total,0))+' of holdings<br>'+a.goal.map((n,k)=>n>.001?names[k]+' '+pct(n*100/a.total):'').filter(Boolean).join(' · ')+'</p>').join('')}</details>
+${m.excluded.length?'<details open><summary>Excluded from both paths</summary>'+m.excluded.map(x=>'<p>'+esc(x)+'</p>').join('')+'</details>':''}
+<details><summary>How the monthly plan works</summary><p>Each month, after growth, cash goes to underweight symbols in proportion to their dollar shortfalls against the starting investment mix. Purchases favour the largest remaining account shortfall for each symbol. Unused cash is reconsidered next month. Distributions reinvest where held. Assumptions include steady returns and fixed tax rates for distributions and exits.</p>
+<p>The target is the account mix for each symbol after the proposed sell-now changes. Alignment sums the overlapping dollars in the actual and target locations, divided by current invested value. Outside cash and excluded holdings do not count. The first month meeting the target can differ from the final result. Use one consistent income and return profile per symbol across accounts.</p>
+<p>Both paths use the same deposits, purchases, costs and room. Their common future purchases cancel in the tax comparison, so changing monthly savings mainly changes the timeline. Tax on existing holdings uses proportional basis, no loss credits and the Compare exit rate. Year-one RRSP and FHSA deposits are assumed fully deductible. Future room is a scenario, not a CRA entitlement.</p></details></div>`
+let selector=$('flowMonth')
+function month(){let p=projection[+selector.value];$('monthOrders').innerHTML=orderTable(p);$('monthScore').textContent=pct(p.score)+' aligned';$('flowPrev').disabled=p.month===1;$('flowNext').disabled=p.month===projection.length}
+selector.onchange=month;$('flowPrev').onclick=()=>{selector.selectedIndex--;month()};$('flowNext').onclick=()=>{selector.selectedIndex++;month()};month()}
+show()}
+
+function locationPage(demo=false){
+demoMode=demo
+if(demo&&!demoAccounts){demoAccounts=demoData();exampleOpts={...optsDefault}}
+let list=demo?demoAccounts:holdings,opts=demo?exampleOpts:locationOpts
+let rows=list.flatMap(h=>h.rows.map(r=>({h,r})))
+let root=$('locationPage')
+switchTo(false);$('planner').hidden=true;root.hidden=false;$('compare').classList.remove('active');$('locationNav').classList.add('active')
+root.innerHTML=`<div class="row intro"><div><h1>Asset location</h1><p>Keep the same investments and account balances. Compare where each holding earns more after tax.</p></div><div class=flex><button class=link id=demoBtn>${demo?'Return to my portfolio':'Try an example'}</button><button class=btn id=importBtn>Import holdings</button></div></div>
+${demo?'<p class="card note">Fictional holdings · Uses your Compare tax settings. Example edits stay separate from the vault.</p>':''}
+<div class=card><div class=row><h2>${money(list.reduce((n,h)=>n+h.total,0))} CAD · ${list.length} accounts</h2><button id=editTax class=link>Edit tax assumptions</button></div><p>${current?current.s.province+' · '+(current.s.mode==='auto'?money(current.s.income)+' taxable income · ':'')+current.s.now+'% marginal · '+current.s.exit+'% exit · '+current.s.years+' years · 2027 model':'Complete your tax inputs in Compare first.'}</p><small>Check snapshot dates and confirm tax assumptions before relying on results. Sell now keeps balances fixed. Without selling uses the available room in Compare.</small></div>
+<div class="card row" id=flowNav><h2>Rebalance mode</h2><div class=flex><button class=btn id=sellMode>Sell now</button><button class=btn id=buyMode>Without selling</button></div></div><div id=analysisArea></div>`
+$('importBtn').onclick=openAccounts;$('demoBtn').onclick=()=>locationPage(!demo)
+$('editTax').onclick=()=>{switchTo(false);$('income').closest('div').hidden?$('now').focus():$('income').focus()}
+$('flowNav').hidden=!current||!rows.length||rows.length>250
+if(!current)return
+if(!rows.length){$('analysisArea').innerHTML='<div class="card"><h2>Start with two account types</h2><p>Import one CSV per account, then review each holding’s income type, yield, price growth and Canadian-dollar adjusted cost base. You can also explore an example without saving it.</p><pre>Symbol,Quantity,Market Value,Currency,IncomeType,YieldPct,GrowthPct,ACB_CAD\nABC,100,10000,CAD,interest,5,0,9500</pre><small>The last four columns are optional. IncomeType accepts growth, interest, ca, us, fund or skip.</small></div>';return}
+if(rows.length>250){$('analysisArea').innerHTML='<div class=card>This version supports up to 250 positions for location analysis. Your snapshots remain available in Accounts.</div>';return}
+$('analysisArea').innerHTML=`<form id=positionForm autocomplete=off><div class=card><div class=row><h2>Check your holdings</h2><span class=pill>${rows.length} positions</span></div>
+<p class=hint>Use gross annual cash yield and separate price growth. Select the tax treatment yourself. Currency alone cannot identify a U.S. holding. Only include securities eligible and suitable in both accounts.</p>
+${rows.map(({h,r},j)=>{
+let profile=r.profile??={kind:'skip'}
+return '<div class=position data-pos="'+j+'"><div class=asset><b>'+esc(r.symbol)+'</b> · '+money(r.cad)+'<br><small>'+esc(h.nick)+' · '+names[h.type]+'<br>'+esc(h.date)+'</small></div><label>Income type<select data-field=kind>'+Object.entries(buckets).map(([k,v])=>'<option value="'+k+'" '+(profile.kind===k?'selected':'')+'>'+v+'</option>').join('')+'</select></label>'+numberField('yieldRate','Yield %',profile.yieldRate,0,50)+numberField('growth','Growth %',profile.growth,-50,50)+(h.type===3?numberField('acb','Total ACB (CAD)',profile.acb,0,1e12):'<small>Registered</small>')+'</div>'}).join('')}
+<p class=hint>For taxable holdings use the pooled adjusted cost in CAD allocated to these units, including historical FX. Leave ACB blank to exclude. Identical taxable tickers across accounts, losses and purchases that would mix taxable cost bases are screened out. Confirm equivalent listings and affiliated accounts yourself.</p></div>
+<div class=card><h2>Costs and income taxes</h2><div class=costGrid>${numberField('fee','Commission / order ($)',opts.fee,0,10000)}${numberField('friction','Spread + FX / order (%)',opts.friction,0,10)}${numberField('carry','Outside cash return (%)',opts.carry,0,30)}${numberField('credit','Usable U.S. credit (%)',opts.credit,0,100)}${numberField('divTax','Canadian dividend tax (%)',opts.divTax,-30,70)}</div><p class=hint>Four orders per paired change. Include FX if needed. Outside cash return is after tax. Enter the effective tax rate on cash dividends after Canadian credits.</p><button class=btn>Compare locations →</button></div></form><div id=locationResult aria-live=polite></div>`
+let f=$('positionForm')
+function chooseMode(value,scroll){
+monthlyMode=value
+$('sellMode').classList.toggle('soft',value);$('buyMode').classList.toggle('soft',!value)
+f.querySelector('button').textContent=value?'Update monthly plan →':'Compare locations →'
+if(scroll){
+if(!f.reportValidity())return
+runLocation(rows,current.s,opts)
+$('locationResult').scrollIntoView({behavior:'smooth'})}}
+$('sellMode').onclick=()=>chooseMode(false,true);$('buyMode').onclick=()=>chooseMode(true,true);chooseMode(monthlyMode,false)
+function configure(el){
+let kind=el.querySelector('select').value
+for(let input of el.querySelectorAll('input')){let key=input.dataset.field;input.disabled=kind==='skip'||kind==='growth'&&key==='yieldRate';input.required=!input.disabled&&key!=='acb'
+if(kind==='growth'&&key==='yieldRate')input.value=0}}
+f.querySelectorAll('.position').forEach(configure)
+f.oninput=e=>{
+let el=e.target.closest('.position'),key=e.target.dataset.field
+if(el){let p=rows[el.dataset.pos].r.profile
+p[key]=key==='kind'?e.target.value:e.target.value===''?null:+e.target.value
+if(key==='kind'&&p.kind==='growth')p.yieldRate=0
+configure(el)}else opts[key]=e.target.value===''?null:+e.target.value
+if(!demo)write()
+$('locationResult').innerHTML='<div class=card>Inputs changed. Compare again for updated results.</div>'}
+f.onsubmit=e=>{e.preventDefault();runLocation(rows,current.s,opts);$('locationResult').scrollIntoView({behavior:'smooth'})}
+if(f.checkValidity())runLocation(rows,current.s,opts);else $('locationResult').innerHTML='<p class=card>Complete the highlighted assumptions for each included holding.</p>'
+}
+function locationModel(rows,s,o){
+let excluded=[],pool=[],taxableSymbols=rows.filter(x=>x.h.type===3).map(x=>x.r.symbol)
+for(let {h,r} of rows){
+let p=r.profile||{},tag=r.symbol+' · '+h.nick,reason=
+!p.kind||p.kind==='skip'?'excluded by selection':r.cad<.01?'no value':
+h.type===2&&(s.home==='n'||s.years>15)?'confirm FHSA withdrawal in Compare':
+h.type===3&&p.acb==null?'missing ACB':
+h.type===3&&p.acb>r.cad+.000001?'loss sale excluded · superficial loss risk':
+h.type===3&&taxableSymbols.filter(a=>a===r.symbol).length>1?'duplicate taxable ticker':
+p.growth==null||p.yieldRate==null?'missing assumptions':''
+if(reason){excluded.push(tag+' · '+reason);continue}
+pool.push({h,r,tag,p,left:Math.floor(r.cad*100+.00001)/100,units:[]})}
+function unit(a,k,old){
+let p=a.p,t=s.now/100,y=p.yieldRate/100,g=p.growth/100,w=s.exit/100
+let us=p.kind==='us'||p.kind==='fund',wh=us&&!(p.kind==='us'&&k===1)?.15:0
+let tax=wh+(k===3?(us?t-Math.min(t,wh*o.credit/100):p.kind==='ca'?o.divTax/100:t):0)
+let drag=y*tax,netYield=y-drag,rate=g+netYield
+let exit=k===1||k===2&&s.home==='t'?w:0,acb=k===3&&old?p.acb/a.r.cad:1
+function value(n){let v=(1+rate)**n,basis=acb+netYield*(Math.abs(rate)<1e-10?n:(v-1)/rate)
+return v*(1-exit)-(k===3?pos(v-basis)*w*.5:0)}
+return {drag,rate,value,end:value(s.years)}}
+for(let a of pool){a.units=names.map((n,k)=>unit(a,k,k===a.h.type));a.base=a.units[a.h.type]}
+let pairs=[],skipped=0
+for(let j=0;j<pool.length;j++)for(let b of pool.slice(j+1)){
+let a=pool[j],k=a.h.type,l=b.h.type
+if(k===l||a.r.symbol===b.r.symbol)continue
+if(k===3&&taxableSymbols.includes(b.r.symbol)||l===3&&taxableSymbols.includes(a.r.symbol)){skipped++;continue}
+let x=a.units[l],z=b.units[k],taxable=k===3?a:l===3?b:null
+let gain=taxable?pos(1-taxable.p.acb/taxable.r.cad):0
+pairs.push({a,b,x,z,gain,delta:x.end+z.end-a.base.end-b.base.end,annual:a.base.drag+b.base.drag-x.drag-z.drag})}
+const saleTax=g=>s.mode==='auto'?bill(s,s.income+g*.5)-bill(s,s.income):g*.5*s.now/100
+let growth=(1+o.carry/100)**s.years,chosen=[],gain=0,fees=0,net=0,annual=0,declined=null
+// Rank full matched amounts; rescore cumulative taxable sales before each acceptance.
+function quote(p,gain){
+let amount=Math.min(p.a.left,p.b.left),realized=amount*p.gain,cost=4*(o.fee+amount*o.friction/100),tax=saleTax(gain+realized)-saleTax(gain)
+return {...p,amount,realized,cost,tax,benefit:amount*p.delta-(cost+tax)*growth,saved:amount*p.annual}}
+let queue=pairs.map(p=>quote(p,0)).sort((a,b)=>b.benefit-a.benefit)
+let best=null
+function evaluate(seed){
+for(let a of pool)a.left=Math.floor(a.r.cad*100+.00001)/100
+let changes=[],profit=0,g=0,annualDelta=0,charges=0,rejected=null
+function attempt(p){
+if(p.a.left<.01||p.b.left<.01)return
+let q=quote(p,g)
+if(q.benefit<.005){if(!rejected||q.benefit>rejected.benefit)rejected=q;return}
+for(let a of [q.a,q.b])a.left=Math.round((a.left-q.amount)*100)/100
+g+=q.realized;charges+=q.cost;profit+=q.benefit;annualDelta+=q.saved;changes.push(q)}
+if(seed)attempt(seed)
+for(let p of queue)if(p!==seed)attempt(p)
+if(!best||profit>best.profit+.005)best={changes,profit,g,annualDelta,charges,rejected,balances:pool.map(a=>a.left)}}
+evaluate(null)
+for(let p of queue.slice(1,Math.min(65,Math.max(3,Math.floor(120000/Math.max(queue.length,1)))))){
+if(p.benefit<=0)break
+evaluate(p)}
+chosen=best.changes;net=best.profit;gain=best.g;annual=best.annualDelta;fees=best.charges;declined=best.rejected
+pool.forEach((a,j)=>a.left=best.balances[j])
+let before=pool.reduce((n,a)=>n+a.r.cad*a.base.drag,0),tax=saleTax(gain)
+function margin(q,n){return q.amount*(q.x.value(n)+q.z.value(n)-q.a.base.value(n)-q.b.base.value(n))-(q.cost+q.tax)*(1+o.carry/100)**n}
+let first=0,path=[]
+for(let n=1;n<=s.years;n++){
+let advantage=0,yearSaved=0
+for(let q of chosen){
+advantage+=margin(q,n)
+let drag=u=>u.drag*(1+u.rate)**(n-1)
+yearSaved+=q.amount*(drag(q.a.base)+drag(q.b.base)-drag(q.x)-drag(q.z))}
+if(!first&&advantage>.005)first=n
+path.push({n,advantage,yearSaved})}
+return {pool,chosen,excluded,skipped,declined,before,annual,net,gain,tax,fees,first,growth,path}}
+function runLocation(rows,s,o){
+let m=locationModel(rows,s,o),{chosen,excluded,declined,annual,net,tax,fees,gain,before,first}=m
+if(monthlyMode){$('locationResult').innerHTML='<div id=flowPanel></div>';monthlyPanel(m,s,o);return}
+const cash=n=>n.toLocaleString('en-CA',{style:'currency',currency:'CAD',maximumFractionDigits:2})
+let stat=(label,value)=>'<div><small>'+label+'</small><h2>'+value+'</h2></div>'
+function trade(q,j,active){
+let {a,b,amount}=q
+function order(x,y){return '<p><b>'+esc(x.h.nick)+' · '+names[x.h.type]+'</b><br>Sell '+cash(amount)+' of '+esc(x.r.symbol)+' and buy '+cash(amount)+' of '+esc(y.r.symbol)+'.</p>'}
+return '<div class=card><div class=row><h2>'+(active?'Change '+(j+1):'Keep current placement')+' · '+esc(a.r.symbol)+' / '+esc(b.r.symbol)+'</h2><span class=pill>'+cash(q.benefit)+' at year '+s.years+'</span></div>'+(active?order(a,b)+order(b,a):'<p>Rejected reallocation of '+cash(amount)+' each between '+esc(a.h.nick)+' and '+esc(b.h.nick)+'. Projected after-tax wealth would not improve after costs.</p>')+'<div class="metrics note">'+stat('Year-one tax saved',cash(q.saved))+stat('Realized gain',cash(q.realized))+stat('Sale tax',cash(q.tax))+stat('Trading costs',cash(q.cost))+'</div><p class=hint>After-tax difference at exit before upfront costs '+cash(amount*q.delta)+' · upfront costs grown to exit '+cash((q.tax+q.cost)*m.growth)+'</p></div>'}
+$('locationResult').innerHTML=`<div class="card hero"><div class=eyebrow>${chosen.length?'Projected advantage after costs':'No change selected'}</div><div class=big>${chosen.length?cash(net):'Keep current locations'}</div><p>${chosen.length?'At year '+s.years+' versus holding in place. First positive year-end · '+first+'.':m.pool.length<2?'Include at least two holdings in different account types.':'No eligible pair improved the projected after-tax outcome.'}</p></div>
+<div class=card><div class=metrics>${stat('Year-one tax saved',cash(annual))}${stat('Sale tax now',cash(tax))}${stat('Trading costs',cash(fees))}${stat('Selected changes',chosen.length)}</div><p>Annual tax on distributions for included positions · ${cash(before)} → ${cash(before-annual)}. Realized capital gains · ${cash(gain)}.</p>
+<p class=hint>Year-one savings exclude sale and withdrawal taxes. The final comparison includes both, plus foregone returns on tax and fees. A positive final result can coexist with higher annual tax.</p>
+${excluded.length||m.skipped?'<details open><summary>'+excluded.length+' excluded holdings · '+m.skipped+' taxable overlap pairs skipped</summary>'+excluded.map(t=>'<p class=hint>'+esc(t)+'</p>').join('')+'</details>':''}</div>
+${chosen.length?'<div class=card><h2>When does selling pay off?</h2><p>First positive year-end · '+first+'. The exit comparison includes current sale tax, trading costs, lost growth on both and future tax due under each plan.</p><details><summary>Year-by-year comparison</summary><table class=timeline><thead><tr><th>Year</th><th>Tax saved on income that year</th><th>Net benefit if sold at year-end</th></tr></thead><tbody>'+m.path.map(v=>'<tr><td>'+v.n+'</td><td>'+cash(v.yearSaved)+'</td><td>'+cash(v.advantage)+'</td></tr>').join('')+'</tbody></table></details></div>':''}
+${chosen.length?'<p class="card note">Each change represents independent market orders within each account. Never transfer securities directly between plans or match your own orders. Verify prices, FX, cash settlement and whole-unit constraints before trading.</p>':''}
+${chosen.map((q,j)=>trade(q,j,true)).join('')}
+${declined&&!chosen.length?trade(declined,0,false):''}
+<div class=card><h2>How to read the estimate</h2><p>We compare holding with selling and repurchasing equal CAD amounts. We test alternative starting pairs, rank remaining pairs by projected after-tax benefit, recheck the remaining balances and tax on cumulative gains, and accept positive moves. This search can miss better combinations or smaller trades.</p>
+<p>Taxable sales use sale value less proportional ACB and 50% inclusion. Incremental tax uses your 2027 settings. All fees are outside costs without a tax deduction. Taxes and fees are funded separately and compounded at your outside cash rate. Both paths reinvest net income, add it to taxable basis and liquidate at exit. Only positive gains are taxed. RRSP and taxable FHSA exits use the full assumed withdrawal rate.</p>
+<p>No loss credits, new deposits, pensions, attribution rules, changes in exchange rates or future tax rules. U.S. income uses Compare’s treaty assumptions. Registered holdings can have different after-tax risk even when gross balances match. Confirm ACB, tax eligibility and account-specific time horizons before acting.</p>
+<a target=_blank rel=noopener href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html">CRA capital gains, ACB and superficial losses ↗</a> · <a target=_blank rel=noopener href="https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-10-registered-plans-individuals/income-tax-folio-s3-f10-c3-advantages-rrsps-rrifs-tfsas.html">CRA registered plan restrictions ↗</a></div>`}
+
+$('locationNav').onclick=()=>locationPage()
+</script></html>
