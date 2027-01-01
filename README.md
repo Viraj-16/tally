@@ -28,6 +28,16 @@ The report multiplies each snapshot’s CAD value by its annual gross dividend y
 
 Compare supplies the marginal rate. Asset location supplies the effective Canadian dividend rate and usable foreign credit percentage. Check the displayed assumptions. The same account treatment applies to both reports. Missing income types or yields make estimates partial. Interest and growth-only positions are excluded. No adjusted cost base or growth forecast is needed for this report.
 
+## Contribution limits
+
+Open **Accounts → Contribution limits** or **Compare → Track contribution limits**. Enter personal opening room in CAD for each calendar year. Keep unknowns blank. The tracker combines transactions across all accounts of the same type, previews remaining room, detects possible duplicate entries and allows corrections. Record completed transactions even if they caused an excess. Save the encrypted vault to retain changes. No transfers or deposits are executed.
+
+- [TFSA withdrawals](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/withdraw.html) are shown separately for next year. Confirm they are reflected in the next opening balance. No automatic rollover.
+- Use available RRSP room after unused contributions and reconcile early-year deposits with assessment records. The tracker does not calculate the [RRSP deduction limit](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html).
+- [FHSA participation](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html) counts contributions and RRSP transfers. Enter prior lifetime usage to apply the standard $40,000 cap. Special cases such as re-participation room, corrections, changes in residency and penalty calculations require separate review.
+
+The 2027 copy action updates known Compare inputs once. Recopy after deposits. Confirm eligibility and deductibility separately. Plans, trades, dividend payments and imports do not consume tracker room automatically.
+
 ## Dividend calendar
 
 Open **Accounts → Dividend calendar** for 12 months starting with the full current month. Expand a month for estimated pay dates and CAD cash by listing and account, after withholding and before Canadian personal taxes. Confirm eligibility, issuer dates and reinvestment instructions. The figures assume unchanged units and FX. They can differ from the annual after-tax income report.
@@ -78,6 +88,6 @@ For each feature, start a branch from the current main branch, implement and tes
 
 ## Pull request checks
 
-GitHub Actions runs **Tally tests** on pull requests and merge queue entries. It uses Node.js 24, the locked Playwright dependency and Chrome on Ubuntu. The check verifies the embedded script hash, then runs the core, portfolio, monthly planning, ticker, ETF, pre-purchase, dividend income and calendar suites with fictional data.
+GitHub Actions runs **Tally tests** on pull requests and merge queue entries. It uses Node.js 24, the locked Playwright dependency and Chrome on Ubuntu. The check verifies the embedded script hash, then runs the core, portfolio, monthly planning, ticker, ETF, pre-purchase, dividend income, calendar and contribution tracker suites with fictional data.
 
 Open the pull request’s Checks tab for failure details. Reproduce failures locally with the commands above. Push fixes to the same branch to rerun the check. Wait for a passing check on the latest commit before merging.
