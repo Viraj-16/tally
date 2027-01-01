@@ -20,6 +20,17 @@ On macOS, double-click **Start Tally.command** in Finder. On other systems, run 
 
 Reference material includes [CRA foreign income](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html), [Vanguard Canada withholding guidance](https://www.vanguard.ca/en/tools-and-resources/faqs), [RBC share information](https://www.rbc.com/investor-relations/share-information.html), [Schwab SCHD](https://www.schwabassetmanagement.com/products/schd) and [BlackRock XEQT](https://www.blackrock.com/ca/investors/en/literature/fact-sheet/xeqt-ishares-core-equity-etf-portfolio-fund-fact-sheet-en-ca.pdf).
 
+## Before you buy
+
+In Compare, enter a ticker such as VZ and press Enter with the quote helper running. The panel updates as you change inputs, select the account to record or replace account snapshots. Typing alone never sends a network request. These are screening prompts, not predictions.
+
+- **Dividend sustainability** flags yields of 5% or more and lower aggregate payments in the latest 365 days versus the prior 365. Quotes use five years of chart history to cover both windows. Missing history and recent reported splits suppress the comparison. Payment timing and specials can distort it. For stocks, optionally enter annual earnings and free cash flow payout percentages. The screen flags nonpositive coverage, ratios of at least 80% and payouts above 100%. Fundamentals are manual and these ratios may be inappropriate for banks or REITs.
+- **Currency** estimates one purchase conversion on top of the CAD-equivalent order, separately from account rankings. Replace the illustrative 1.5% fee with your broker’s rate or choose matching funding currency. No exit or distribution conversion is included.
+- **Tax efficiency** compares the selected plan against the highest modelled after-tax outcome. For direct U.S. dividends the fee comparison uses first-year withholding avoided on available RRSP room versus TFSA/FHSA. The comparison assumes constant yield and does not imply switching accounts eliminates FX fees.
+- **Concentration** assumes new cash. It flags a listing reaching 10% or a mapped sector reaching 25% across imported CAD values. The limited sector map excludes indirect ETF exposures and treats separate listings independently. Unmapped positions remain in the denominator. Check snapshot dates and include all accounts.
+
+The extra check settings are session-only and excluded from saved decisions. Refresh quotes after unlocking the vault. No personal holdings or coverage inputs go to the quote provider.
+
 ## ETF holdings and income
 
 Type **XEQT** or **VEQT** in Compare. Canadian .TO listings work too. The offline analysis uses issuer data from November 30, 2026 for geographic exposure and underlying funds, plus December 31, 2026 closing prices. Enter requests an updated reference price when the quote helper is running. Holdings and tax factors are dated snapshots and require a data update when revised. CSV imports classify these two CAD funds automatically unless an explicit income type overrides them.
@@ -53,6 +64,6 @@ For each feature, start a branch from the current main branch, implement and tes
 
 ## Pull request checks
 
-GitHub Actions runs **Tally tests** on pull requests and merge queue entries. It uses Node.js 24, the locked Playwright dependency and Chrome on Ubuntu. The check verifies the embedded script hash, then runs the core, portfolio, monthly planning, ticker and ETF suites with fictional data.
+GitHub Actions runs **Tally tests** on pull requests and merge queue entries. It uses Node.js 24, the locked Playwright dependency and Chrome on Ubuntu. The check verifies the embedded script hash, then runs the core, portfolio, monthly planning, ticker, ETF and pre-purchase suites with fictional data.
 
 Open the pull request’s Checks tab for failure details. Reproduce failures locally with the commands above. Push fixes to the same branch to rerun the check. Wait for a passing check on the latest commit before merging.

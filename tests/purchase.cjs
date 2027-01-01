@@ -1,0 +1,61 @@
+const {chromium}=require('playwright')
+const assert=require('node:assert/strict')
+const {parseQuote}=require('../quotes.cjs')
+const now=Math.floor(Date.now()/1000),day=86400
+const result={meta:{symbol:'VZ',currency:'USD',instrumentType:'EQUITY',regularMarketPrice:100,regularMarketTime:now},
+  timestamp:[now-800*day],events:{dividends:[{date:now-400*day,amount:8},{date:now-day,amount:6}]}}
+const quote=()=>parseQuote('VZ',{chart:{result:[result]}})
+async function test(){
+  const q=quote()
+  assert.equal(q.payoutChange,-25)
+  result.events.splits=[{date:now-100*day}]
+  assert.equal(quote().payoutChange,null)
+  delete result.events.splits
+  result.timestamp=[now-500*day]
+  assert.equal(quote().payoutChange,null)
+  const browser=await chromium.launch({channel:'chrome'})
+  try{
+    const p=await browser.newPage()
+    const errors=[]
+    p.on('pageerror',e=>errors.push(e))
+    p.setDefaultTimeout(5000)
+    await p.goto(require('node:url').pathToFileURL(require('node:path').resolve('Tally.html')).href)
+    const report=()=>p.innerText('#signals')
+    const fill=(id,v)=>p.fill('#'+id,String(v))
+    await p.evaluate(q=>showQuote({...q,kind:'us',gross:6,reason:'Test'}),q)
+    await p.selectOption('#pick','0')
+    const text=await report()
+    for(const re of [/High yield/,/fell 25.0%/,/\$150.00 extra/,/20.0 months/,/\$90.00 first-year/,/Import holdings/])assert.match(text,re)
+    await p.selectOption('#pick','1')
+    assert.match(await report(),/\$0.00 first-year/)
+    await fill('rr',2000)
+    await p.selectOption('#pick','1')
+    assert.match(await report(),/\$72.00 first-year/)
+    await p.click('#checkSettings summary')
+    await p.selectOption('#fundCurrency','USD')
+    assert.match(await report(),/No conversion required/)
+    await p.selectOption('#fundCurrency','CAD')
+    await fill('buyFee',.5)
+    assert.match(await report(),/\$50.00 extra/)
+    await fill('earningsPay',110)
+    await fill('cashPay',85)
+    assert.match(await report(),/exceeds coverage.*thin cushion/)
+    await p.click('#accounts')
+    await fill('nick','Sample')
+    await fill('fx',1)
+    await p.setInputFiles('#holdfile',{name:'example.csv',mimeType:'text/csv',buffer:Buffer.from('Symbol,Quantity,Market Value,Currency\nVZ,20,2000,USD\nT,150,15000,USD\nRY,730,73000,CAD')})
+    await p.click('#upload button')
+    await p.click('#commit')
+    await p.click('#modal .row button')
+    assert.match(await report(),/2.2% → 12.0%.*Communication services 18.9% → 27.0%/)
+    await fill('asset','XEQT')
+    assert.equal(await p.inputValue('#earningsPay'),'')
+    assert.doesNotMatch(await report(),/fell 25|Communication services|extra on entry/)
+    assert.match(await report(),/Fund withholding/)
+    await p.setViewportSize({width:375,height:800})
+    assert.ok(await p.evaluate(()=>document.body.scrollWidth<=innerWidth))
+    assert.deepEqual(errors,[])
+    console.log('Purchase tests passed')
+  }finally{await browser.close()}
+}
+test().catch(e=>{console.error(e);process.exitCode=1})
