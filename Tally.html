@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DkVZTX7rHnMTfFBNR37o74rF3VHijALgGLOZAYjdXQM='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src http://127.0.0.1:18742; object-src 'none'"><meta name=referrer content=no-referrer><meta name=viewport content="width=device-width, initial-scale=1"><title>Tally · Canadian account planner</title>
+<!doctype html><html lang=en><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-FHdUmQB/WHBL6VFugmH3JHOVj4wNcVdGzBCp0na2CsE='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src http://127.0.0.1:18742; object-src 'none'"><meta name=referrer content=no-referrer><meta name=viewport content="width=device-width, initial-scale=1"><title>Tally · Canadian account planner</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#173530;font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}header{background:white;border-bottom:1px solid #dde2dc}nav,main{max-width:1190px;margin:auto;padding:0 28px}nav,.row,.flex{display:flex;align-items:center;gap:16px}.row{justify-content:space-between}nav{height:76px;gap:28px}.brand{font-size:26px;letter-spacing:-1.4px;font-weight:800;margin-right:4%;display:flex;gap:9px;align-items:center}button,input,select{font:inherit;color:inherit}button,summary{cursor:pointer;font-weight:600}button{border:0;background:none;padding:10px 0}nav button{height:100%;color:#64736f;font-size:14px}nav .active{color:#006951;box-shadow:inset 0 -3px}nav small{margin-left:auto}small,.hint,footer{color:#596e67;font-size:13px}h1,h2,h3,p{margin:0}h1,.big{font:normal clamp(34px,4vw,49px)/1.13 Georgia;letter-spacing:-1.6px}h2{font-size:19px;letter-spacing:-.5px}h3{font-size:16px}main{padding-top:34px;padding-bottom:40px}.intro{margin-bottom:25px}.intro p{color:#596e67;margin-top:7px}.grid{display:grid;grid-template-columns:33% 1fr;gap:24px;align-items:start}.card{border:1px solid #dce2dc;background:white;border-radius:18px;padding:23px;margin-bottom:17px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;margin-top:14px;font-size:13px;font-weight:550}input,select{display:block;width:100%;min-width:0;padding:10px 11px;margin-top:5px;background:#fcfcfa;border:1px solid #cdd7d1;border-radius:8px;font-size:15px;font-weight:450}input:invalid{border-color:#b84b2e}input:focus,select:focus{outline:2px solid #28957e}#amount{font-size:23px;font-weight:600}details{border-top:1px solid #e4e8e3;padding-top:14px;margin-top:17px}summary{font-size:14px}.hero{background:#103e35;color:white;position:relative;overflow:hidden;padding:27px;border:none}.eyebrow{font-size:11px;letter-spacing:1.6px;font-weight:750;text-transform:uppercase;color:#a6e6bc}.big{margin:12px 0 5px}.hero p{max-width:65%;font-size:14px;color:#e0eee6}.hero strong{color:#c0f4a7}.hero svg{position:absolute;right:3%;bottom:20px;width:32%}.btn{background:#14634e;color:white;border-radius:9px;padding:12px 18px;font-size:14px}.btn:hover{background:#0b493b}.soft{background:#e8f4ea;color:#185940}.soft:hover{background:#d6eadb}.link,a{color:#076650;text-decoration:underline;text-underline-offset:3px;font-size:13px}.rank{display:grid;grid-template-columns:26px 1fr auto;gap:12px;align-items:center;padding:16px 0;border-bottom:1px solid #e6ebe6}.num{border-radius:50%;background:#eff2ee;text-align:center;font-size:13px;line-height:26px}.best .num{background:#147359;color:white}.track{background:#eff2ee;height:6px;border-radius:6px;margin:8px 0 3px}.track div{border-radius:6px;height:100%;background:#99b6af}.best .track div{background:#168564}.value{font-size:20px;font-weight:650;letter-spacing:-.5px;text-align:right}.best .value{color:#087152}.right{text-align:right}.pill{padding:4px 9px;border-radius:20px;background:#eaf3eb;color:#20604c;font-size:12px;white-space:nowrap}.actions{margin-top:17px;flex-wrap:wrap}.actions select{flex:1;margin:0;width:auto}.note{padding:13px;background:#f2f5ee;border-radius:9px;margin-top:14px;font-size:14px}.error{color:#983b26}footer{margin-top:12px}dialog{border:1px solid #d3dfd9;border-radius:18px;width:min(94%,640px);padding:25px;color:inherit}dialog::backdrop{background:#082f2a70}dialog p,.card p{margin:10px 0}dialog .btn{margin-top:16px}.log{overflow-wrap:anywhere}pre{white-space:pre-wrap;max-height:230px;overflow:auto;background:#f2f4ef;padding:10px;font-size:12px}button:disabled{opacity:.5;cursor:default}[hidden]{display:none!important}
 @media(max-width:830px){.grid{grid-template-columns:1fr}nav small{display:none}nav,main{padding-left:15px;padding-right:15px}nav{gap:16px;height:63px}.brand{font-size:21px;margin:0}nav button{font-size:12px}.card{padding:17px}.intro{display:block}.hero svg{display:none}.hero p{max-width:none}.rank{gap:7px}.value{font-size:17px}.grid{gap:0}.flex{flex-wrap:wrap}.intro .pill{display:inline-block;margin-top:8px}}
@@ -515,9 +515,96 @@ function bindIncome(){
   }
 }
 
+// Recurring month/day patterns are estimates. Never substitute ex-dates for pay dates.
+const paymentPatterns={
+  'XEQT.TO':['01-05','03-31','06-30','09-29'],
+  'VEQT.TO':['01-07'],
+  VZ:['02-02','05-01','08-03','11-02'],
+  AAPL:['02-12','05-14','08-13','11-16']
+}
+let paySchedules={}
+const cashCAD=v=>v.toLocaleString('en-CA',{style:'currency',currency:'CAD'})
+const twoDigits=n=>String(n).padStart(2,'0')
+function paymentKey(r){return r.c+':'+(checkSymbol(r.symbol,r.c)||r.symbol)}
+function buildCalendar(accounts,start,schedules){
+  const months=Array.from({length:12},(_,i)=>{
+    const d=new Date(start.getFullYear(),start.getMonth()+i,1)
+    return {key:d.getFullYear()+'-'+twoDigits(d.getMonth()+1),label:d.toLocaleString('en-CA',{month:'long',year:'numeric'}),events:[],total:0}
+  })
+  const missing=[],choices=new Map()
+  for(const h of accounts)for(const r of h.rows){
+    const {kind,yieldRate}=r.profile||{}
+    if(['growth','interest'].includes(kind))continue
+    const key=paymentKey(r),id=checkSymbol(r.symbol,r.c),plan=schedules[key]
+    choices.set(key,r)
+    const tag=r.symbol+' · '+h.nick+' · '+names[h.type]
+    const pattern=paymentPatterns[id]
+    const dates=plan?plan.dates:pattern
+    if(!['ca','us','fund','blend'].includes(kind)||kind==='blend'&&!fundId(id)){
+      missing.push(tag+' · review income type');continue
+    }
+    if(!dates?.length){missing.push(tag+' · set a payment schedule');continue}
+    const fromYield=plan?.amount==null
+    if(fromYield&&!Number.isFinite(yieldRate)){missing.push(tag+' · enter yield or payment');continue}
+    const rate=distributionRates(kind,r.symbol,h.type,0,{credit:0,divTax:0})
+    const est=fromYield?r.cad*yieldRate/100*(1-rate.wh)/dates.length:
+      plan.amount*r.quantity*(r.c==='USD'?h.fx:1)*(kind==='us'?1-rate.wh:1)
+    for(const m of months){
+      const year=+m.key.slice(0,4),month=+m.key.slice(5)
+      const md=dates.find(d=>+d.slice(0,2)===month)
+      if(!md)continue
+      const date=m.key+'-'+twoDigits(Math.min(+md.slice(3),new Date(year,month,0).getDate()))
+      const declared=!plan&&id==='VEQT.TO'&&date==='2027-01-07'
+      const amount=declared ? 0.78563*r.quantity:est
+      const source=declared?'Issuer date · verify Dec 30 eligibility':plan?'Your schedule':'Historical pattern'
+      m.events.push({date,amount,tag,source})
+      m.total+=amount
+    }
+  }
+  for(const m of months)m.events.sort((a,b)=>a.date.localeCompare(b.date))
+  return {months,missing,choices}
+}
+function openCalendar(){
+  const {months,missing,choices}=buildCalendar(holdings,new Date(),paySchedules)
+  const total=months.reduce((n,m)=>n+m.total,0)
+  const options=[...choices.keys()]
+  popup('Dividend calendar',`<div class="incomeHead"><b>${months[0].label} – ${months[11].label} · ${missing.length?'partial ':''}estimate</b><h2>${cashCAD(total)} CAD</h2><small>After estimated withholding, before Canadian tax. Includes the entire current month.</small></div>
+  <p>Assumes eligible units, unchanged snapshot FX and cash payments. Projected dates can move. Confirm record dates and amounts with your issuer. Reinvested amounts will not arrive as cash.</p>
+  ${missing.length?'<details open><summary>'+missing.length+' unscheduled holding(s)</summary>'+missing.map(x=>'<p>'+esc(x)+'</p>').join('')+'</details>':''}
+  ${options.length?`<details id="timing"><summary>Set a payment schedule</summary>
+  <form id="payForm"><label>Listing · applies across accounts<select id="payKey">${options.map(key=>'<option>'+esc(key)+'</option>').join('')}</select></label>
+  <div class="pair"><label>Expected pay date<input id="payDate" type="date" required min="1900-01-01" max="2200-12-31"></label>
+  <label>Repeat<select id="interval"><option value="3">Quarterly</option><option value="1">Monthly</option><option value="6">Semi-annually</option><option value="12">Annually</option></select></label></div>
+  <label>Cash per unit per payment · listing currency<input id="perUnit" type="number" min="0" max="1000000" step="any" placeholder="Optional · use annual yield"></label>
+  <small>Repeats the month and day across this calendar, including earlier months. Enter issuer cash before personal withholding, after fund costs. Leave blank to split annual income evenly across payments.</small>
+  <div class="row"><button class="btn">Update schedule</button><button type="button" class="link" id="payReset">Use default</button></div></form></details>`:'<p>Import dividend holdings in Accounts to see payments.</p>'}
+  <section id="payMonths">${months.map((m,i)=>'<details '+(i===0?'open':'')+'><summary>'+m.label+' · '+cashCAD(m.total)+'</summary>'+
+    (m.events.map(v=>'<div class="signal"><div class="row"><b>'+esc(v.tag)+'</b><b>'+cashCAD(v.amount)+'</b></div>'+v.date+' · '+v.source+'</div>').join('')||'<p>No scheduled payments</p>')+'</details>').join('')}</section>
+  <p class="hint">Default months follow issuer history for XEQT, VEQT, VZ and AAPL. Income estimates exclude special payments unless entered. Schedules persist across reimports. Save the encrypted vault to keep edits.</p>
+  <button class="link" id="managePay">Manage accounts and yields</button>`)
+  $('managePay').onclick=openAccounts
+  if(!options.length)return
+  function loadSchedule(){
+    const p=paySchedules[$('payKey').value]
+    $('payDate').value=p?.date||''
+    $('interval').value=p?.interval||3
+    $('perUnit').value=p?.amount??''
+  }
+  $('payKey').onchange=loadSchedule
+  loadSchedule()
+  $('payForm').onsubmit=e=>{
+    e.preventDefault()
+    const date=$('payDate').value,interval=+$('interval').value
+    const dates=Array.from({length:12/interval},(_,i)=>twoDigits((+date.slice(5,7)-1+i*interval)%12+1)+date.slice(7))
+    paySchedules[$('payKey').value]={dates,date,interval,amount:$('perUnit').value===''?null:+$('perUnit').value}
+    write();openCalendar()
+  }
+  $('payReset').onclick=()=>{delete paySchedules[$('payKey').value];write();openCalendar()}
+}
+
 function openAccounts(){
 popup('Account snapshots',`<p>Import a complete holdings CSV for each account. Reimport to refresh. No brokerage access. Online pricing is optional.</p><div class=note><b>${money(holdings.reduce((a,h)=>a+h.total,0))} CAD across ${holdings.length} accounts</b><br>Values are as of each snapshot. Room stays manual.</div>
-<section id="incomeReport" aria-live="polite"></section>
+<button class="link" id="calendarBtn">Dividend calendar →</button><section id="incomeReport" aria-live="polite"></section>
 ${holdings.length?incomeEditor()+'<h3>Manage snapshots</h3>':''}
 ${holdings.map((h,j)=>`<details><summary>${esc(h.nick)} · ${names[h.type]} · ${money(h.total)} · ${h.date}</summary><p>${h.fx?'USD converted at '+h.fx+' CAD per USD.':''}</p>${h.rows.map((r,k)=>'<div class=row><button class=link data-buy="'+j+','+k+'">'+esc(r.symbol)+'</button><span>'+r.quantity+' units · '+money(r.cad)+'</span></div>'+(r.quote?'<small>'+esc(quoteText(r.quote))+' · '+esc(r.quote.reason)+'</small>':'')).join('')}<small>Choose a symbol to start a comparison. Verify listing, yield, return and room.</small><div class=row><button class=link data-refresh="${j}">Replace snapshot</button><button class=link data-remove="${j}">Remove</button></div></details>`).join('')}
 <button class=btn id=locateBtn>Analyze asset location →</button><form id=upload><label>Account nickname (avoid account numbers)<input required id=nick maxlength=35 placeholder="e.g. Main investing"></label><div class=pair><label>Account type<select id=atype>${names.map((n,k)=>'<option value="'+k+'">'+n+'</option>').join('')}</select></label><label>As of<input required type=date id=asof max="${day()}" value="${day()}"></label></div><label>CAD per USD (auto with quotes)<input id=fx type=number min=.01 max=10 step=any></label>
@@ -526,6 +613,7 @@ ${holdings.map((h,j)=>`<details><summary>${esc(h.nick)} · ${names[h.type]} · $
 <label>Holdings CSV · one account per file<input required id=holdfile type=file accept=".csv"></label><pre>Symbol,Quantity,Market Value,Currency
 ABC,15,2200,CAD
 XYZ,10,1250,USD</pre><small>Optional columns for asset location · IncomeType (growth, interest, ca, us, fund, blend or skip), YieldPct, GrowthPct, ACB_CAD. Use total CAD adjusted cost for all units. A replacement resets manual assumptions. Use the total value in the row’s currency. Long positions only. Combine lots by symbol and currency. Remove personal identifiers before import.</small><br><button class=btn>Preview snapshot</button></form><div id=preview></div>`)
+$('calendarBtn').onclick=openCalendar
 bindIncome()
 $('locateBtn').onclick=()=>{
   // Clear upload before the deferred close event so it cannot rebuild the new form.
@@ -632,12 +720,12 @@ let content
 if(stored){let obj=JSON.parse(stored);try{content=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:decode(obj.iv)},await key(pass,decode(obj.salt)),decode(obj.data))))}catch{throw Error('Cannot unlock. Check the passphrase or stored data.')}}
 if(!f.isConnected||!$('modal').open)return
 if(unlocking){if(dirty&&!confirm('Replace this session with the saved vault?'))return
-locationOpts={...optsDefault,...content.locationOpts};holdings=content.holdings;logs=content.logs;restore(content.inputs);switchTo(false);stamp=stored}
+locationOpts={...optsDefault,...content.locationOpts};paySchedules=content.paySchedules||{};holdings=content.holdings;logs=content.logs;restore(content.inputs);switchTo(false);stamp=stored}
 else{
 if(stored!==stamp)throw Error('Vault changed in another tab. Reload before editing.')
 if(!current||JSON.stringify(collect())!==JSON.stringify(current.s))throw Error('Fix invalid comparison inputs before saving.')
 let salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12))
-let data=await crypto.subtle.encrypt({name:'AES-GCM',iv},await key(pass,salt),enc.encode(JSON.stringify({logs,inputs:current.s,holdings,locationOpts})))
+let data=await crypto.subtle.encrypt({name:'AES-GCM',iv},await key(pass,salt),enc.encode(JSON.stringify({logs,inputs:current.s,holdings,locationOpts,paySchedules})))
 if(!f.isConnected||!$('modal').open)return
 if(localStorage.getItem(vaultKey)!==stamp)throw Error('Storage changed. Reload before saving.')
 let next=JSON.stringify({salt:b64(salt),iv:b64(iv),data:b64(data)})
