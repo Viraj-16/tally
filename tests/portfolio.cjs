@@ -5,7 +5,15 @@ await click('#locationNav');await click('#demoBtn');console.log((await txt('#loc
 await click('#demoBtn');await click('#importBtn')
 for(let [t,n] of [[0,'TFSA'],[1,'RRSP'],[3,'Taxable']]){
 await fill('nick',n);await select('atype',String(t));await p.setInputFiles('#holdfile',n+'-example.csv');await click('#upload button');await click('#commit')}
+await p.evaluate(()=>{
+  window.locationRenders=0
+  const original=locationPage
+  locationPage=(...args)=>{window.locationRenders++;return original(...args)}
+  window.accountsClosed=new Promise(resolve=>document.getElementById('modal').addEventListener('close',()=>resolve(true),{once:true}))
+})
 await click('#locateBtn')
+await p.evaluate(()=>window.accountsClosed)
+assert.equal(await p.evaluate(()=>window.locationRenders),1)
 console.log((await txt('#locationResult')).slice(0,1100))
 let result=await p.evaluate(()=>{
 let rows=holdings.flatMap(h=>h.rows.map(r=>({h,r}))),s=current.s

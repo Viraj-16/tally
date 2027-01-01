@@ -18,14 +18,18 @@ function parseQuote(symbol, response, now = Date.now() / 1000) {
   const events = Object.values(result.events?.dividends || {})
   const start = at - 365 * day
   const full = result.timestamp?.[0] <= start
-  let total = 0
+  let total = 0, prior = 0
   for (const item of events) {
     if (!Number.isFinite(item.date) || !Number.isFinite(item.amount) || item.amount < 0)
       throw Error('Invalid distribution')
     if (item.date > start && item.date <= at) total += item.amount
+    if (item.date > start - 365 * day && item.date <= start) prior += item.amount
   }
+  const comparable = !fx && result.timestamp?.[0] <= start - 365 * day &&
+    prior > 0 && !Object.values(result.events?.splits || {}).some(e => !e.date || e.date > start - 365 * day)
   const yieldPct = total * 100 / price
   return {
+    payoutChange: comparable ? +((total / prior - 1) * 100).toFixed(2) : null,
     symbol, price, currency: meta.currency, at,
     name: String(meta.longName || meta.shortName || symbol).slice(0,120),
     exchange: String(meta.fullExchangeName || meta.exchangeName || '').slice(0,35),
@@ -38,7 +42,7 @@ async function market(symbol) {
   const url = 'https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(symbol)
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
-      const response = await fetch(url + '?interval=1d&range=2y&events=div', {
+      const response = await fetch(url + '?interval=1d&range=5y&events=div%2Csplits', {
         redirect:'error', signal:AbortSignal.timeout(4800),
         headers:{'User-Agent':'Mozilla/5.0 (compatible; Tally local market reader)'}
       })
