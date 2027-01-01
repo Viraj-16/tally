@@ -1,6 +1,6 @@
 # Tally
 
-A local Canadian investment planner. Open [Tally.html](Tally.html) in Chrome from a local checkout. The app has no build step or server.
+A local Canadian investment planner. Open [Tally.html](Tally.html) in Chrome from a local checkout. The planner works offline without a build step. Live market lookups use an optional loopback-only helper.
 
 - **Compare** projects after-tax values for TFSA, RRSP, FHSA and taxable accounts under 2027 planning assumptions.
 - **Decisions** records the choice and lets you replay it with realized returns.
@@ -8,6 +8,17 @@ A local Canadian investment planner. Open [Tally.html](Tally.html) in Chrome fro
 - **Asset location** compares selling now with directing monthly contributions to preferred accounts.
 
 Use the example portfolio to explore the planner. Check personal contribution room, tax inputs and security eligibility before acting. Estimates use simplified tax assumptions.
+
+## Ticker lookup
+
+On macOS, double-click **Start Tally.command** in Finder. On other systems, run `node quotes.cjs` with Node 20+ and open Tally.html in Chrome. Keep the helper window open during lookups. Stop it with Control-C. No API key or brokerage login is needed.
+
+- **Compare** accepts a symbol followed by Enter or **Look up ticker**. Try AAPL, SCHD, VFV.TO or RY.TO. Bare U.S. symbols and selected Canadian fund aliases work. Use .TO for Toronto and .V for TSX Venture. Disambiguate cross-listed shares explicitly.
+- **Accounts** supports **Fetch prices, yields and tax profiles** on preview. A two-column file works, for example `Symbol,Quantity` followed by `VFV.TO,10`. That mode reprices holdings in their trading currency and looks up USD/CAD if needed. Review the preview before committing. Reimport to refresh. Offline imports stay unchanged.
+- The reference price is the latest regular-market price returned by Yahoo Finance’s unofficial chart feed. The trailing payout yield sums reported cash distributions over 365 days divided by price. This can include special distributions. A missing series or less than one year of history is flagged for review. Prices more than seven days old are rejected. The helper caches results in memory for 15 minutes and accepts up to 80 listings per import. Availability, accuracy and continued access are not guaranteed. Verify market data licensing before commercial use.
+- Tax profiles use a curated symbol list. Canadian bank dividends, direct U.S. ordinary dividends and selected Canadian U.S.-equity funds are modelled separately. The latter use a simplified pre-withholding estimate of reported yield divided by 0.85. For mixed funds like XEQT and unsupported profiles, consult issuer information and tax slips. Do not infer tax treatment from the exchange alone. Existing manual income assumptions take priority on import. The total return forecast and taxable cost basis remain user inputs.
+
+Reference material includes [CRA foreign income](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html), [Vanguard Canada withholding guidance](https://www.vanguard.ca/en/tools-and-resources/faqs), [RBC share information](https://www.rbc.com/investor-relations/share-information.html), [Schwab SCHD](https://www.schwabassetmanagement.com/products/schd) and [BlackRock XEQT](https://www.blackrock.com/ca/investors/en/literature/fact-sheet/xeqt-ishares-core-equity-etf-portfolio-fund-fact-sheet-en-ca.pdf).
 
 ## Privacy
 
@@ -30,6 +41,6 @@ For each feature, start a branch from the current main branch, implement and tes
 
 ## Pull request checks
 
-GitHub Actions runs **Tally tests** on pull requests and merge queue entries. It uses Node.js 24, the locked Playwright dependency and Chrome on Ubuntu. The check verifies the embedded script hash, then runs the core, portfolio and monthly planning suites with fictional data.
+GitHub Actions runs **Tally tests** on pull requests and merge queue entries. It uses Node.js 24, the locked Playwright dependency and Chrome on Ubuntu. The check verifies the embedded script hash, then runs the core, portfolio, monthly planning and ticker suites with fictional data.
 
 Open the pull request’s Checks tab for failure details. Reproduce failures locally with the commands above. Push fixes to the same branch to rerun the check. Wait for a passing check on the latest commit before merging.

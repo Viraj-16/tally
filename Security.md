@@ -14,7 +14,7 @@ This is a local prototype. The checks below reduce specific risks. They cannot g
 
 | Risk | Implemented control | Remaining exposure |
 |---|---|---|
-| Unwanted network transmission | No remote libraries, login, analytics or broker API. Content Security Policy blocks app network requests. Source links open on request. | A modified HTML file or malicious extension could bypass controls. |
+| Unwanted network transmission | No remote libraries, login, analytics or broker API. Content Security Policy limits app requests to the optional local quote helper. Source links open on request. | A modified HTML file or malicious extension could bypass controls. |
 | Stored data exposure | AES-256-GCM encryption with random salt and IV, PBKDF2-SHA-256 at 600,000 iterations, manual save and lock. No stored passphrase. | Working data is visible in an unlocked tab. A weak passphrase, compromised device or captured keystrokes can defeat protection. No automatic lock or recovery. Previous prototype storage is separate and may be plaintext. |
 | Script or spreadsheet content | Script hash policy, escaped display, restricted symbols and numeric parsing. No formulas are evaluated. | Opening the original file in a spreadsheet is outside Tally. Avoid untrusted exports. |
 | Large, malformed or ambiguous input | CSV extension, UTF-8 decoding, file, row, column and field limits, required headers, error preview. Invalid holdings block replacement. | A syntactically valid file can still be inaccurate. Broker layouts vary. |
@@ -34,3 +34,9 @@ This is a local prototype. The checks below reduce specific risks. They cannot g
 Keep credentials out of the HTML file. Require broker-hosted authorization, read-only account and holding scopes, consent per account, revocation, expiring sessions, secure server-side token storage, access isolation, log redaction, reconciliation, and explicit freshness indicators. Test revoked access, expired sessions, partial updates, replayed syncs, cross-account access, outages, deletion and incident response before release. Live access is absent in this build.
 
 Further guidance is available in the [OWASP file upload checklist](https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html) and [browser storage guidance](https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html).
+
+## Optional market data
+
+Ticker lookups send only requested symbols, including CAD=X for USD conversion, to the loopback helper on 127.0.0.1 port 18742. It calls a fixed Yahoo Finance HTTPS endpoint. Yahoo sees the requested tickers, timing and network address, which can reveal investment interests. Do not use lookup for sensitive or untrusted symbol lists. No account labels, quantities, cost bases, credentials, CSV files or vault contents are sent. Manual imports work without the helper.
+
+The helper validates symbols and request shape, disallows redirects, limits requests, and exposes no file or vault operations. A null browser origin is shared by other local pages and sandboxed frames. It is not authentication. Other local software could occupy the port or submit requests. Stop the helper when finished and verify market data before relying on it.
