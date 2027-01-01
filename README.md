@@ -4,7 +4,7 @@ A local Canadian investment planner. Open [Tally.html](Tally.html) in Chrome fro
 
 - **Compare** projects after-tax values for TFSA, RRSP, FHSA and taxable accounts under 2027 planning assumptions.
 - **Decisions** records the choice and lets you replay it with realized returns.
-- **Accounts** imports local holdings. The four example CSVs contain fictional data.
+- **Accounts** imports local holdings and estimates annual and average monthly dividend income in CAD. The four example CSVs contain fictional data.
 - **Asset location** compares selling now with directing monthly contributions to preferred accounts.
 
 Use the example portfolio to explore the planner. Check personal contribution room, tax inputs and security eligibility before acting. Estimates use simplified tax assumptions.
@@ -19,6 +19,14 @@ On macOS, double-click **Start Tally.command** in Finder. On other systems, run 
 - Tax profiles use a curated symbol list. Canadian bank dividends, direct U.S. ordinary dividends and selected Canadian U.S.-equity funds are modelled separately. The latter use a simplified pre-withholding estimate of reported yield divided by 0.85. For unsupported profiles, consult issuer information and tax slips. Do not infer tax treatment from the exchange alone. Existing manual income assumptions take priority on import. The total return forecast and taxable cost basis remain user inputs.
 
 Reference material includes [CRA foreign income](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html), [Vanguard Canada withholding guidance](https://www.vanguard.ca/en/tools-and-resources/faqs), [RBC share information](https://www.rbc.com/investor-relations/share-information.html), [Schwab SCHD](https://www.schwabassetmanagement.com/products/schd) and [BlackRock XEQT](https://www.blackrock.com/ca/investors/en/literature/fact-sheet/xeqt-ishares-core-equity-etf-portfolio-fund-fact-sheet-en-ca.pdf).
+
+## Dividend income
+
+Open **Accounts** and import a holdings snapshot per account. Use online pricing or supply `IncomeType` and `YieldPct`. Expand each income row to see individual holdings. **Review income types and gross yields** works offline, even for one account. Update income, then save the encrypted vault to keep changes. Changes are shared with Asset location. Replacing a snapshot replaces its assumptions.
+
+The report multiplies each snapshot’s CAD value by its annual gross dividend yield. It shows annual gross, foreign tax withheld, income after withholding, estimated Canadian tax after credits, and estimated net income. Monthly figures average the annual net over 12 months. Actual payments may be uneven. Estimates assume unchanged holdings, payouts and exchange rates. They exclude reinvestment, sales and withdrawal taxes. An RRSP balance is still subject to withdrawal tax.
+
+Compare supplies the marginal rate. Asset location supplies the effective Canadian dividend rate and usable foreign credit percentage. Check the displayed assumptions. The same account treatment applies to both reports. Missing income types or yields make estimates partial. Interest and growth-only positions are excluded. No adjusted cost base or growth forecast is needed for this report.
 
 ## Before you buy
 
@@ -64,6 +72,6 @@ For each feature, start a branch from the current main branch, implement and tes
 
 ## Pull request checks
 
-GitHub Actions runs **Tally tests** on pull requests and merge queue entries. It uses Node.js 24, the locked Playwright dependency and Chrome on Ubuntu. The check verifies the embedded script hash, then runs the core, portfolio, monthly planning, ticker, ETF and pre-purchase suites with fictional data.
+GitHub Actions runs **Tally tests** on pull requests and merge queue entries. It uses Node.js 24, the locked Playwright dependency and Chrome on Ubuntu. The check verifies the embedded script hash, then runs the core, portfolio, monthly planning, ticker, ETF, pre-purchase and dividend income suites with fictional data.
 
 Open the pull request’s Checks tab for failure details. Reproduce failures locally with the commands above. Push fixes to the same branch to rerun the check. Wait for a passing check on the latest commit before merging.

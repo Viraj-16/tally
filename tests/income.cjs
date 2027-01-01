@@ -1,0 +1,55 @@
+const assert=require('node:assert/strict')
+const {chromium}=require('playwright')
+const near=(x,y)=>assert.ok(Math.abs(x-y)<.0001,x+' vs '+y)
+async function test(){
+  const b=await chromium.launch({channel:'chrome'})
+  try{
+    const p=await b.newPage()
+    const errors=[],sent=[]
+    p.on('pageerror',e=>errors.push(e.message))
+    p.on('request',r=>{if(/^http/.test(r.url()))sent.push(r.url())})
+    p.setDefaultTimeout(6000)
+    await p.goto(require('node:url').pathToFileURL(require('node:path').resolve('Tally.html')).href)
+    await p.selectOption('#mode','flat')
+    await p.fill('#now','30')
+    await p.click('#accounts')
+    const report=()=>p.innerText('#incomeReport')
+    assert.match(await report(),/Import a snapshot/)
+    async function add(k,rows){
+      await p.fill('#nick','Sample '+k)
+      await p.selectOption('#atype',String(k))
+      await p.fill('#fx','1.25')
+      await p.setInputFiles('#holdfile',{name:'income.csv',mimeType:'text/csv',buffer:Buffer.from('Symbol,Quantity,Market Value,Currency,IncomeType,YieldPct\n'+rows)})
+      await p.click('#upload button')
+      await p.click('#commit')
+    }
+    for(let k=0;k<4;k++)await add(k,'EX,100,8000,USD,us,6'+(k===3?'\nABC,10,1000,CAD,ca,\nZ,20,500,CAD,interest,4\nZZ,2,200,CAD,growth,0':''))
+    const r=await p.evaluate(()=>dividendReport(holdings,30,locationOpts))
+    assert.deepEqual(r.groups.map(g=>Math.round(g.sum.net)),[510,600,510,420])
+    near(r.all.gross,2400);near(r.all.credit,90);near(r.all.wh,270);near(r.all.domestic,90)
+    assert.match(await report(),/partial/)
+    assert.match(await report(),/\$170.00/)
+    assert.match(await report(),/\$2,040.00/)
+    assert.match(await report(),/2 growth or interest · 1 needing review/)
+    await p.locator('.incomeGroup').last().evaluate(el=>el.open=true)
+    assert.match(await report(),/Check gross yield/)
+    await p.click('#incomeEditor summary')
+    await p.locator('[data-income-yield]').nth(4).fill('4')
+    await p.click('#editYields button')
+    assert.match(await report(),/\$2,074.00/)
+    assert.doesNotMatch(await report(),/partial/)
+    const extra=await p.evaluate(()=>{
+      const opts={...locationOpts,credit:0}
+      const run=(kind,type,symbol='ABC')=>dividendReport([{type,rows:[{symbol,cad:10000,profile:{kind,yieldRate:2}}]}],30,opts)
+      return [run('fund',1).all.net,run('us',3).all.net,run('blend',1,'XEQT').all.wh,run('skip',0).missing]
+    })
+    near(extra[0],170);near(extra[1],110);near(extra[2],200*.04850/.66596);assert.equal(extra[3],1)
+    await p.setViewportSize({width:375,height:800})
+    await p.locator('.incomeGroup').first().evaluate(el=>el.open=true)
+    assert.ok(await p.evaluate(()=>document.getElementById('modal').scrollWidth<=document.getElementById('modal').clientWidth))
+    assert.deepEqual(errors,[])
+    assert.deepEqual(sent,[])
+    console.log('Dividend income tests passed')
+  }finally{await b.close()}
+}
+test().catch(e=>{console.error(e);process.exitCode=1})
