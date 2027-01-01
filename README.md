@@ -28,6 +28,12 @@ The report multiplies each snapshot’s CAD value by its annual gross dividend y
 
 Compare supplies the marginal rate. Asset location supplies the effective Canadian dividend rate and usable foreign credit percentage. Check the displayed assumptions. The same account treatment applies to both reports. Missing income types or yields make estimates partial. Interest and growth-only positions are excluded. No adjusted cost base or growth forecast is needed for this report.
 
+## Dividend calendar
+
+Open **Accounts → Dividend calendar** for 12 months starting with the full current month. Expand a month for estimated pay dates and CAD cash by listing and account, after withholding and before Canadian personal taxes. Confirm eligibility, issuer dates and reinvestment instructions. The figures assume unchanged units and FX. They can differ from the annual after-tax income report.
+
+Recurring dates are historical projections from [Apple](https://investor.apple.com/dividend-history/default.aspx), [Verizon](https://www.verizon.com/about/investors/financial-reporting/dividend-history), [BlackRock](https://www.blackrock.com/ca/individual/en/literature/tax-information/distribution-schedule-en-ca.pdf) and [Vanguard](https://www.vanguard.ca/content/dam/intl/americas/canada/en/documents/income-dis-funds-final-rates-vic-press-release-en-12302026.pdf). VEQT uses the announced January 7, 2027 amount for that payment. No live calendar feed. Enter or override a recurring schedule per listing across accounts. Month ends clamp to the last valid day. A supplied cash amount replaces the yield calculation. For Canadian funds enter cash after internal withholding. Schedule edits persist in the encrypted vault across imports.
+
 ## Before you buy
 
 In Compare, enter a ticker such as VZ and press Enter with the quote helper running. The panel updates as you change inputs, select the account to record or replace account snapshots. Typing alone never sends a network request. These are screening prompts, not predictions.
@@ -72,6 +78,6 @@ For each feature, start a branch from the current main branch, implement and tes
 
 ## Pull request checks
 
-GitHub Actions runs **Tally tests** on pull requests and merge queue entries. It uses Node.js 24, the locked Playwright dependency and Chrome on Ubuntu. The check verifies the embedded script hash, then runs the core, portfolio, monthly planning, ticker, ETF, pre-purchase and dividend income suites with fictional data.
+GitHub Actions runs **Tally tests** on pull requests and merge queue entries. It uses Node.js 24, the locked Playwright dependency and Chrome on Ubuntu. The check verifies the embedded script hash, then runs the core, portfolio, monthly planning, ticker, ETF, pre-purchase, dividend income and calendar suites with fictional data.
 
 Open the pull request’s Checks tab for failure details. Reproduce failures locally with the commands above. Push fixes to the same branch to rerun the check. Wait for a passing check on the latest commit before merging.
