@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-EPBsFtvijFsNGzrRWQaDHcN7JWytj4AluaUFjvCKJEM='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'"><meta name=referrer content=no-referrer><meta name=viewport content="width=device-width, initial-scale=1"><title>Tally · Canadian account planner</title>
+<!doctype html><html lang=en><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-xdTBhlhcqCYKLqcJtgS/b8yB1+uHeXQPDKBE7m5Kmmw='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src http://127.0.0.1:18742; object-src 'none'"><meta name=referrer content=no-referrer><meta name=viewport content="width=device-width, initial-scale=1"><title>Tally · Canadian account planner</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#173530;font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}header{background:white;border-bottom:1px solid #dde2dc}nav,main{max-width:1190px;margin:auto;padding:0 28px}nav,.row,.flex{display:flex;align-items:center;gap:16px}.row{justify-content:space-between}nav{height:76px;gap:28px}.brand{font-size:26px;letter-spacing:-1.4px;font-weight:800;margin-right:4%;display:flex;gap:9px;align-items:center}button,input,select{font:inherit;color:inherit}button,summary{cursor:pointer;font-weight:600}button{border:0;background:none;padding:10px 0}nav button{height:100%;color:#64736f;font-size:14px}nav .active{color:#006951;box-shadow:inset 0 -3px}nav small{margin-left:auto}small,.hint,footer{color:#596e67;font-size:13px}h1,h2,h3,p{margin:0}h1,.big{font:normal clamp(34px,4vw,49px)/1.13 Georgia;letter-spacing:-1.6px}h2{font-size:19px;letter-spacing:-.5px}h3{font-size:16px}main{padding-top:34px;padding-bottom:40px}.intro{margin-bottom:25px}.intro p{color:#596e67;margin-top:7px}.grid{display:grid;grid-template-columns:33% 1fr;gap:24px;align-items:start}.card{border:1px solid #dce2dc;background:white;border-radius:18px;padding:23px;margin-bottom:17px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;margin-top:14px;font-size:13px;font-weight:550}input,select{display:block;width:100%;min-width:0;padding:10px 11px;margin-top:5px;background:#fcfcfa;border:1px solid #cdd7d1;border-radius:8px;font-size:15px;font-weight:450}input:invalid{border-color:#b84b2e}input:focus,select:focus{outline:2px solid #28957e}#amount{font-size:23px;font-weight:600}details{border-top:1px solid #e4e8e3;padding-top:14px;margin-top:17px}summary{font-size:14px}.hero{background:#103e35;color:white;position:relative;overflow:hidden;padding:27px;border:none}.eyebrow{font-size:11px;letter-spacing:1.6px;font-weight:750;text-transform:uppercase;color:#a6e6bc}.big{margin:12px 0 5px}.hero p{max-width:65%;font-size:14px;color:#e0eee6}.hero strong{color:#c0f4a7}.hero svg{position:absolute;right:3%;bottom:20px;width:32%}.btn{background:#14634e;color:white;border-radius:9px;padding:12px 18px;font-size:14px}.btn:hover{background:#0b493b}.soft{background:#e8f4ea;color:#185940}.soft:hover{background:#d6eadb}.link,a{color:#076650;text-decoration:underline;text-underline-offset:3px;font-size:13px}.rank{display:grid;grid-template-columns:26px 1fr auto;gap:12px;align-items:center;padding:16px 0;border-bottom:1px solid #e6ebe6}.num{border-radius:50%;background:#eff2ee;text-align:center;font-size:13px;line-height:26px}.best .num{background:#147359;color:white}.track{background:#eff2ee;height:6px;border-radius:6px;margin:8px 0 3px}.track div{border-radius:6px;height:100%;background:#99b6af}.best .track div{background:#168564}.value{font-size:20px;font-weight:650;letter-spacing:-.5px;text-align:right}.best .value{color:#087152}.right{text-align:right}.pill{padding:4px 9px;border-radius:20px;background:#eaf3eb;color:#20604c;font-size:12px;white-space:nowrap}.actions{margin-top:17px;flex-wrap:wrap}.actions select{flex:1;margin:0;width:auto}.note{padding:13px;background:#f2f5ee;border-radius:9px;margin-top:14px;font-size:14px}.error{color:#983b26}footer{margin-top:12px}dialog{border:1px solid #d3dfd9;border-radius:18px;width:min(94%,640px);padding:25px;color:inherit}dialog::backdrop{background:#082f2a70}dialog p,.card p{margin:10px 0}dialog .btn{margin-top:16px}.log{overflow-wrap:anywhere}pre{white-space:pre-wrap;max-height:230px;overflow:auto;background:#f2f4ef;padding:10px;font-size:12px}button:disabled{opacity:.5;cursor:default}[hidden]{display:none!important}
 @media(max-width:830px){.grid{grid-template-columns:1fr}nav small{display:none}nav,main{padding-left:15px;padding-right:15px}nav{gap:16px;height:63px}.brand{font-size:21px;margin:0}nav button{font-size:12px}.card{padding:17px}.intro{display:block}.hero svg{display:none}.hero p{max-width:none}.rank{gap:7px}.value{font-size:17px}.grid{gap:0}.flex{flex-wrap:wrap}.intro .pill{display:inline-block;margin-top:8px}}
@@ -8,13 +8,16 @@ nav{gap:16px}.brand{margin-right:1%}.position,.costGrid,.metrics{display:grid;gr
 @media(max-width:950px){.position,.costGrid,.metrics{grid-template-columns:1fr 1fr;gap:10px}.position>*{min-width:0}nav{flex-wrap:wrap;gap:4px 12px;height:auto;padding-block:7px}nav button{font-size:12px;height:auto}.brand{font-size:19px}.metrics h2{font-size:16px}}
 #flowReport .hero .progressPlot{display:block;position:static;width:100%;max-width:720px;margin:12px 0 14px}#flowReport .hero p{max-width:100%}#flowReport .metrics h2{font-size:17px;overflow-wrap:anywhere}#flowReport .timeline{font-size:13px}#flowReport .timeline td{overflow-wrap:anywhere}#flowReport .hero .track{height:9px;margin:18px 0;background:#ffffff33}#flowReport .track div{height:100%;border-radius:10px}
 @media(max-width:650px){#flowReport .timeline{table-layout:fixed;font-size:11px}#flowReport .timeline th{overflow-wrap:anywhere}#flowReport .metrics>*{min-width:0}#flowNav .flex{gap:8px}#flowNav .btn{padding:10px;font-size:13px}}
-</style>
-<header><nav><div class=brand><svg width=30 height=32 viewBox="0 0 32 32" fill="#13775d"><path d="M1 8 16 1 31 8 16 15Z"/><path d="M1 12 16 19 31 12V18L16 25 1 18Z" opacity=".7"/><path d="M1 21 16 28 31 21V25L16 32 1 25Z" opacity=".4"/></svg>Tally</div><button id=compare class=active>Compare</button><button id=locationNav>Asset location</button><button id=journal>Decisions</button><button id=accounts>Accounts</button><button id=rules>Tax rules</button><button id=status>Vault · Local only</button></nav></header>
+.lookup{display:flex;align-items:center;gap:10px}.lookup input{width:auto;margin:0}.lookup button{flex-shrink:0}.lookup small,#quoteCard{overflow-wrap:anywhere}#quoteCard{font-size:13px;margin-top:7px}#quoteCard .note{background:#eef6ed}#quoteBtn{padding:7px 12px}#quoteCard:empty{display:none}</style>
+<header><nav><div class=brand><svg width=30 height=32 viewBox="0 0 32 32" fill="#13775d"><path d="M1 8 16 1 31 8 16 15Z"/><path d="M1 12 16 19 31 12V18L16 25 1 18Z" opacity=".7"/><path d="M1 21 16 28 31 21V25L16 32 1 25Z" opacity=".4"/></svg>Tally</div><button id=compare class=active>Compare</button><button id=locationNav>Asset location</button><button id=journal>Decisions</button><button id=accounts>Accounts</button><button id=rules>Tax rules</button><button id=status>Local vault</button></nav></header>
 <main><div id=warning class=error></div><section id=planner>
 <div class="row intro"><div><h1>Where should this money go?</h1><p>Compare what you could keep after tax, then save your decision.</p></div><span class=pill>2027 planning &nbsp; · &nbsp; Canada</span></div>
 <div class=grid><form id=inputs autocomplete=off class=card><div class=row><h2>Your investment</h2><button type=button id=reset class=link>Load example</button></div>
 <label>Cash to invest ($)<input id=amount type=number min=1 max=100000000 step=.01 value=10000 required></label>
-<label>What are you buying?<input id=asset value="Growth ETF" maxlength=70 required></label>
+<label>Investment or ticker<input placeholder="AAPL, SCHD or VFV.TO" id=asset value="Growth ETF" maxlength=70 required></label>
+<div class=lookup><button class="btn soft" type=button id=quoteBtn>Look up ticker</button><small>Enter to fetch · Yahoo Finance</small></div>
+<div id=quoteCard role=status></div>
+<details><summary>How quotes work</summary><p class=hint>On Mac open Start Tally.command, or run node quotes.cjs locally. Type a ticker and press Enter. Only the symbol goes to Yahoo Finance via the helper. No automatic requests while typing. Use .TO for Toronto, .V for TSX Venture or a bare U.S. symbol. Selected Canadian funds default to Toronto. Check listing and tax assumptions before saving. Total return remains your own forecast.</p></details>
 <label>Dividend source<select id=origin><option value=other>Other / no foreign withholding</option><option value=direct>Direct U.S. stock or U.S.-listed ETF</option><option value=fund>Canadian ETF holding U.S. stocks</option></select></label>
 <div id=usfields hidden><label>Usable share of 15% withholding in taxable account (%)<input id=ftc type=number required min=0 max=100 value=100 step=1></label><p class=hint>Assumes treaty eligibility and ordinary U.S. dividends. Verify fund tax slips and use 0 if no credit is available. Enter total return and yield before withholding.</p></div>
 <div class=pair><label>Years until use<input id=years type=number min=1 max=60 required value=10></label><label>Total return (%)<input id=rate type=number min=-99 max=50 step=.01 required value=6></label></div>
@@ -36,7 +39,7 @@ nav{gap:16px}.brand{margin-right:1%}.position,.costGrid,.metrics{display:grid;gr
 <details><summary>Try your own split</summary><label>Include an additional plan<select id=custom><option value=no>Off</option><option value=yes>Compare my allocation</option></select></label>
 <div id=customFields hidden><div class=pair><label>RRSP ($)<input type=number id=cr min=0 step=.01 value=0 required></label><label>FHSA ($)<input type=number id=ch min=0 step=.01 value=0 required></label></div><label>TFSA ($)<input type=number id=ct min=0 step=.01 value=0 required></label><p class=hint>Any balance goes to non-registered. Stay within each account’s available room.</p></div></details></form><div id=result aria-live=polite></div></div></section>
 <section id=locationPage hidden></section><section id=records hidden></section>
-<footer>Planning estimate only. Sample inputs on first visit. Check your room and tax rates before contributing. Save changes in the vault before closing. Lock manually on shared devices. No live brokerage connection. <button class=link id=risks>Security and privacy</button></footer></main>
+<footer>Planning estimate only. Sample inputs on first visit. Check your room and tax rates before contributing. Save changes in the vault before closing. Lock manually on shared devices. Optional ticker lookups use Yahoo Finance. No live brokerage connection. <button class=link id=risks>Security and privacy</button></footer></main>
 <dialog id=modal><div class=row><h2 id=title></h2><button data-act="close" aria-label=Close>Close ×</button></div><div id=body></div></dialog>
 <script>
 const $=id=>document.getElementById(id), money=n=>n.toLocaleString('en-CA',{style:'currency',currency:'CAD',maximumFractionDigits:0}), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -45,18 +48,162 @@ $('province').innerHTML='ON BC AB SK MB QC NB NS PE NL NT NU YT'.split(' ').map(
 let holdings=[],dirty=false
 function read(k,f){return f}
 function write(){dirty=true;$('status').textContent='Unsaved · Save encrypted';return true}
+// Quotes are optional. Only an explicit symbol request can reach the local adapter.
+const knownTSX=new Set('VFV XUS ZSP XEQT VEQT ZEQT XGRO VGRO XBAL VBAL XIC VCN VDY XEI XDIV VUN XUU ZCN CASH PSA VAB XBB'.split(' '))
+const canadaBanks=new Set('RY TD BMO BNS CM NA'.split(' '))
+const usShares=new Set('AAPL MSFT NVDA GOOGL GOOG AMZN META TSLA COST JNJ KO PEP PG JPM V MA WMT HD XOM CVX AVGO IBM MCD DIS ABBV AMD BRK-B'.split(' '))
+const usFunds=new Set('SCHD VOO SPY IVV VTI VIG VYM DGRO QQQ QQQM SCHX SPLG ITOT IWM'.split(' '))
+function listing(raw,c=''){
+  let id=raw.trim().toUpperCase().replace(/^TSX:(.+)$/,'$1.TO').replace(/^(?:NYSE|NASDAQ):/,'').replace(/^BRK\.B$/,'BRK-B')
+  if(!/^[A-Z][A-Z0-9-]{0,9}(?:\.(?:TO|V))?$/.test(id)||['TOTAL','SUBTOTAL','CASH','USD','CAD'].includes(id))throw Error('Use an exchange ticker like AAPL or VFV.TO. Cash balances need manual entry.')
+  if(!id.includes('.')&&(c==='CAD'||(!c&&knownTSX.has(id))))id+='.TO'
+  if(!c&&canadaBanks.has(id)&&!/^NYSE:/i.test(raw))throw Error('Choose the listing explicitly, e.g. '+id+'.TO or NYSE:'+id+'.')
+  return id
+}
+function treatment(q){
+  let id=q.symbol,base=id.replace(/\.TO$/,'')
+  if(q.type==='EQUITY'&&canadaBanks.has(base)&&id!=='NA')
+    return ['ca','Canadian bank dividend · check eligibility and your effective dividend rate.']
+  if(q.type==='ETF'&&['VFV.TO','XUS.TO','ZSP.TO','VUN.TO','XUU.TO'].includes(id))
+    return ['fund','Canadian U.S. equity fund · fund-level withholding can remain in an RRSP. Gross yield estimated from payout ÷ 0.85.']
+  if(q.currency==='USD'&&((q.type==='EQUITY'&&usShares.has(id))||(q.type==='ETF'&&usFunds.has(id))))
+    return ['us','Direct U.S. ordinary dividends · 0% withholding in qualifying RRSPs, typically 15% elsewhere. Taxable credit may apply.']
+  if(q.type==='ETF'&&['XEQT.TO','VEQT.TO','ZEQT.TO','XGRO.TO','VGRO.TO','XBAL.TO','VBAL.TO'].includes(id))
+    return ['skip','Mixed distributions · use the issuer breakdown and tax slip. A single dividend rate may misstate taxes.']
+  return ['skip','Review issuer domicile and distribution type. Listing currency alone cannot determine taxes.']
+}
+async function publicQuote(symbol){
+  let res
+  try{
+    res=await fetch('http://127.0.0.1:18742/quote',{method:'POST',headers:{'Content-Type':'application/json','X-Tally-Quote':'1'},credentials:'omit',redirect:'error',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(12000),body:JSON.stringify({symbol})})
+  }catch{throw Error('Quote helper unavailable. Open Start Tally.command, allow local access in Chrome and retry.')}
+  if(!res.ok)throw Error(res.status===429?'Rate limit reached. Retry in a minute.':'No recent quote for '+symbol+'. Check the exchange suffix or try later.')
+  let q=await res.json()
+  if(q.symbol!==symbol||!['USD','CAD'].includes(q.currency)||!Number.isFinite(q.price)||q.price<=0||!Number.isFinite(q.at)||Math.abs(Date.now()/1000-q.at)>7*86400||
+     (q.yieldPct!==null&&(!Number.isFinite(q.yieldPct)||q.yieldPct<0||q.yieldPct>50)))throw Error('Unexpected quote. Check the listing.')
+  if(symbol==='CAD=X'){if(q.currency!=='CAD'||q.price>10)throw Error('Check FX rate.');return q}
+  let [kind,reason]=treatment(q)
+  let gross=q.yieldPct===null?null:+(q.yieldPct/(kind==='fund'?.85:1)).toFixed(2)
+  if(gross===null||gross>50){kind='skip';reason+=' Yield unavailable or outside model range. Review manually.'}
+  return {...q,kind,reason,gross}
+}
+function quoteText(q){
+  return q.symbol+' · '+q.name+' · '+q.exchange+' · '+q.price+' '+q.currency+' · trailing yield '+(q.yieldPct===null?'unavailable':q.yieldPct+'%')+' · '+new Date(q.at*1000).toISOString().slice(0,10)
+}
+let lookupVersion=0,reviewQuote=false
+function forgetQuote(){
+  lookupVersion++;reviewQuote=false;$('quoteCard').replaceChildren()
+}
+function showQuote(q){
+  forgetQuote()
+  $('asset').value=q.symbol
+  let out=$('quoteCard')
+  out.innerHTML='<div class=note><b>'+esc(quoteText(q))+'</b><p>'+esc(q.reason)+'</p><small>Yahoo Finance · trailing 365 days · may be delayed. Verify against issuer information.</small></div>'
+  reviewQuote=q.kind==='skip'
+  if(reviewQuote){
+    manualReview()
+  }else{
+    $('origin').value=({us:'direct',fund:'fund',ca:'other'})[q.kind]
+    $('kind').value='m';$('interest').value=0;$('dividend').value=q.gross
+  }
+  write();render()
+}
+function manualReview(){
+  reviewQuote=true
+  let btn=document.createElement('button')
+  btn.type='button';btn.className='link';btn.textContent='Use my manual return and tax settings'
+  btn.onclick=()=>{reviewQuote=false;btn.remove();render()}
+  $('quoteCard').append(document.createElement('br'),btn)
+}
+async function fetchTyped(){
+  forgetQuote()
+  let version=lookupVersion
+  $('quoteCard').textContent='Looking up the listing…';reviewQuote=true;render()
+  try{
+    let q=await publicQuote(listing($('asset').value))
+    if(version===lookupVersion)showQuote(q)
+  }catch(e){
+    if(version===lookupVersion){$('quoteCard').textContent=e.message;manualReview();render()}
+  }
+}
+$('quoteBtn').onclick=fetchTyped
+$('asset').addEventListener('input',()=>{
+  const hadQuote=$('quoteCard').hasChildNodes()
+  forgetQuote()
+  if(hadQuote){$('quoteCard').textContent='Press Enter to update the listing or check your settings.';manualReview()}
+})
+$('asset').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();fetchTyped()}})
+async function priceRows(h,data,fx,live,display){
+  let cols=h.map(v=>v.toLowerCase().replace(/[^a-z]/g,''))
+  function column(keys,required=false){
+    let hits=cols.flatMap((v,j)=>keys.split('|').includes(v)?[j]:[])
+    if(hits.length>1||required&&!hits.length)throw Error('Check column '+keys)
+    return hits[0]??-1
+  }
+  let sym=column('symbol|ticker',true),qty=column('quantity|qty|shares|units',true)
+  let currency=column('currency|currencycode'),value=column('marketvalue|value|currentvalue|totalvalue')
+  let listings=data.map((r,j)=>{
+    if(r.length!==h.length||!/^\d{1,10}(\.\d{1,10})?$/.test(r[qty])||+r[qty]<=0)throw Error('Check row '+(j+2)+' quantity and columns.')
+    let c=(r[currency]||'').toUpperCase()
+    if(c&&!['USD','CAD'].includes(c))throw Error('Unsupported currency in row '+(j+2))
+    return listing(r[sym],c)
+  })
+  if(listings.length>80)throw Error('Online previews support 80 rows at once. Use offline import for larger files.')
+  if(new Set(listings).size!==listings.length)throw Error('Combine duplicate listings before fetching quotes.')
+  let quotes=[],next=0,done=0,failed=false
+  async function worker(){
+    while(next<listings.length&&live()&&!failed){
+      let j=next++
+      try{
+        let q=await publicQuote(listings[j])
+        if(data[j][currency]&&data[j][currency].toUpperCase()!==q.currency)throw Error('Currency mismatch for '+q.symbol)
+        quotes[j]=q
+        if(live())display.textContent='Fetched '+(++done)+' of '+listings.length+' quotes…'
+      }catch(e){failed=true;throw e}
+    }
+  }
+  await Promise.all([worker(),worker(),worker()])
+  if(!live())throw Error('Preview cancelled.')
+  if(!fx&&quotes.some(q=>q.currency==='USD')){
+    try{fx=(await publicQuote('CAD=X')).price}
+    catch{throw Error('USD/CAD unavailable. Enter CAD per USD in the field above and preview again.')}
+  }
+  if(currency<0){currency=h.length;h.push('Currency')}
+  if(value<0){value=h.length;h.push('Market Value')}
+  data.forEach((r,j)=>{
+    let q=quotes[j]
+    r[sym]=q.symbol;r[currency]=q.currency;r[value]=(q.price*Number(r[qty])).toFixed(6)
+  })
+  return {quotes,fx}
+}
+
 function openAccounts(){
-popup('Account snapshots',`<p>Import a complete holdings CSV for each account. Reimport to refresh. No live connection, password or trading access.</p><div class=note><b>${money(holdings.reduce((a,h)=>a+h.total,0))} CAD across ${holdings.length} accounts</b><br>Values are as of each snapshot. Room stays manual.</div>
-${holdings.map((h,j)=>`<details><summary>${esc(h.nick)} · ${names[h.type]} · ${money(h.total)} · ${h.date}</summary><p>${h.fx?'USD converted at '+h.fx+' CAD per USD.':''}</p>${h.rows.map((r,k)=>'<div class=row><button class=link data-buy="'+j+','+k+'">'+esc(r.symbol)+'</button><span>'+r.quantity+' units · '+money(r.cad)+'</span></div>').join('')}<small>Choose a symbol to start a comparison. Verify listing, yield, return and room.</small><div class=row><button class=link data-refresh="${j}">Replace snapshot</button><button class=link data-remove="${j}">Remove</button></div></details>`).join('')}
-<button class=btn id=locateBtn>Analyze asset location →</button><form id=upload><label>Account nickname (avoid account numbers)<input required id=nick maxlength=35 placeholder="e.g. Main investing"></label><div class=pair><label>Account type<select id=atype>${names.map((n,k)=>'<option value="'+k+'">'+n+'</option>').join('')}</select></label><label>As of<input required type=date id=asof max="${day()}" value="${day()}"></label></div><label>CAD per USD (required for USD rows)<input id=fx type=number min=.01 max=10 step=any></label>
+popup('Account snapshots',`<p>Import a complete holdings CSV for each account. Reimport to refresh. No brokerage access. Online pricing is optional.</p><div class=note><b>${money(holdings.reduce((a,h)=>a+h.total,0))} CAD across ${holdings.length} accounts</b><br>Values are as of each snapshot. Room stays manual.</div>
+${holdings.map((h,j)=>`<details><summary>${esc(h.nick)} · ${names[h.type]} · ${money(h.total)} · ${h.date}</summary><p>${h.fx?'USD converted at '+h.fx+' CAD per USD.':''}</p>${h.rows.map((r,k)=>'<div class=row><button class=link data-buy="'+j+','+k+'">'+esc(r.symbol)+'</button><span>'+r.quantity+' units · '+money(r.cad)+'</span></div>'+(r.quote?'<small>'+esc(quoteText(r.quote))+' · '+esc(r.quote.reason)+'</small>':'')).join('')}<small>Choose a symbol to start a comparison. Verify listing, yield, return and room.</small><div class=row><button class=link data-refresh="${j}">Replace snapshot</button><button class=link data-remove="${j}">Remove</button></div></details>`).join('')}
+<button class=btn id=locateBtn>Analyze asset location →</button><form id=upload><label>Account nickname (avoid account numbers)<input required id=nick maxlength=35 placeholder="e.g. Main investing"></label><div class=pair><label>Account type<select id=atype>${names.map((n,k)=>'<option value="'+k+'">'+n+'</option>').join('')}</select></label><label>As of<input required type=date id=asof max="${day()}" value="${day()}"></label></div><label>CAD per USD (auto with quotes)<input id=fx type=number min=.01 max=10 step=any></label>
+<label class=lookup><input type=checkbox id=online>Fetch prices, yields and tax profiles</label>
+<p class=hint>Optional · Start Tally.command must be running. Preview sends ticker symbols and an optional USD/CAD request to Yahoo Finance. Online pricing replaces market values using recent prices. Use Symbol and Quantity, plus optional Currency or .TO suffix. Manual tax inputs take priority. Unknown profiles stay excluded.</p>
 <label>Holdings CSV · one account per file<input required id=holdfile type=file accept=".csv"></label><pre>Symbol,Quantity,Market Value,Currency
 ABC,15,2200,CAD
 XYZ,10,1250,USD</pre><small>Optional columns for asset location · IncomeType (growth, interest, ca, us, fund or skip), YieldPct, GrowthPct, ACB_CAD. Use total CAD adjusted cost for all units. A replacement resets manual assumptions. Use the total value in the row’s currency. Long positions only. Combine lots by symbol and currency. Remove personal identifiers before import.</small><br><button class=btn>Preview snapshot</button></form><div id=preview></div>`)
 $('locateBtn').onclick=()=>{$('modal').close();locationPage()}
 if(!$('locationPage').hidden&&!demoMode){$('locationPage').innerHTML='<div class=card>Updating snapshots…</div>'}
 let f=$('upload'),pending=0
+$('online').onchange=()=>{$('asof').disabled=$('online').checked;if($('online').checked)$('asof').value=day()}
 f.oninput=()=>{pending++;$('preview').replaceChildren()}
-for(let b of $('body').querySelectorAll('[data-buy]'))b.onclick=()=>{let [j,k]=b.dataset.buy.split(',');$('asset').value=holdings[j].rows[k].symbol;$('modal').close();switchTo(false);render();$('origin').focus()}
+for(let b of $('body').querySelectorAll('[data-buy]'))b.onclick=()=>{let [j,k]=b.dataset.buy.split(',');let r=holdings[j].rows[k];forgetQuote();$('asset').value=r.symbol;$('modal').close();switchTo(false);if(r.quote){
+  showQuote(r.quote)
+  let profile=r.profile
+  if(profile&&profile.kind!=='skip'&&profile.yieldRate!=null&&profile.growth!=null){
+    $('origin').value=({us:'direct',fund:'fund'})[profile.kind]||'other'
+    $('kind').value=profile.kind==='growth'?'g':'m'
+    $('interest').value=profile.kind==='interest'?profile.yieldRate:0
+    $('dividend').value=profile.kind==='interest'?0:profile.yieldRate
+    $('rate').value=+(profile.yieldRate+profile.growth).toFixed(2)
+    $('quoteCard').append(' Using the saved holding assumptions. Reimport to refresh prices.')
+    render()
+  }
+}else render();$('asset').focus()}
 for(let b of $('body').querySelectorAll('[data-remove]'))b.onclick=()=>{if(confirm('Remove this snapshot from the working copy? Save again to update the vault.')){holdings.splice(+b.dataset.remove,1);write();openAccounts()}}
 for(let b of $('body').querySelectorAll('[data-refresh]'))b.onclick=()=>{let h=holdings[b.dataset.refresh];$('nick').value=h.nick;$('atype').value=h.type;$('holdfile').value='';f.oninput();$('nick').focus()}
 f.onsubmit=async e=>{e.preventDefault();let token=++pending,p=$('preview');p.replaceChildren()
@@ -66,6 +213,13 @@ if(!/^[\p{L}][\p{L}\d ._-]{0,34}$/u.test(nick)||/\d{5}/.test(nick))throw Error('
 let prev=holdings.find(h=>h.nick.toLowerCase()===nick.toLowerCase())
 if(prev&&(prev.type!==type||prev.date>date))throw Error('Account type mismatch or older date. Check the nickname and snapshot date.')
 let [h,...data]=await fileRows($('holdfile').files[0]);if(token!==pending||!f.isConnected)return
+let quotes=[]
+if($('online').checked){
+  let live=()=>token===pending&&f.isConnected&&$('modal').open
+  let answer=await priceRows(h,data,fx,live,p)
+  if(!live())return
+  quotes=answer.quotes;fx=answer.fx
+}
 let cols=h.map(x=>x.toLowerCase().replace(/[^a-z]/g,'')),index=['symbol|ticker','quantity|qty|shares|units','marketvalue|value|currentvalue|totalvalue','currency|currencycode'].map(a=>{let hits=cols.flatMap((x,k)=>a.split('|').includes(x)?[k]:[]);if(hits.length!==1)throw Error('Missing or ambiguous column · '+a);return hits[0]})
 let optional=['incometype','yieldpct','growthpct','acbcad'].map(x=>cols.indexOf(x))
 if(optional.some(i=>i>=0&&cols.lastIndexOf(cols[i])!==i))throw Error('Duplicate location column.')
@@ -80,11 +234,18 @@ let valid=(v,min,max)=>!v||(/^-?\d+(?:\.\d{1,2})?$/.test(v)&&+v>=min&&+v<=max)
 if(!Object.hasOwn(buckets,kind)||!valid(y,0,50)||!valid(g,-50,50)||!valid(ac,0,1e12)||kind==='growth'&&+y!==0)error='invalid income type, yield, price growth or CAD cost base'
 let profile={kind,yieldRate:kind==='growth'?0:y===''?null:+y,growth:g===''?null:+g,acb:ac===''?null:+ac}
 if(error){bad.push('Row '+(k+2)+' · '+error);return}
-seen.add(key);let value=Number(v.replace(/[$,]/g,'')),cad=value*(c==='USD'?fx:1);usd||=c==='USD';total+=cad;rows.push({symbol,quantity:+q,value,c,cad,profile})})
-p.innerHTML='<p>Ignored columns · '+esc(h.filter((x,k)=>!index.includes(k)&&!optional.includes(k)).join(', ')||'none')+'</p><b>'+rows.length+' accepted · '+bad.length+' errors · '+money(total)+' CAD</b><pre>'+esc([...bad,...rows.map(r=>r.symbol+' · '+r.quantity+' units · '+r.value+' '+r.c+' → '+money(r.cad)+' · '+buckets[r.profile.kind]+' · yield '+(r.profile.yieldRate??'—')+'% · growth '+(r.profile.growth??'—')+'% · ACB '+(r.profile.acb??'—'))].join('\n'))+'</pre>'+(bad.length?'<p class=error>Fix all rows before replacing a snapshot.</p>':'<p>'+esc(nick)+' · '+names[type]+' · '+date+(prev?' · replaces '+money(prev.total)+' from '+prev.date:' · new account')+'</p><button class=btn id=commit>Confirm '+(prev?'replacement':'import')+'</button>')
+let quote=quotes[k]
+if(quote){
+  if(!row[optional[0]])profile.kind=quote.kind
+  if(profile.kind!=='growth'&&profile.yieldRate==null&&quote.gross!=null&&quote.gross<=50)profile.yieldRate=profile.kind==='fund'?quote.gross:quote.yieldPct
+  if(profile.growth==null&&profile.yieldRate!=null&&profile.kind!=='skip')profile.growth=+($('rate').value-profile.yieldRate).toFixed(2)
+  if(profile.growth!=null&&Math.abs(profile.growth)>50)profile.growth=null
+}
+seen.add(key);let value=Number(v.replace(/[$,]/g,'')),cad=value*(c==='USD'?fx:1);usd||=c==='USD';total+=cad;rows.push({symbol,quantity:+q,value,c,cad,profile,quote})})
+p.innerHTML=(quotes.length?'<p>Yahoo Finance · market values repriced. '+(usd?'USD/CAD '+fx+'. ':'')+'Missing price growth uses Compare total return ('+esc($('rate').value)+'%) less modelled yield. Check dates and inputs.</p>':'')+'<p>Ignored columns · '+esc(h.filter((x,k)=>!index.includes(k)&&!optional.includes(k)).join(', ')||'none')+'</p><b>'+rows.length+' accepted · '+bad.length+' errors · '+money(total)+' CAD</b><pre>'+esc([...bad,...rows.map(r=>(r.quote?quoteText(r.quote)+' · '+r.quote.reason+'\n':'')+r.symbol+' · '+r.quantity+' units · '+r.value+' '+r.c+' → '+money(r.cad)+' · '+buckets[r.profile.kind]+' · yield '+(r.profile.yieldRate??'—')+'% · growth '+(r.profile.growth??'—')+'% · ACB '+(r.profile.acb??'—'))].join('\n'))+'</pre>'+(bad.length?'<p class=error>Fix all rows before replacing a snapshot.</p>':'<p>'+esc(nick)+' · '+names[type]+' · '+date+(prev?' · replaces '+money(prev.total)+' from '+prev.date:' · new account')+'</p><button class=btn id=commit>Confirm '+(prev?'replacement':'import')+'</button>')
 if(!bad.length)$('commit').onclick=()=>{if(token!==pending)return;holdings=holdings.filter(h=>h!==prev);holdings.push({nick,type,date,fx:usd?fx:0,total,rows});write();openAccounts()}
 p.scrollIntoView()
-}catch(error){p.textContent=error.message}}}
+}catch(error){if(token===pending)p.textContent=error.message}}}
 async function fileRows(file){
 if(!file||!/[.]csv$/i.test(file.name)||file.size>1000000)throw Error('Select a UTF-8 .csv file up to 1 MB.')
 let str=new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer())
@@ -129,12 +290,12 @@ localStorage.setItem(vaultKey,next);stamp=next}
 opened=true;dirty=false;$('status').textContent='Saved · Lock';$('modal').close()
 }catch(error){$('problem').textContent=error.message}finally{btn.disabled=false}}}
 function safety(){popup('Security and limits',`<h3>Device access</h3><p>Working data lives in this tab. Save explicitly with AES-GCM and a passphrase-derived key. Lock before leaving. A compromised device, browser extension, modified HTML, screenshot or unlocked tab can expose data. No automatic timeout. Use a private device, screen lock, updates and disk encryption.</p>
-<h3>Brokerage access</h3><p>No network sync, credentials or trade permissions. Never paste a broker password, SIN or key here. CRA links open externally. A future connection would require read-only scopes, broker-hosted consent, revocation and secure token storage.</p>
+<h3>Brokerage access</h3><p>No brokerage sync, credentials or trade permissions. Optional quote lookups send symbols via a local helper to Yahoo Finance. The provider sees your IP and requested symbols. No holdings file, quantities or account information are sent. Never paste a broker password, SIN or key here. CRA links open externally. A future connection would require read-only scopes, broker-hosted consent, revocation and secure token storage.</p>
 <h3>Imports</h3><p>Files stay local. Size and field limits, text escaping, currency checks, duplicate checks and explicit previews reduce risk. Verify totals, account and dates against your statement. Files may be incomplete or forged. Imported values never set contribution room. Source files and downloads remain outside the vault.</p>
 <h3>Loss and retention</h3><p>Use one tab. Save after edits. Lost passphrases and cleared browser data cannot be recovered. Erasing local data cannot erase device backups or external CSV files. Earlier prototype data may remain unencrypted until erased.</p>`)}
 let logs=read('logs',[]),current,choice
 function collect(){return Object.fromEntries([...form.querySelectorAll('input,select')].map(el=>[el.id,el.type==='number'?+el.value:el.value]))}
-function restore(s){for(let k in s)if($(k))$(k).value=s[k];render()}
+function restore(s){forgetQuote();for(let k in s)if($(k))$(k).value=s[k];render()}
 const sample=collect()
 // Thresholds, rates in percent, basic personal amount. CRA T4127 124th edition and RQ.
 const bands={
@@ -236,7 +397,8 @@ $('usfields').hidden=s.origin==='other'
 $('mixed').hidden=s.kind!=='m';$('divlabel').hidden=s.origin!=='other'||!['d','m'].includes(s.kind);$('fhlabel').hidden=s.home==='n'
 for(let el of form.querySelectorAll('input'))el.disabled=!!el.closest('[hidden]')
 let err=!form.checkValidity()||!s.asset.trim()?'Complete the highlighted inputs with valid values.':s.home!=='n'&&s.years>15?'FHSA withdrawals beyond 15 years are outside this model. Select unavailable or shorten the horizon.':s.kind!=='g'&&s.rate<0||s.kind==='m'&&s.interest+s.dividend>s.rate+1e-8?'Use nonnegative yields within the total return. For a loss, choose capital growth only.':''
-if(!err&&s.custom==='yes'&&(s.cr>s.rr||s.ch>(s.home==='n'?0:s.fh)||s.ct>s.tf||s.cr+s.ch+s.ct>s.amount+.00001))err='Your split exceeds available room or your investment budget. Check FHSA status and the allocation amounts.';if(err){$('result').innerHTML='<div class="card error">'+err+'</div>';return}
+if(!err&&s.custom==='yes'&&(s.cr>s.rr||s.ch>(s.home==='n'?0:s.fh)||s.ct>s.tf||s.cr+s.ch+s.ct>s.amount+.00001))err='Your split exceeds available room or your investment budget. Check FHSA status and the allocation amounts.';if(reviewQuote)err='Review this investment’s income mix and tax settings before using the comparison.'
+if(err){$('result').innerHTML='<div class="card error">'+err+'</div>';return}
 let c=calculate(s),[x,z]=c.ranked,gap=z?x.net-z.net:0;current={s,c}
 let reason=['No Canadian tax on TFSA growth or withdrawals.','The deduction offsets some or all of the withdrawal tax.','Your qualifying withdrawal is tax-free and the contribution is deductible.','No contribution room is required.'][x.id]
 if(x.id>=4)reason=x.label+'.';if(x.id===2&&s.home==='t')reason='The deduction helps cover the taxable withdrawal.'
@@ -461,7 +623,7 @@ if(!current)return
 if(!rows.length){$('analysisArea').innerHTML='<div class="card"><h2>Start with two account types</h2><p>Import one CSV per account, then review each holding’s income type, yield, price growth and Canadian-dollar adjusted cost base. You can also explore an example without saving it.</p><pre>Symbol,Quantity,Market Value,Currency,IncomeType,YieldPct,GrowthPct,ACB_CAD\nABC,100,10000,CAD,interest,5,0,9500</pre><small>The last four columns are optional. IncomeType accepts growth, interest, ca, us, fund or skip.</small></div>';return}
 if(rows.length>250){$('analysisArea').innerHTML='<div class=card>This version supports up to 250 positions for location analysis. Your snapshots remain available in Accounts.</div>';return}
 $('analysisArea').innerHTML=`<form id=positionForm autocomplete=off><div class=card><div class=row><h2>Check your holdings</h2><span class=pill>${rows.length} positions</span></div>
-<p class=hint>Use gross annual cash yield and separate price growth. Select the tax treatment yourself. Currency alone cannot identify a U.S. holding. Only include securities eligible and suitable in both accounts.</p>
+<p class=hint>Use gross annual cash yield and separate price growth. Review automatic tax profiles and complete any missing assumptions. Currency alone cannot identify a U.S. holding. Only include securities eligible and suitable in both accounts.</p>
 ${rows.map(({h,r},j)=>{
 let profile=r.profile??={kind:'skip'}
 return '<div class=position data-pos="'+j+'"><div class=asset><b>'+esc(r.symbol)+'</b> · '+money(r.cad)+'<br><small>'+esc(h.nick)+' · '+names[h.type]+'<br>'+esc(h.date)+'</small></div><label>Income type<select data-field=kind>'+Object.entries(buckets).map(([k,v])=>'<option value="'+k+'" '+(profile.kind===k?'selected':'')+'>'+v+'</option>').join('')+'</select></label>'+numberField('yieldRate','Yield %',profile.yieldRate,0,50)+numberField('growth','Growth %',profile.growth,-50,50)+(h.type===3?numberField('acb','Total ACB (CAD)',profile.acb,0,1e12):'<small>Registered</small>')+'</div>'}).join('')}
