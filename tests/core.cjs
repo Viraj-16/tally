@@ -12,7 +12,7 @@ await click('#inputs > details:last-child summary');await select('custom','yes')
 assert.ok(Math.abs(await p.evaluate(()=>current.c.rows[5].cash-current.c.rows[1].cash))<.001)
 await fill('ct',1000);assert.match(await txt('#result'),/exceeds/);await fill('ct',0);await select('pick','5')
 await click('#result .btn');await click('#save button');await click('.log .btn');await fill('real',6);await click('#replay button');await click('.log .soft');await csv('file','Date,Action,Symbol,Amount\n2027-01-05,Buy,XYZ,"-10,000"\ninvalid,Buy,Y,5');await click('#attach')
-await click('#accounts');await fill('nick','Main');let head='Ticker,Qty,Market Value,Currency\n';let h=head+'XYZ,2,100,USD\nABC,10,400,CAD'
+await click('#accounts');await fill('nick','Main Example');let head='Ticker,Qty,Market Value,Currency\n';let h=head+'XYZ,2,100,USD\nABC,10,400,CAD'
 async function preview(data){await csv('holdfile',data);await click('#upload button');await p.waitForSelector('#preview b');console.log(await txt('#preview'))}
 async function blocked(data,pattern){await csv('holdfile',data);await click('#upload button');await p.waitForSelector('#preview:not(:empty)');assert.match(await txt('#preview'),pattern);assert.equal(await p.locator('#commit').count(),0)}
 await blocked('Account,Ticker,Qty,Market Value,Currency\na,ABC,1,10,CAD\nb,XYZ,1,5,CAD',/Multiple accounts/)
@@ -21,5 +21,14 @@ await blocked(head+'ABC,1,"50,CAD',/Unclosed quote/)
 await blocked(head+'<img src=x>,1,50,CAD',/invalid symbol/)
 await blocked(head+'ABC,1,50,CAD'+'X'.repeat(1000000),/1 MB/)
 await preview(h);assert.equal(await p.locator('#commit').count(),0);await fill('fx',1.35);await preview(h+'\nABC,10,400,CAD\n=BAD,1,1,USD');assert.equal(await p.locator('#commit').count(),0);await preview(h);await click('#commit');assert.match(await txt('#body'),/535/)
-await fill('nick','Main');await preview(head+'ABC,1,500,CAD');await click('#commit');assert.match(await txt('#body'),/500 CAD across 1/)
-await click('#modal .row button');await click('#status');let pass='sample-test-phrase-12345';await fill('pass',pass);await fill('again',pass);await click('#secure button');await p.waitForSelector('#modal',{state:'hidden'});assert.ok(!JSON.stringify(await p.evaluate(()=>({...localStorage}))).includes('XYZ'));await p.reload();await click('#status');await fill('pass',pass+'bad');await click('#secure button');await p.waitForSelector('#problem:not(:empty)');await fill('pass',pass);await click('#secure button');await p.waitForSelector('#modal',{state:'hidden'});await click('#journal');assert.match(await txt('#records'),/Reviewed/);await click('#accounts');assert.match(await txt('#body'),/500 CAD/);await click('#modal .row button');await click('#compare');await click('#result .link');await click('#body .link');await click('#modal button');await p.setViewportSize({width:375,height:800});console.log(await p.evaluate(()=>document.body.scrollWidth));assert.equal(errors.length,0);console.log('ALL PASS')}finally{await b.close()}})()
+await fill('nick','Main Example');await preview(head+'ABC,1,500,CAD');await click('#commit');assert.match(await txt('#body'),/500 CAD across 1/)
+await click('#modal .row button');await click('#status');let pass='sample-test-phrase-12345';await fill('pass',pass);await fill('again',pass);await click('#secure button');await p.waitForSelector('#modal',{state:'hidden'});
+// Short tickers can occur by chance in random Base64 ciphertext.
+const storage=await p.evaluate(()=>({...localStorage}))
+assert.deepEqual(Object.keys(storage),['tally-encrypted-2'])
+const envelope=JSON.parse(storage['tally-encrypted-2'])
+assert.deepEqual(Object.keys(envelope).sort(),['data','iv','salt'])
+for(const value of Object.values(envelope))assert.match(value,/^[A-Za-z0-9+/]+={0,2}$/)
+assert.ok(!JSON.stringify(storage).includes('Main Example'))
+assert.ok(!Buffer.from(envelope.data,'base64').includes('Main Example'))
+await p.reload();await click('#status');await fill('pass',pass+'bad');await click('#secure button');await p.waitForSelector('#problem:not(:empty)');await fill('pass',pass);await click('#secure button');await p.waitForSelector('#modal',{state:'hidden'});await click('#journal');assert.match(await txt('#records'),/Reviewed/);await click('#accounts');assert.match(await txt('#body'),/500 CAD/);assert.match(await txt('#body'),/Main Example/);await click('#modal .row button');await click('#compare');await click('#result .link');await click('#body .link');await click('#modal button');await p.setViewportSize({width:375,height:800});console.log(await p.evaluate(()=>document.body.scrollWidth));assert.equal(errors.length,0);console.log('ALL PASS')}finally{await b.close()}})()

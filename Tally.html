@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-xdTBhlhcqCYKLqcJtgS/b8yB1+uHeXQPDKBE7m5Kmmw='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src http://127.0.0.1:18742; object-src 'none'"><meta name=referrer content=no-referrer><meta name=viewport content="width=device-width, initial-scale=1"><title>Tally · Canadian account planner</title>
+<!doctype html><html lang=en><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-YOThBcEsCtlRzCvhNkWAlvIpSHvS1e8O3KDW+elm0As='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src http://127.0.0.1:18742; object-src 'none'"><meta name=referrer content=no-referrer><meta name=viewport content="width=device-width, initial-scale=1"><title>Tally · Canadian account planner</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#173530;font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}header{background:white;border-bottom:1px solid #dde2dc}nav,main{max-width:1190px;margin:auto;padding:0 28px}nav,.row,.flex{display:flex;align-items:center;gap:16px}.row{justify-content:space-between}nav{height:76px;gap:28px}.brand{font-size:26px;letter-spacing:-1.4px;font-weight:800;margin-right:4%;display:flex;gap:9px;align-items:center}button,input,select{font:inherit;color:inherit}button,summary{cursor:pointer;font-weight:600}button{border:0;background:none;padding:10px 0}nav button{height:100%;color:#64736f;font-size:14px}nav .active{color:#006951;box-shadow:inset 0 -3px}nav small{margin-left:auto}small,.hint,footer{color:#596e67;font-size:13px}h1,h2,h3,p{margin:0}h1,.big{font:normal clamp(34px,4vw,49px)/1.13 Georgia;letter-spacing:-1.6px}h2{font-size:19px;letter-spacing:-.5px}h3{font-size:16px}main{padding-top:34px;padding-bottom:40px}.intro{margin-bottom:25px}.intro p{color:#596e67;margin-top:7px}.grid{display:grid;grid-template-columns:33% 1fr;gap:24px;align-items:start}.card{border:1px solid #dce2dc;background:white;border-radius:18px;padding:23px;margin-bottom:17px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;margin-top:14px;font-size:13px;font-weight:550}input,select{display:block;width:100%;min-width:0;padding:10px 11px;margin-top:5px;background:#fcfcfa;border:1px solid #cdd7d1;border-radius:8px;font-size:15px;font-weight:450}input:invalid{border-color:#b84b2e}input:focus,select:focus{outline:2px solid #28957e}#amount{font-size:23px;font-weight:600}details{border-top:1px solid #e4e8e3;padding-top:14px;margin-top:17px}summary{font-size:14px}.hero{background:#103e35;color:white;position:relative;overflow:hidden;padding:27px;border:none}.eyebrow{font-size:11px;letter-spacing:1.6px;font-weight:750;text-transform:uppercase;color:#a6e6bc}.big{margin:12px 0 5px}.hero p{max-width:65%;font-size:14px;color:#e0eee6}.hero strong{color:#c0f4a7}.hero svg{position:absolute;right:3%;bottom:20px;width:32%}.btn{background:#14634e;color:white;border-radius:9px;padding:12px 18px;font-size:14px}.btn:hover{background:#0b493b}.soft{background:#e8f4ea;color:#185940}.soft:hover{background:#d6eadb}.link,a{color:#076650;text-decoration:underline;text-underline-offset:3px;font-size:13px}.rank{display:grid;grid-template-columns:26px 1fr auto;gap:12px;align-items:center;padding:16px 0;border-bottom:1px solid #e6ebe6}.num{border-radius:50%;background:#eff2ee;text-align:center;font-size:13px;line-height:26px}.best .num{background:#147359;color:white}.track{background:#eff2ee;height:6px;border-radius:6px;margin:8px 0 3px}.track div{border-radius:6px;height:100%;background:#99b6af}.best .track div{background:#168564}.value{font-size:20px;font-weight:650;letter-spacing:-.5px;text-align:right}.best .value{color:#087152}.right{text-align:right}.pill{padding:4px 9px;border-radius:20px;background:#eaf3eb;color:#20604c;font-size:12px;white-space:nowrap}.actions{margin-top:17px;flex-wrap:wrap}.actions select{flex:1;margin:0;width:auto}.note{padding:13px;background:#f2f5ee;border-radius:9px;margin-top:14px;font-size:14px}.error{color:#983b26}footer{margin-top:12px}dialog{border:1px solid #d3dfd9;border-radius:18px;width:min(94%,640px);padding:25px;color:inherit}dialog::backdrop{background:#082f2a70}dialog p,.card p{margin:10px 0}dialog .btn{margin-top:16px}.log{overflow-wrap:anywhere}pre{white-space:pre-wrap;max-height:230px;overflow:auto;background:#f2f4ef;padding:10px;font-size:12px}button:disabled{opacity:.5;cursor:default}[hidden]{display:none!important}
 @media(max-width:830px){.grid{grid-template-columns:1fr}nav small{display:none}nav,main{padding-left:15px;padding-right:15px}nav{gap:16px;height:63px}.brand{font-size:21px;margin:0}nav button{font-size:12px}.card{padding:17px}.intro{display:block}.hero svg{display:none}.hero p{max-width:none}.rank{gap:7px}.value{font-size:17px}.grid{gap:0}.flex{flex-wrap:wrap}.intro .pill{display:inline-block;margin-top:8px}}
@@ -8,22 +8,23 @@ nav{gap:16px}.brand{margin-right:1%}.position,.costGrid,.metrics{display:grid;gr
 @media(max-width:950px){.position,.costGrid,.metrics{grid-template-columns:1fr 1fr;gap:10px}.position>*{min-width:0}nav{flex-wrap:wrap;gap:4px 12px;height:auto;padding-block:7px}nav button{font-size:12px;height:auto}.brand{font-size:19px}.metrics h2{font-size:16px}}
 #flowReport .hero .progressPlot{display:block;position:static;width:100%;max-width:720px;margin:12px 0 14px}#flowReport .hero p{max-width:100%}#flowReport .metrics h2{font-size:17px;overflow-wrap:anywhere}#flowReport .timeline{font-size:13px}#flowReport .timeline td{overflow-wrap:anywhere}#flowReport .hero .track{height:9px;margin:18px 0;background:#ffffff33}#flowReport .track div{height:100%;border-radius:10px}
 @media(max-width:650px){#flowReport .timeline{table-layout:fixed;font-size:11px}#flowReport .timeline th{overflow-wrap:anywhere}#flowReport .metrics>*{min-width:0}#flowNav .flex{gap:8px}#flowNav .btn{padding:10px;font-size:13px}}
-.lookup{display:flex;align-items:center;gap:10px}.lookup input{width:auto;margin:0}.lookup button{flex-shrink:0}.lookup small,#quoteCard{overflow-wrap:anywhere}#quoteCard{font-size:13px;margin-top:7px}#quoteCard .note{background:#eef6ed}#quoteBtn{padding:7px 12px}#quoteCard:empty{display:none}</style>
+.lookup{display:flex;align-items:center;gap:10px}.lookup input{width:auto;margin:0}.lookup button{flex-shrink:0}.lookup small,#quoteCard{overflow-wrap:anywhere}#quoteCard{font-size:13px;margin-top:7px}#quoteCard .note{background:#eef6ed}#quoteBtn{padding:7px 12px}#quoteCard:empty{display:none} .etfReport .space{margin-top:22px}.geoBar{display:flex;height:14px;border-radius:6px;overflow:hidden;gap:2px;margin:16px 0}.geoBar span:first-child,.k0 .geoRow span:first-child:before{background:#166550}.geoBar span:nth-child(2),.k1 .geoRow span:first-child:before{background:#d18a36}.geoBar span:last-child,.k2 .geoRow span:first-child:before{background:#7997bc}.geoRow{display:grid;grid-template-columns:1fr 19% 24%;gap:6px;text-align:right;padding:5px 0;font-size:14px}.geoRow span:first-child{text-align:left}.geoKey .geoRow span:first-child:before{content:"";display:inline-block;width:10px;height:10px;margin-right:8px;border-radius:50%}.etfReport .fundTax{width:100%;table-layout:fixed}.etfReport .fundTax :is(td,th){overflow-wrap:anywhere;padding-inline:3px}.etfReport p{font-size:14px}.etfReport .hint{font-size:13px}@media(max-width:600px){.geoRow{font-size:12px}.etfReport .fundTax :is(td,th){font-size:11px}}
+</style>
 <header><nav><div class=brand><svg width=30 height=32 viewBox="0 0 32 32" fill="#13775d"><path d="M1 8 16 1 31 8 16 15Z"/><path d="M1 12 16 19 31 12V18L16 25 1 18Z" opacity=".7"/><path d="M1 21 16 28 31 21V25L16 32 1 25Z" opacity=".4"/></svg>Tally</div><button id=compare class=active>Compare</button><button id=locationNav>Asset location</button><button id=journal>Decisions</button><button id=accounts>Accounts</button><button id=rules>Tax rules</button><button id=status>Local vault</button></nav></header>
 <main><div id=warning class=error></div><section id=planner>
 <div class="row intro"><div><h1>Where should this money go?</h1><p>Compare what you could keep after tax, then save your decision.</p></div><span class=pill>2027 planning &nbsp; · &nbsp; Canada</span></div>
 <div class=grid><form id=inputs autocomplete=off class=card><div class=row><h2>Your investment</h2><button type=button id=reset class=link>Load example</button></div>
 <label>Cash to invest ($)<input id=amount type=number min=1 max=100000000 step=.01 value=10000 required></label>
-<label>Investment or ticker<input placeholder="AAPL, SCHD or VFV.TO" id=asset value="Growth ETF" maxlength=70 required></label>
-<div class=lookup><button class="btn soft" type=button id=quoteBtn>Look up ticker</button><small>Enter to fetch · Yahoo Finance</small></div>
+<label>Investment or ticker<input placeholder="XEQT, VEQT or AAPL" id=asset value="Growth ETF" maxlength=70 required></label>
+<div class=lookup><button class="btn soft" type=button id=quoteBtn>Look up ticker</button><small>XEQT &amp; VEQT work offline. Enter for quotes.</small></div>
 <div id=quoteCard role=status></div>
 <details><summary>How quotes work</summary><p class=hint>On Mac open Start Tally.command, or run node quotes.cjs locally. Type a ticker and press Enter. Only the symbol goes to Yahoo Finance via the helper. No automatic requests while typing. Use .TO for Toronto, .V for TSX Venture or a bare U.S. symbol. Selected Canadian funds default to Toronto. Check listing and tax assumptions before saving. Total return remains your own forecast.</p></details>
-<label>Dividend source<select id=origin><option value=other>Other / no foreign withholding</option><option value=direct>Direct U.S. stock or U.S.-listed ETF</option><option value=fund>Canadian ETF holding U.S. stocks</option></select></label>
-<div id=usfields hidden><label>Usable share of 15% withholding in taxable account (%)<input id=ftc type=number required min=0 max=100 value=100 step=1></label><p class=hint>Assumes treaty eligibility and ordinary U.S. dividends. Verify fund tax slips and use 0 if no credit is available. Enter total return and yield before withholding.</p></div>
+<label>Dividend source<select id=origin><option id=blendOption value=blend hidden>Canadian ETF · mixed income</option><option value=other selected>Other / no foreign withholding</option><option value=direct>Direct U.S. stock or U.S.-listed ETF</option><option value=fund>Canadian ETF holding U.S. stocks</option></select></label>
+<div id=usfields hidden><label>Usable share of foreign tax in taxable account (%)<input id=ftc type=number required min=0 max=100 value=100 step=1></label><p class=hint>Verify tax slips and enter 0 if no credit is available. Enter total return and yield before withholding. Direct U.S. holdings assume treaty eligibility.</p></div>
 <div class=pair><label>Years until use<input id=years type=number min=1 max=60 required value=10></label><label>Total return (%)<input id=rate type=number min=-99 max=50 step=.01 required value=6></label></div>
 <label>How is the return earned?<select id=kind><option value=g>Capital growth only</option><option value=i>Interest only</option><option value=d>Dividends only</option><option value=m>Mixed return</option></select></label>
-<div id=mixed class=pair hidden><label>Interest yield (%)<input type=number id=interest min=0 max=50 step=.01 value=0 required></label><label>Dividend yield (%)<input type=number id=dividend min=0 max=50 step=.01 value=2 required></label></div>
-<label id=divlabel hidden>Effective tax on cash dividends (%)<input id=dt type=number min=-30 max=70 step=.01 value=15 required></label>
+<div id=mixed class=pair hidden><label>Interest yield (%)<input type=number id=interest min=0 max=50 step=.01 value=0 required></label><label>Gross dividend yield (%)<input type=number id=dividend min=0 max=50 step=.0001 value=2 required></label></div>
+<label id=divlabel hidden>Effective Canadian dividend tax (%)<input id=dt type=number min=-30 max=70 step=.01 value=15 required></label>
 <label>Province or territory<select id=province></select></label>
 <label>2027 tax calculation<select id=mode><option value=auto>Calculate from taxable income</option><option value=flat>Enter a flat marginal rate</option></select></label>
 <div id=autoFields><label>Annual taxable income before new deductions ($)<input id=income type=number min=0 max=100000000 step=.01 required value=65000></label>
@@ -49,6 +50,82 @@ let holdings=[],dirty=false
 function read(k,f){return f}
 function write(){dirty=true;$('status').textContent='Unsaved · Save encrypted';return true}
 // Quotes are optional. Only an explicit symbol request can reach the local adapter.
+// Versioned issuer snapshots. Preserve old profiles for frozen decisions.
+// Amounts are CAD per unit. Withholding is a positive expense, not additional income.
+const fundProfiles={
+  XEQT:{
+    label:'iShares Core Equity ETF Portfolio',price:44.17,
+    funds:{'S&P total U.S. market · two ETFs':45.20,'S&P/TSX composite':25.47,'MSCI EAFE IMI':24.22,'MSCI emerging markets':5.04,'CAD and USD cash':.08},
+    markets:{'United States':45.51,Canada:24,Japan:6.11,'United Kingdom':3.57,Switzerland:2.38,France:2.05,Germany:1.94,Australia:1.81,Taiwan:1.32,Netherlands:1.24},
+    eligible:.23465,nonEligible:.00013,foreign:.43118,paid:.04850,gains:.32220,roc:.04485,
+    geography:'https://www.blackrock.com/ca/investors/en/literature/fact-sheet/xeqt-ishares-core-equity-etf-portfolio-fund-fact-sheet-en-ca.pdf#page=2',
+    factors:'https://www.blackrock.com/ca/investors/en/literature/tax-information/distribution-characteristics-2025-q4-en-ca.pdf#page=11',
+    issuer:'https://www.blackrock.com/ca/investors/en/products/309480/'
+  },
+  VEQT:{
+    label:'Vanguard All-Equity ETF Portfolio',price:59.54,
+    funds:{'Morningstar U.S. total market':45.46,'FTSE Canada all cap':30.37,'FTSE developed ex-North America':17.26,'FTSE emerging markets':6.90},
+    markets:{'United States':45.64,Canada:30.49,Japan:4.17,'United Kingdom':2.28,Taiwan:2.07,China:1.69,'South Korea':1.47,Switzerland:1.44,France:1.34,India:1.29,Germany:1.23,Australia:1.12,Netherlands:.69,Spain:.57,Sweden:.54},
+    eligible:.31986,nonEligible:0,foreign:.50620,paid:.07295,gains:.24252,roc:.00707,
+    issuer:'https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio'
+  }
+}
+function fundId(name){
+  return /^(?:TSX:)?(XEQT|VEQT)(?:\.TO)?$/i.exec(String(name).trim())?.[1].toUpperCase()
+}
+const fundIncome=f=>f.eligible+f.nonEligible+f.foreign
+const fundYield=(f,price=f.price)=>+(100*fundIncome(f)/price).toFixed(4)
+function fundRates(f,t,divRate,creditPct){
+  const gross=fundIncome(f),can=(f.eligible+f.nonEligible)/gross,foreign=f.foreign/gross
+  const wh=f.paid/gross,credit=Math.min(wh*creditPct/100,foreign*t)
+  return {can,foreign,wh,credit,domestic:can*divRate+foreign*t-credit}
+}
+function setFundInputs(id,price){
+  $('origin').value='blend';$('kind').value='m'
+  $('interest').value=0;$('dividend').value=fundYield(fundProfiles[id],price)
+}
+function offlineFund(id){
+  setFundInputs(id)
+  let f=fundProfiles[id]
+  $('quoteCard').innerHTML='<div class=note><b>'+id+'.TO · '+f.label+'</b><p>Issuer snapshot · CAD '+f.price.toFixed(2)+' on Dec 31, 2026. Look up the ticker to refresh the price.</p></div>'
+}
+function fundPanel(s,c){
+  const f=c.profile
+  if(!f)return ''
+  const id=fundId(s.asset),A=s.amount,gross=c.d*A
+  const r=fundRates(f,s.now/100,s.dt/100,s.ftc)
+  const dollars=x=>x.toLocaleString('en-CA',{style:'currency',currency:'CAD'})
+  const pct=x=>x.toFixed(2)+'%'
+  const link=(url,l)=>'<a target=_blank rel=noopener href="'+url+'">'+l+' ↗</a>'
+  const markets=Object.entries(f.markets),rest=100-markets.reduce((n,[,w])=>n+w,0)
+  const groups=[...markets.slice(0,2),['Other markets & residual',100-markets[0][1]-markets[1][1]]]
+  const row=([name,w])=>'<div class=geoRow><span>'+name+'</span><b>'+pct(w)+'</b><span>'+money(A*w/100)+'</span></div>'
+  return `<section class="card etfReport">
+  <div class=row><h2>${id} · Where your money goes</h2><span class=pill>Canadian ETF</span></div>
+  <p class=hint>Underlying markets · Nov 30, 2026 · ${money(A)} invested</p>
+  <div class=geoBar aria-hidden=true>${groups.map(([,w])=>'<span style="width:'+w+'%"></span>').join('')}</div>
+  ${groups.map((x,j)=>'<div class="geoKey k'+j+'">'+row(x)+'</div>').join('')}
+  <details><summary>Inside other markets</summary>${markets.slice(2).map(row).join('')}${row(['Remaining exposure',rest])}<p class=hint>Residual includes unlisted markets, cash and rounding. Geography reflects portfolio exposure, not the exchange or currency.</p></details>
+  <details><summary>Underlying funds · ${id==='XEQT'?'iShares':'Vanguard'}</summary>${Object.entries(f.funds).map(row).join('')}<p class=hint>Fund mandates can differ from the actual countries of the companies held. Weights may not add to 100% due to rounding.</p></details>
+  <h2 class=space>Where the income comes from</h2>
+  <p>Estimated first-year gross income of <b>${dollars(gross)}</b> at ${+(c.d*100).toFixed(4)}% gross yield. The 2025 income mix differs from portfolio weights.</p>
+  <div class=pair><div class=note><small>Canadian dividends · ${pct(r.can*100)}</small><h3>${dollars(gross*r.can)}</h3></div><div class=note><small>Foreign income · ${pct(r.foreign*100)}</small><h3>${dollars(gross*r.foreign)}</h3></div></div>
+  <h2 class=space>Foreign withholding by account</h2>
+  <p class=hint>Same amount in each account for illustration, before room limits. Estimated foreign tax is ${pct(100*f.paid/f.foreign)} of foreign income.</p>
+  <table class="timeline fundTax"><thead><tr><th>Account</th><th>Withheld</th><th>Est. credit</th><th>Unrecovered</th></tr></thead><tbody>${names.map((name,k)=>{
+    let used=k===3?r.credit:0
+    return '<tr><td>'+name+'</td><td>'+dollars(gross*r.wh)+'</td><td>'+dollars(gross*used)+'</td><td>'+dollars(gross*(r.wh-used))+'</td></tr>'
+  }).join('')}</tbody></table>
+  <p><b>TFSA, RRSP and FHSA</b> · Tax paid inside a Canadian fund still reduces returns. The direct U.S. RRSP exemption does not remove it. No personal foreign tax credit is modelled. RRSP withdrawals and non-qualifying FHSA withdrawals are taxed separately.</p>
+  <p><b>Non-registered</b> · Canadian dividends use your ${s.dt}% effective rate after credits. Foreign income uses ${s.now}% without a Canadian dividend credit. Estimated Canadian tax after foreign credit is ${dollars(gross*r.domestic)}. Total income tax including withholding is <b>${dollars(gross*(r.wh+r.domestic))}</b>.</p>
+  <details><summary>Distribution facts and assumptions</summary>
+  <p>2025 issuer figures · CAD per unit</p>
+  ${[['Eligible dividends',f.eligible],['Non-eligible dividends',f.nonEligible],['Foreign income',f.foreign],['Foreign tax paid',f.paid],['Capital gains',f.gains],['Return of capital',f.roc]].map(([name,n])=>'<div class=row><span>'+name+'</span><b>$'+n.toFixed(5)+'</b></div>').join('')}
+  <p>Starting yield uses 2025 dividends plus foreign income divided by the reference price. Edit gross yield to model a different year. Total return is before withholding. Both dividend classes use one blended effective rate. Only reported foreign tax is estimated. Tax embedded in underlying funds may be missing.</p>
+  <p>Capital gain distributions and return of capital are excluded from recurring income projections. Taxable gains can be reportable even if reinvested. Return of capital generally reduces adjusted cost base. Verify actual designations and credit limits on your T3.</p>
+  <p>${link(f.geography||f.issuer,'Market weights')} · ${link(f.factors||f.issuer,'Annual tax factors')} · ${link(f.issuer,'Fund page')} · ${link('https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t3-statement-trust-income-allocations-designations-slip-information-individuals.html','CRA T3 guide')}</p></details></section>`
+}
+
 const knownTSX=new Set('VFV XUS ZSP XEQT VEQT ZEQT XGRO VGRO XBAL VBAL XIC VCN VDY XEI XDIV VUN XUU ZCN CASH PSA VAB XBB'.split(' '))
 const canadaBanks=new Set('RY TD BMO BNS CM NA'.split(' '))
 const usShares=new Set('AAPL MSFT NVDA GOOGL GOOG AMZN META TSLA COST JNJ KO PEP PG JPM V MA WMT HD XOM CVX AVGO IBM MCD DIS ABBV AMD BRK-B'.split(' '))
@@ -62,13 +139,14 @@ function listing(raw,c=''){
 }
 function treatment(q){
   let id=q.symbol,base=id.replace(/\.TO$/,'')
+  if(fundId(id)&&q.type==='ETF'&&q.currency==='CAD')return ['blend','Canadian all-equity ETF · 2025 issuer tax mix. The model uses gross recurring income per unit divided by this price, not the trailing payout.']
   if(q.type==='EQUITY'&&canadaBanks.has(base)&&id!=='NA')
     return ['ca','Canadian bank dividend · check eligibility and your effective dividend rate.']
   if(q.type==='ETF'&&['VFV.TO','XUS.TO','ZSP.TO','VUN.TO','XUU.TO'].includes(id))
     return ['fund','Canadian U.S. equity fund · fund-level withholding can remain in an RRSP. Gross yield estimated from payout ÷ 0.85.']
   if(q.currency==='USD'&&((q.type==='EQUITY'&&usShares.has(id))||(q.type==='ETF'&&usFunds.has(id))))
     return ['us','Direct U.S. ordinary dividends · 0% withholding in qualifying RRSPs, typically 15% elsewhere. Taxable credit may apply.']
-  if(q.type==='ETF'&&['XEQT.TO','VEQT.TO','ZEQT.TO','XGRO.TO','VGRO.TO','XBAL.TO','VBAL.TO'].includes(id))
+  if(q.type==='ETF'&&['ZEQT.TO','XGRO.TO','VGRO.TO','XBAL.TO','VBAL.TO'].includes(id))
     return ['skip','Mixed distributions · use the issuer breakdown and tax slip. A single dividend rate may misstate taxes.']
   return ['skip','Review issuer domicile and distribution type. Listing currency alone cannot determine taxes.']
 }
@@ -84,6 +162,7 @@ async function publicQuote(symbol){
   if(symbol==='CAD=X'){if(q.currency!=='CAD'||q.price>10)throw Error('Check FX rate.');return q}
   let [kind,reason]=treatment(q)
   let gross=q.yieldPct===null?null:+(q.yieldPct/(kind==='fund'?.85:1)).toFixed(2)
+  if(kind==='blend')gross=fundYield(fundProfiles[fundId(q.symbol)],q.price)
   if(gross===null||gross>50){kind='skip';reason+=' Yield unavailable or outside model range. Review manually.'}
   return {...q,kind,reason,gross}
 }
@@ -103,7 +182,7 @@ function showQuote(q){
   if(reviewQuote){
     manualReview()
   }else{
-    $('origin').value=({us:'direct',fund:'fund',ca:'other'})[q.kind]
+    $('origin').value=({us:'direct',fund:'fund',ca:'other',blend:'blend'})[q.kind]
     $('kind').value='m';$('interest').value=0;$('dividend').value=q.gross
   }
   write();render()
@@ -123,13 +202,21 @@ async function fetchTyped(){
     let q=await publicQuote(listing($('asset').value))
     if(version===lookupVersion)showQuote(q)
   }catch(e){
-    if(version===lookupVersion){$('quoteCard').textContent=e.message;manualReview();render()}
+    if(version===lookupVersion){
+      let id=fundId($('asset').value)
+      if(id){reviewQuote=false;offlineFund(id);$('quoteCard').append('Live price unavailable. Using the dated snapshot.')}
+      else{$('quoteCard').textContent=e.message;manualReview()}
+      render()
+    }
   }
 }
 $('quoteBtn').onclick=fetchTyped
 $('asset').addEventListener('input',()=>{
   const hadQuote=$('quoteCard').hasChildNodes()
   forgetQuote()
+  let id=fundId($('asset').value)
+  if(id){offlineFund(id);return}
+  if($('origin').value==='blend')$('origin').value='other'
   if(hadQuote){$('quoteCard').textContent='Press Enter to update the listing or check your settings.';manualReview()}
 })
 $('asset').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();fetchTyped()}})
@@ -185,17 +272,20 @@ ${holdings.map((h,j)=>`<details><summary>${esc(h.nick)} · ${names[h.type]} · $
 <p class=hint>Optional · Start Tally.command must be running. Preview sends ticker symbols and an optional USD/CAD request to Yahoo Finance. Online pricing replaces market values using recent prices. Use Symbol and Quantity, plus optional Currency or .TO suffix. Manual tax inputs take priority. Unknown profiles stay excluded.</p>
 <label>Holdings CSV · one account per file<input required id=holdfile type=file accept=".csv"></label><pre>Symbol,Quantity,Market Value,Currency
 ABC,15,2200,CAD
-XYZ,10,1250,USD</pre><small>Optional columns for asset location · IncomeType (growth, interest, ca, us, fund or skip), YieldPct, GrowthPct, ACB_CAD. Use total CAD adjusted cost for all units. A replacement resets manual assumptions. Use the total value in the row’s currency. Long positions only. Combine lots by symbol and currency. Remove personal identifiers before import.</small><br><button class=btn>Preview snapshot</button></form><div id=preview></div>`)
+XYZ,10,1250,USD</pre><small>Optional columns for asset location · IncomeType (growth, interest, ca, us, fund, blend or skip), YieldPct, GrowthPct, ACB_CAD. Use total CAD adjusted cost for all units. A replacement resets manual assumptions. Use the total value in the row’s currency. Long positions only. Combine lots by symbol and currency. Remove personal identifiers before import.</small><br><button class=btn>Preview snapshot</button></form><div id=preview></div>`)
 $('locateBtn').onclick=()=>{$('modal').close();locationPage()}
 if(!$('locationPage').hidden&&!demoMode){$('locationPage').innerHTML='<div class=card>Updating snapshots…</div>'}
 let f=$('upload'),pending=0
 $('online').onchange=()=>{$('asof').disabled=$('online').checked;if($('online').checked)$('asof').value=day()}
 f.oninput=()=>{pending++;$('preview').replaceChildren()}
-for(let b of $('body').querySelectorAll('[data-buy]'))b.onclick=()=>{let [j,k]=b.dataset.buy.split(',');let r=holdings[j].rows[k];forgetQuote();$('asset').value=r.symbol;$('modal').close();switchTo(false);if(r.quote){
+for(let b of $('body').querySelectorAll('[data-buy]'))b.onclick=()=>{let [j,k]=b.dataset.buy.split(',');let r=holdings[j].rows[k];forgetQuote();$('asset').value=r.symbol;$('modal').close();switchTo(false);if(fundId(r.symbol)&&r.c==='CAD'&&(!r.quote||r.quote.kind==='skip')){
+  offlineFund(fundId(r.symbol));if(r.profile?.kind==='blend')$('dividend').value=r.profile.yieldRate
+  render()
+}else if(r.quote){
   showQuote(r.quote)
   let profile=r.profile
   if(profile&&profile.kind!=='skip'&&profile.yieldRate!=null&&profile.growth!=null){
-    $('origin').value=({us:'direct',fund:'fund'})[profile.kind]||'other'
+    $('origin').value=({us:'direct',fund:'fund',blend:'blend'})[profile.kind]||'other'
     $('kind').value=profile.kind==='growth'?'g':'m'
     $('interest').value=profile.kind==='interest'?profile.yieldRate:0
     $('dividend').value=profile.kind==='interest'?0:profile.yieldRate
@@ -203,7 +293,7 @@ for(let b of $('body').querySelectorAll('[data-buy]'))b.onclick=()=>{let [j,k]=b
     $('quoteCard').append(' Using the saved holding assumptions. Reimport to refresh prices.')
     render()
   }
-}else render();$('asset').focus()}
+}else {if($('origin').value==='blend')$('origin').value='other';render()}$('asset').focus()}
 for(let b of $('body').querySelectorAll('[data-remove]'))b.onclick=()=>{if(confirm('Remove this snapshot from the working copy? Save again to update the vault.')){holdings.splice(+b.dataset.remove,1);write();openAccounts()}}
 for(let b of $('body').querySelectorAll('[data-refresh]'))b.onclick=()=>{let h=holdings[b.dataset.refresh];$('nick').value=h.nick;$('atype').value=h.type;$('holdfile').value='';f.oninput();$('nick').focus()}
 f.onsubmit=async e=>{e.preventDefault();let token=++pending,p=$('preview');p.replaceChildren()
@@ -232,14 +322,20 @@ let error=row.length!==h.length?'wrong column count':!/^([A-Z0-9][A-Z0-9.:/_-]{0
 let [kind,y,g,ac]=optional.map(i=>row[i]||'');kind=kind.toLowerCase()||'skip'
 let valid=(v,min,max)=>!v||(/^-?\d+(?:\.\d{1,2})?$/.test(v)&&+v>=min&&+v<=max)
 if(!Object.hasOwn(buckets,kind)||!valid(y,0,50)||!valid(g,-50,50)||!valid(ac,0,1e12)||kind==='growth'&&+y!==0)error='invalid income type, yield, price growth or CAD cost base'
+if(kind==='blend'&&(!fundId(symbol)||c!=='CAD'))error='mixed ETF model requires XEQT or VEQT in CAD'
 let profile={kind,yieldRate:kind==='growth'?0:y===''?null:+y,growth:g===''?null:+g,acb:ac===''?null:+ac}
 if(error){bad.push('Row '+(k+2)+' · '+error);return}
 let quote=quotes[k]
 if(quote){
   if(!row[optional[0]])profile.kind=quote.kind
-  if(profile.kind!=='growth'&&profile.yieldRate==null&&quote.gross!=null&&quote.gross<=50)profile.yieldRate=profile.kind==='fund'?quote.gross:quote.yieldPct
+  if(profile.kind!=='growth'&&profile.yieldRate==null&&quote.gross!=null&&quote.gross<=50)profile.yieldRate=['fund','blend'].includes(profile.kind)?quote.gross:quote.yieldPct
   if(profile.growth==null&&profile.yieldRate!=null&&profile.kind!=='skip')profile.growth=+($('rate').value-profile.yieldRate).toFixed(2)
   if(profile.growth!=null&&Math.abs(profile.growth)>50)profile.growth=null
+}
+if(!quote&&fundId(symbol)&&c==='CAD'&&(!row[optional[0]]||kind==='blend')){
+  profile.kind='blend'
+  profile.yieldRate??=fundYield(fundProfiles[fundId(symbol)])
+  profile.growth??=+($('rate').value-profile.yieldRate).toFixed(2)
 }
 seen.add(key);let value=Number(v.replace(/[$,]/g,'')),cad=value*(c==='USD'?fx:1);usd||=c==='USD';total+=cad;rows.push({symbol,quantity:+q,value,c,cad,profile,quote})})
 p.innerHTML=(quotes.length?'<p>Yahoo Finance · market values repriced. '+(usd?'USD/CAD '+fx+'. ':'')+'Missing price growth uses Compare total return ('+esc($('rate').value)+'%) less modelled yield. Check dates and inputs.</p>':'')+'<p>Ignored columns · '+esc(h.filter((x,k)=>!index.includes(k)&&!optional.includes(k)).join(', ')||'none')+'</p><b>'+rows.length+' accepted · '+bad.length+' errors · '+money(total)+' CAD</b><pre>'+esc([...bad,...rows.map(r=>(r.quote?quoteText(r.quote)+' · '+r.quote.reason+'\n':'')+r.symbol+' · '+r.quantity+' units · '+r.value+' '+r.c+' → '+money(r.cad)+' · '+buckets[r.profile.kind]+' · yield '+(r.profile.yieldRate??'—')+'% · growth '+(r.profile.growth??'—')+'% · ACB '+(r.profile.acb??'—'))].join('\n'))+'</pre>'+(bad.length?'<p class=error>Fix all rows before replacing a snapshot.</p>':'<p>'+esc(nick)+' · '+names[type]+' · '+date+(prev?' · replaces '+money(prev.total)+' from '+prev.date:' · new account')+'</p><button class=btn id=commit>Confirm '+(prev?'replacement':'import')+'</button>')
@@ -331,9 +427,12 @@ function savings(s,a){return s.mode==='auto'?bill(s,s.income)-bill(s,pos(s.incom
 function calculate(s,frozen){
 const {amount:A,years:y,rate,now,exit,kind}=s,r=rate/100,t=now/100,w=exit/100,F=(1+r)**y
 const i=kind==='i'?r:kind==='m'?s.interest/100:0,d=kind==='d'?r:kind==='m'?s.dividend/100:0
+let profile=s.origin==='blend'?(s.frozenFund||fundProfiles[fundId(s.asset)]):null
+let mix=profile?fundRates(profile,t,s.dt/100,s.ftc):null
 let us=d>0&&['direct','fund'].includes(s.origin),wh=us?.15:0,credit=us?Math.min(t,.15*s.ftc/100):0
+if(mix){wh=mix.wh;credit=mix.credit}
 function taxable(n){let basis=1,v=1,tax=0,withheld=0,used=0
-for(let j=0;j<n;j++){let drag=v*(i*t+d*(us?t+wh-credit:s.dt/100));withheld+=v*d*wh;used+=v*d*credit;tax+=drag;basis+=v*(i+d)-drag;v=v*(1+r)-drag}
+for(let j=0;j<n;j++){let drag=v*(i*t+d*(mix?wh+mix.domestic:us?t+wh-credit:s.dt/100));withheld+=v*d*wh;used+=v*d*credit;tax+=drag;basis+=v*(i+d)-drag;v=v*(1+r)-drag}
 let sale=pos(v-basis)*.5*w
 return {net:v-sale,tax:tax+sale,withheld,used}}
 const side=taxable(y),extra=s.refund==='r'?taxable(y-1):{net:1,tax:0,withheld:0,used:0}
@@ -368,7 +467,7 @@ let match=ranked.find(v=>v.parts.length===parts.length&&v.parts.every(([k,m])=>p
 rows[5]=custom
 if(match){match.name+=' · your split';if(match.id!==4)rows[5].duplicate=true}
 else {ranked.push(custom);ranked.sort((a,b)=>b.net-a.net)}}
-return {rows,ranked,gross:A*F,us,d}}
+return {rows,ranked,gross:A*F,us,d,profile}}
 function taxPanel(s,c){
 let html=''
 if(s.mode==='auto'){
@@ -394,23 +493,27 @@ let s=collect();current=null;$('customFields').hidden=s.custom!=='yes'
 $('autoFields').hidden=s.mode!=='auto';$('now').readOnly=s.mode==='auto'
 if(s.mode==='auto'){$('now').value=((bill(s,s.income+1)-bill(s,s.income))*100).toFixed(2);s.now=+$('now').value}
 $('usfields').hidden=s.origin==='other'
-$('mixed').hidden=s.kind!=='m';$('divlabel').hidden=s.origin!=='other'||!['d','m'].includes(s.kind);$('fhlabel').hidden=s.home==='n'
+$('blendOption').hidden=!fundId(s.asset)
+$('kind').disabled=s.origin==='blend'
+$('interest').readOnly=s.origin==='blend'
+$('mixed').hidden=s.kind!=='m';$('divlabel').hidden=!['other','blend'].includes(s.origin)||!['d','m'].includes(s.kind);$('fhlabel').hidden=s.home==='n'
 for(let el of form.querySelectorAll('input'))el.disabled=!!el.closest('[hidden]')
 let err=!form.checkValidity()||!s.asset.trim()?'Complete the highlighted inputs with valid values.':s.home!=='n'&&s.years>15?'FHSA withdrawals beyond 15 years are outside this model. Select unavailable or shorten the horizon.':s.kind!=='g'&&s.rate<0||s.kind==='m'&&s.interest+s.dividend>s.rate+1e-8?'Use nonnegative yields within the total return. For a loss, choose capital growth only.':''
-if(!err&&s.custom==='yes'&&(s.cr>s.rr||s.ch>(s.home==='n'?0:s.fh)||s.ct>s.tf||s.cr+s.ch+s.ct>s.amount+.00001))err='Your split exceeds available room or your investment budget. Check FHSA status and the allocation amounts.';if(reviewQuote)err='Review this investment’s income mix and tax settings before using the comparison.'
+if(!err&&s.custom==='yes'&&(s.cr>s.rr||s.ch>(s.home==='n'?0:s.fh)||s.ct>s.tf||s.cr+s.ch+s.ct>s.amount+.00001))err='Your split exceeds available room or your investment budget. Check FHSA status and the allocation amounts.';if(s.origin==='blend'&&!fundId(s.asset))err='Enter XEQT or VEQT for the mixed ETF model.'
+if(reviewQuote)err='Review this investment’s income mix and tax settings before using the comparison.'
 if(err){$('result').innerHTML='<div class="card error">'+err+'</div>';return}
 let c=calculate(s),[x,z]=c.ranked,gap=z?x.net-z.net:0;current={s,c}
 let reason=['No Canadian tax on TFSA growth or withdrawals.','The deduction offsets some or all of the withdrawal tax.','Your qualifying withdrawal is tax-free and the contribution is deductible.','No contribution room is required.'][x.id]
 if(x.id>=4)reason=x.label+'.';if(x.id===2&&s.home==='t')reason='The deduction helps cover the taxable withdrawal.'
 $('result').innerHTML=`<div class="card hero"><div class=eyebrow>${z&&gap<.5?'Joint lead':z?'Highest among plans tested':'Only available option'} · ${x.name}${x.a<s.amount?' + taxable':''}</div><div class=big>${money(x.net)}</div><p>After tax in ${s.years} year${s.years===1?'':'s'}${z?' · <strong>'+money(gap)+' ahead of '+z.name+(z.a<s.amount?' + taxable':'')+'</strong>':''}</p><p>${reason}</p>${chart(s,x.id,x.parts)}</div>
-<div class=card><div class=row><h2>Account comparison</h2><button class=link data-act="math">Show the math</button></div><p class=hint>Same ${money(s.amount)} budget. Single-account rows put overflow in non-registered.</p>
+${fundPanel(s,c)}<div class=card><div class=row><h2>Account comparison</h2><button class=link data-act="math">Show the math</button></div><p class=hint>Same ${money(s.amount)} budget. Single-account rows put overflow in non-registered.</p>
 ${[...c.ranked,...c.rows.filter(v=>!v.a&&!v.duplicate)].map((v,j)=>`<div class="rank ${j?'':'best'}"><span class=num>${v.a?j+1:'–'}</span><div><h3>${v.name}</h3>${v.a?'<div class=track><div style="width:'+100*v.net/x.net+'%"></div></div><small>'+(v.label||money(v.a)+' invested'+(v.a<s.amount?' + '+money(s.amount-v.a)+' taxable':''))+'</small>':'<small>'+(v.id===2&&s.home==='n'?'Eligibility unconfirmed':'No room entered')+'</small>'}</div><div class=right>${v.a?'<div class=value>'+money(v.net)+'</div><small>'+money(v.tax)+' tax · '+money(v.cash)+' saved now</small>':'—'}</div></div>`).join('')}
 <div class="flex actions"><select aria-label="Account to record" id=pick>${c.ranked.map(v=>'<option value="'+v.id+'">'+v.name+(v.a<s.amount?' + taxable':'')+'</option>').join('')}</select><button class=btn data-act="save">Save decision →</button></div></div>
 ${taxPanel(s,c)}<div class="card"><h2>What could change the answer?</h2><p id=sensitivity></p><button class=link data-act="rules">View assumptions and CRA sources ↗</button></div>`
 let alt=calculate({...s,refund:s.refund==='r'?'c':'r'}).ranked[0]
 $('sensitivity').textContent=s.rr||s.home!=='n'&&s.fh?(s.refund==='r'?'Keeping the tax savings in cash':'Reinvesting the tax savings after one year')+' puts '+(alt.label||alt.name)+' first at '+money(alt.net)+'. Try changing the exit rate to reflect your future income.':'Available room controls which accounts can compete. Check your latest contributions before relying on the ranking.'
 }
-function math({s,c}){popup('How the estimates work',`<p>${money(s.amount)} × (1 + ${s.rate}%) raised to ${s.years} years = <b>${money(c.gross)}</b> before tax.</p><p>${esc(s.asset)} · ${s.province} · ${s.now}% now · ${s.exit}% at exit · ${({g:'capital growth',i:'interest',d:'dividends',m:'mixed'})[s.kind]}${s.kind==='m'?' ('+s.interest+'% interest, '+s.dividend+'% dividends)':''}${['m','d'].includes(s.kind)?c.us?' · '+(s.origin==='direct'?'direct US':'Canadian fund')+' · '+s.ftc+'% credit use':' · '+s.dt+'% effective dividend tax':''}</p><p>Room entered (TFSA / RRSP / FHSA) · ${money(s.tf)} / ${money(s.rr)} / ${s.home==='n'?'unavailable':money(s.fh)+(s.home==='q'?' qualifying':' taxable')}</p>`+taxPanel(s,c)+c.ranked.map(v=>`<div class=note><b>${v.name} · ${money(v.net)}</b><br>${v.label|| (v.id===3?'Sold at the end after annual distribution taxes.':money(v.registered??v.a*(1+s.rate/100)**s.years)+' at exit − '+money(v.out)+' withdrawal tax + '+money(v.extra)+' from tax savings + '+money(v.side)+' after-tax overflow.')}<br>Tax paid across all holdings ${money(v.tax)}. Initial tax savings ${money(v.cash)}${s.refund==='r'?' reinvested after year one.':' held in cash.'}</div>`).join('')+'<p>Annual tax reduces future growth. Total tax paid can differ from the gap in final wealth. Figures rounded independently.</p><button class=link data-act="rules">Tax formulas and CRA sources ↗</button>')}
+function math({s,c}){popup('How the estimates work',`<p>${money(s.amount)} × (1 + ${s.rate}%) raised to ${s.years} years = <b>${money(c.gross)}</b> before tax.</p><p>${esc(s.asset)} · ${s.province} · ${s.now}% now · ${s.exit}% at exit · ${({g:'capital growth',i:'interest',d:'dividends',m:'mixed'})[s.kind]}${s.kind==='m'?' ('+s.interest+'% interest, '+s.dividend+'% dividends)':''}${['m','d'].includes(s.kind)?c.us?' · '+(s.origin==='direct'?'direct US':'Canadian fund')+' · '+s.ftc+'% credit use':' · '+s.dt+'% effective dividend tax':''}</p><p>Room entered (TFSA / RRSP / FHSA) · ${money(s.tf)} / ${money(s.rr)} / ${s.home==='n'?'unavailable':money(s.fh)+(s.home==='q'?' qualifying':' taxable')}</p>`+fundPanel(s,c)+taxPanel(s,c)+c.ranked.map(v=>`<div class=note><b>${v.name} · ${money(v.net)}</b><br>${v.label|| (v.id===3?'Sold at the end after annual distribution taxes.':money(v.registered??v.a*(1+s.rate/100)**s.years)+' at exit − '+money(v.out)+' withdrawal tax + '+money(v.extra)+' from tax savings + '+money(v.side)+' after-tax overflow.')}<br>Tax paid across all holdings ${money(v.tax)}. Initial tax savings ${money(v.cash)}${s.refund==='r'?' reinvested after year one.':' held in cash.'}</div>`).join('')+'<p>Annual tax reduces future growth. Total tax paid can differ from the gap in final wealth. Figures rounded independently.</p><button class=link data-act="rules">Tax formulas and CRA sources ↗</button>')}
 function showRules(){
 const root='https://www.canada.ca/en/revenue-agency/services/',base=root+'tax/individuals/topics/',fh=base+'first-home-savings-account/',rr=base+'rrsps-related-plans/',tax=base+'about-your-tax-return/tax-return/completing-a-tax-return/',link=(u,l)=>'<a target=_blank rel=noopener href="'+u+'">'+l+' ↗</a>'
 popup('2027 planning rules',`<p>${link(root+'tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html','CRA annual limits')} · Enter personal remaining room after all transactions, including those CRA hasn’t processed.</p>
@@ -437,7 +540,7 @@ ${l.imports.map(f=>'<details><summary>'+esc(f.label)+' · '+f.rows.length+' impo
 function removePlan(j){if(confirm('Delete this decision and its attached records?')){logs.splice(j,1);persist()}}
 function review(j){let l=logs[j],g=l.grade
 popup('Replay the decision',`<p>Use the investment’s annualized pre-tax total return, including distributions. The original yields and deduction rate stay fixed. Earlier reviews assume sale at that point.</p><form id=replay><label>Whole years held<input id=held type=number required min=1 max=${l.s.home==='n'?60:15} value=${g?.y??l.s.years}></label><label>Realized annual return (%)<input id=real type=number step=.01 min=-99 max=1000 required value="${g?.r??''}"></label><label>Tax rate at withdrawal (%)<input id=end type=number required step=.01 min=0 max=70 value=${g?.w??l.s.exit}></label><div id=feedback class=error></div><button class=btn>Save replay</button></form>`)
-$('replay').onsubmit=e=>{e.preventDefault();let y=+$('held').value,r=+$('real').value,w=+$('end').value,s={...l.s,years:y,rate:r,exit:w}
+$('replay').onsubmit=e=>{e.preventDefault();let y=+$('held').value,r=+$('real').value,w=+$('end').value,s={...l.s,frozenFund:l.c.profile,years:y,rate:r,exit:w}
 if((['d','i'].includes(s.kind)&&r<0)||(s.kind==='m'&&100+r<s.interest+s.dividend))return $('feedback').textContent='Return is inconsistent with the income assumptions.'
 let rows=calculate(s,l.c.rows[4]?.parts).rows;l.grade={y,r,w,date:day(),a:rows[l.choice].net,b:rows[l.other]?.net};persist()}}
 function csv(str){let rows=[],row=[],v='',q=false;for(let i=0;i<str.length;i++){let c=str[i];if(c==='"'){if(!q&&v.length)throw Error('Unexpected quote in CSV.');if(q&&str[i+1]==='"'){v+='"';i++}else q=!q}else if(!q&&c===','){row.push(v.trim());v=''}else if(!q&&/[\r\n]/.test(c)){row.push(v.trim());if(row.some(Boolean))rows.push(row);row=[];v=''}else v+=c}if(q)throw Error('Unclosed quote');row.push(v.trim());if(row.some(Boolean))rows.push(row);return rows}
@@ -457,7 +560,8 @@ $('attach').onclick=()=>{if(l.imports.some(i=>i.label.startsWith($('label').valu
 }catch(e){p.textContent=e.message}}}
 $('compare').onclick=()=>switchTo(false);$('journal').onclick=journal;$('rules').onclick=showRules;$('reset').onclick=()=>{write();restore(sample)};$('accounts').onclick=openAccounts;$('status').onclick=vault;$('risks').onclick=safety
 $('modal').onclose=()=>{if(!$('locationPage').hidden&&$('upload')&&!demoMode)locationPage();$('body').replaceChildren()}
-form.oninput=e=>{if(e.target.id==='origin'&&$('origin').value!=='other'&&['g','i'].includes($('kind').value))$('kind').value='m';write();render()};form.onsubmit=e=>e.preventDefault();restore(sample)
+form.oninput=e=>{if(e.target.id==='origin'&&$('origin').value==='blend')setFundInputs(fundId($('asset').value))
+if(e.target.id==='origin'&&$('origin').value!=='other'&&['g','i'].includes($('kind').value))$('kind').value='m';write();render()};form.onsubmit=e=>e.preventDefault();restore(sample)
 try{if(localStorage.getItem(vaultKey))$('status').textContent='Unlock vault'
 if(localStorage.getItem('tally1logs')||localStorage.getItem('tally1inputs'))$('warning').textContent='Earlier unencrypted Tally data is still in this browser. Use the previous version to read it before erasing local data.'}catch{}
 document.addEventListener('click',e=>{
@@ -476,7 +580,7 @@ if(name==='frozen')math(logs[j])
 if(name==='remove')removePlan(j)
 })
 // Location scenarios use matched market orders within each account, never transfers.
-const buckets={skip:'Exclude',growth:'Price growth only',interest:'Interest',ca:'Canadian dividends',us:'Direct U.S. dividends',fund:'Canadian fund · U.S. dividends'}
+const buckets={skip:'Exclude',blend:'Mixed ETF · issuer factors',growth:'Price growth only',interest:'Interest',ca:'Canadian dividends',us:'Direct U.S. dividends',fund:'Canadian fund · U.S. dividends'}
 const optsDefault={fee:10,friction:0,carry:3,credit:100,divTax:15}
 let locationOpts={...optsDefault},demoMode=false,demoAccounts,exampleOpts
 function demoData(){
@@ -623,12 +727,12 @@ if(!current)return
 if(!rows.length){$('analysisArea').innerHTML='<div class="card"><h2>Start with two account types</h2><p>Import one CSV per account, then review each holding’s income type, yield, price growth and Canadian-dollar adjusted cost base. You can also explore an example without saving it.</p><pre>Symbol,Quantity,Market Value,Currency,IncomeType,YieldPct,GrowthPct,ACB_CAD\nABC,100,10000,CAD,interest,5,0,9500</pre><small>The last four columns are optional. IncomeType accepts growth, interest, ca, us, fund or skip.</small></div>';return}
 if(rows.length>250){$('analysisArea').innerHTML='<div class=card>This version supports up to 250 positions for location analysis. Your snapshots remain available in Accounts.</div>';return}
 $('analysisArea').innerHTML=`<form id=positionForm autocomplete=off><div class=card><div class=row><h2>Check your holdings</h2><span class=pill>${rows.length} positions</span></div>
-<p class=hint>Use gross annual cash yield and separate price growth. Review automatic tax profiles and complete any missing assumptions. Currency alone cannot identify a U.S. holding. Only include securities eligible and suitable in both accounts.</p>
+<p class=hint>Use gross annual cash yield and separate price growth. Review automatic tax profiles. XEQT and VEQT use 2025 distribution factors. Select a holding in Accounts to view its exposure. Currency alone cannot identify a U.S. holding. Only include securities eligible and suitable in both accounts.</p>
 ${rows.map(({h,r},j)=>{
 let profile=r.profile??={kind:'skip'}
-return '<div class=position data-pos="'+j+'"><div class=asset><b>'+esc(r.symbol)+'</b> · '+money(r.cad)+'<br><small>'+esc(h.nick)+' · '+names[h.type]+'<br>'+esc(h.date)+'</small></div><label>Income type<select data-field=kind>'+Object.entries(buckets).map(([k,v])=>'<option value="'+k+'" '+(profile.kind===k?'selected':'')+'>'+v+'</option>').join('')+'</select></label>'+numberField('yieldRate','Yield %',profile.yieldRate,0,50)+numberField('growth','Growth %',profile.growth,-50,50)+(h.type===3?numberField('acb','Total ACB (CAD)',profile.acb,0,1e12):'<small>Registered</small>')+'</div>'}).join('')}
+return '<div class=position data-pos="'+j+'"><div class=asset><b>'+esc(r.symbol)+'</b> · '+money(r.cad)+'<br><small>'+esc(h.nick)+' · '+names[h.type]+'<br>'+esc(h.date)+'</small></div><label>Income type<select data-field=kind>'+Object.entries(buckets).filter(([k])=>k!=='blend'||(fundId(r.symbol)&&r.c==='CAD')).map(([k,v])=>'<option value="'+k+'" '+(profile.kind===k?'selected':'')+'>'+v+'</option>').join('')+'</select></label>'+numberField('yieldRate','Yield %',profile.yieldRate,0,50,'.0001')+numberField('growth','Growth %',profile.growth,-50,50)+(h.type===3?numberField('acb','Total ACB (CAD)',profile.acb,0,1e12):'<small>Registered</small>')+'</div>'}).join('')}
 <p class=hint>For taxable holdings use the pooled adjusted cost in CAD allocated to these units, including historical FX. Leave ACB blank to exclude. Identical taxable tickers across accounts, losses and purchases that would mix taxable cost bases are screened out. Confirm equivalent listings and affiliated accounts yourself.</p></div>
-<div class=card><h2>Costs and income taxes</h2><div class=costGrid>${numberField('fee','Commission / order ($)',opts.fee,0,10000)}${numberField('friction','Spread + FX / order (%)',opts.friction,0,10)}${numberField('carry','Outside cash return (%)',opts.carry,0,30)}${numberField('credit','Usable U.S. credit (%)',opts.credit,0,100)}${numberField('divTax','Canadian dividend tax (%)',opts.divTax,-30,70)}</div><p class=hint>Four orders per paired change. Include FX if needed. Outside cash return is after tax. Enter the effective tax rate on cash dividends after Canadian credits.</p><button class=btn>Compare locations →</button></div></form><div id=locationResult aria-live=polite></div>`
+<div class=card><h2>Costs and income taxes</h2><div class=costGrid>${numberField('fee','Commission / order ($)',opts.fee,0,10000)}${numberField('friction','Spread + FX / order (%)',opts.friction,0,10)}${numberField('carry','Outside cash return (%)',opts.carry,0,30)}${numberField('credit','Usable foreign credit (%)',opts.credit,0,100)}${numberField('divTax','Canadian dividend tax (%)',opts.divTax,-30,70)}</div><p class=hint>Four orders per paired change. Include FX if needed. Outside cash return is after tax. Enter the effective tax rate on cash dividends after Canadian credits.</p><button class=btn>Compare locations →</button></div></form><div id=locationResult aria-live=polite></div>`
 let f=$('positionForm')
 function chooseMode(value,scroll){
 monthlyMode=value
@@ -648,6 +752,10 @@ f.oninput=e=>{
 let el=e.target.closest('.position'),key=e.target.dataset.field
 if(el){let p=rows[el.dataset.pos].r.profile
 p[key]=key==='kind'?e.target.value:e.target.value===''?null:+e.target.value
+if(key==='kind'&&p.kind==='blend'){
+  p.yieldRate=fundYield(fundProfiles[fundId(rows[el.dataset.pos].r.symbol)])
+  el.querySelector('[data-field=yieldRate]').value=p.yieldRate
+}
 if(key==='kind'&&p.kind==='growth')p.yieldRate=0
 configure(el)}else opts[key]=e.target.value===''?null:+e.target.value
 if(!demo)write()
@@ -671,6 +779,10 @@ function unit(a,k,old){
 let p=a.p,t=s.now/100,y=p.yieldRate/100,g=p.growth/100,w=s.exit/100
 let us=p.kind==='us'||p.kind==='fund',wh=us&&!(p.kind==='us'&&k===1)?.15:0
 let tax=wh+(k===3?(us?t-Math.min(t,wh*o.credit/100):p.kind==='ca'?o.divTax/100:t):0)
+if(p.kind==='blend'){
+  let mix=fundRates(fundProfiles[fundId(a.r.symbol)],t,o.divTax/100,o.credit)
+  tax=mix.wh+(k===3?mix.domestic:0)
+}
 let drag=y*tax,netYield=y-drag,rate=g+netYield
 let exit=k===1||k===2&&s.home==='t'?w:0,acb=k===3&&old?p.acb/a.r.cad:1
 function value(n){let v=(1+rate)**n,basis=acb+netYield*(Math.abs(rate)<1e-10?n:(v-1)/rate)
