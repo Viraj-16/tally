@@ -20,10 +20,16 @@ Use this repository as the Codex project. The source is the standalone HTML file
 With Node.js and Google Chrome installed, run the following from the repository root.
 
 ```sh
-npm install
+npm ci --ignore-scripts
 npm test
 ```
 
 The tests use temporary Chrome profiles and synthetic data. They cover tax calculations, imports, encrypted storage, location decisions and monthly budgets.
 
 For each feature, start a branch from the current main branch, implement and test the change, inspect the staged diff, then commit and push the branch. Merge reviewed changes through GitHub.
+
+## Pull request checks
+
+GitHub Actions runs **Tally tests** on pull requests and merge queue entries. It uses Node.js 24, the locked Playwright dependency and Chrome on Ubuntu. The check verifies the embedded script hash, then runs the core, portfolio and monthly planning suites with fictional data.
+
+Open the pull request’s Checks tab for failure details. Reproduce failures locally with the commands above. Push fixes to the same branch to rerun the check. Wait for a passing check on the latest commit before merging.
